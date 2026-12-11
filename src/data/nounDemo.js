@@ -1,0 +1,58 @@
+export const nounDemos = [
+  {
+    n: 1,
+    case: 'Chỗ trống đứng giữa "the" và "of"',
+    sentence: 'The manager approved the ___ of a new position.',
+    vi: 'Người quản lý đã phê duyệt việc tạo một vị trí mới.',
+    options: ['create', 'creative', 'creation', 'creatively'],
+    answer: 2,
+    steps: [
+      'Từ đứng trước chỗ trống là "the".',
+      'Từ đứng sau chỗ trống là "of".',
+      'Kẹp giữa "the" và "of" thì luôn là danh từ.',
+    ],
+    rule: 'the + [ ___ ] + of → danh từ.',
+  },
+  {
+    n: 2,
+    case: 'Bốn đáp án cùng một gốc từ',
+    sentence: 'The committee reached a final ___ yesterday.',
+    vi: 'Ủy ban đã đi đến quyết định cuối cùng hôm qua.',
+    options: ['decide', 'decision', 'decisive', 'decisively'],
+    answer: 1,
+    steps: [
+      'Bốn đáp án cùng gốc "decide" → đây là câu hỏi từ loại.',
+      'Đứng trước chỗ trống là "a final" — mạo từ + tính từ.',
+      'Mạo từ + tính từ + chỗ trống → cần danh từ.',
+    ],
+    rule: 'a / an / the + tính từ + [ ___ ] → danh từ.',
+  },
+  {
+    n: 3,
+    case: 'Lượng từ đứng trước chỗ trống',
+    sentence: 'There were many ___ at the job fair.',
+    vi: 'Có nhiều công ty tại hội chợ việc làm.',
+    options: ['company', 'companies', 'company\u2019s', 'companion'],
+    answer: 1,
+    steps: [
+      'Từ đứng trước chỗ trống là "many".',
+      '"Many" chỉ đi với danh từ đếm được số nhiều.',
+      'company tận cùng là phụ âm + y → bỏ y, thêm -ies.',
+    ],
+    rule: 'many + danh từ số nhiều.',
+  },
+  {
+    n: 4,
+    case: 'Cần người hay cần vật',
+    sentence: 'All ___ must bring an ID card.',
+    vi: 'Tất cả người nộp đơn phải mang theo thẻ căn cước.',
+    options: ['applicant', 'applicants', 'application', 'applications'],
+    answer: 1,
+    steps: [
+      'Động từ "bring" do người thực hiện → cần danh từ chỉ người.',
+      'Không có a / an / the trước chỗ trống.',
+      'Không có mạo từ thì danh từ đếm được phải ở dạng số nhiều.',
+    ],
+    rule: 'All + [ ___ ] (không mạo từ) → danh từ số nhiều.',
+  },
+]

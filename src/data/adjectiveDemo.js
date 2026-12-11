@@ -1,0 +1,58 @@
+export const adjectiveDemos = [
+  {
+    n: 1,
+    case: 'Chỗ trống đứng trước danh từ',
+    sentence: 'The firm is looking for a ___ manager.',
+    vi: 'Công ty đang tìm một người quản lý đáng tin cậy.',
+    options: ['rely', 'reliable', 'reliably', 'reliability'],
+    answer: 1,
+    steps: [
+      'Từ đứng trước chỗ trống là "a".',
+      'Từ đứng sau chỗ trống là danh từ "manager".',
+      'Mạo từ + chỗ trống + danh từ → cần tính từ.',
+    ],
+    rule: 'a / an / the + [ ___ ] + danh từ → tính từ.',
+  },
+  {
+    n: 2,
+    case: 'Bốn đáp án cùng một gốc từ',
+    sentence: 'The new system is very ___.',
+    vi: 'Hệ thống mới rất hiệu quả.',
+    options: ['effect', 'effective', 'effectively', 'effectiveness'],
+    answer: 1,
+    steps: [
+      'Bốn đáp án cùng gốc "effect" → đây là câu hỏi từ loại.',
+      'Đứng trước chỗ trống là "is very".',
+      'Sau be + trạng từ mức độ → cần tính từ.',
+    ],
+    rule: 'be + very / extremely / highly + [ ___ ] → tính từ.',
+  },
+  {
+    n: 3,
+    case: 'Có chữ "than" ngay sau chỗ trống',
+    sentence: 'This printer is ___ than the old one.',
+    vi: 'Máy in này nhanh hơn máy cũ.',
+    options: ['fast', 'faster', 'fastest', 'fastly'],
+    answer: 1,
+    steps: [
+      'Ngay sau chỗ trống là "than".',
+      '"than" là dấu hiệu của so sánh hơn.',
+      'fast là tính từ ngắn nên thêm -er.',
+    ],
+    rule: '[ ___ ] + than → so sánh hơn.',
+  },
+  {
+    n: 4,
+    case: 'Bổ nghĩa cho động từ thường',
+    sentence: 'The staff completed the task ___.',
+    vi: 'Nhân viên đã hoàn thành nhiệm vụ một cách nhanh chóng.',
+    options: ['quick', 'quicker', 'quickly', 'quickness'],
+    answer: 2,
+    steps: [
+      '"completed" là động từ thường, không phải be hay become.',
+      'Bổ nghĩa cho động từ thường phải dùng trạng từ.',
+      'quick + -ly → quickly.',
+    ],
+    rule: 'động từ thường + [ ___ ] → trạng từ.',
+  },
+]
