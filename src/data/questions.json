@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "noun-1",
+    "lessonId": "noun",
+    "sectionId": "noun-3",
+    "numberInSource": 1,
+    "stem": "The company announced the ______ of a new branch in Da Nang.",
+    "options": {
+      "A": "open",
+      "B": "opened",
+      "C": "opening",
+      "D": "opens"
+    },
+    "answer": "C",
+    "explanationVi": "Giữa cấu trúc \"the ______ of\" cần điền một danh từ → opening (sự khai trương).",
+    "translationVi": "Công ty đã thông báo việc ______ một chi nhánh mới ở Đà Nẵng.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-2",
+    "lessonId": "noun",
+    "sectionId": "noun-5",
+    "numberInSource": 2,
+    "stem": "All ______ must wear safety helmets in the factory.",
+    "options": {
+      "A": "visit",
+      "B": "visitors",
+      "C": "visiting",
+      "D": "visited"
+    },
+    "answer": "B",
+    "explanationVi": "Sau \"All\" và làm chủ ngữ cho hành động đội mũ bảo hộ cần danh từ chỉ người số nhiều → visitors (khách tham quan).",
+    "translationVi": "Tất cả ______ phải đội mũ bảo hộ trong nhà máy.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-3",
+    "lessonId": "noun",
+    "sectionId": "noun-5",
+    "numberInSource": 3,
+    "stem": "Please submit your ______ before Friday.",
+    "options": {
+      "A": "apply",
+      "B": "applicant",
+      "C": "application",
+      "D": "applied"
+    },
+    "answer": "C",
+    "explanationVi": "Sau tính từ sở hữu \"your\" và tân ngữ của \"submit\" (nộp) cần danh từ chỉ vật/sự việc → application (đơn đăng ký), không dùng người (applicant).",
+    "translationVi": "Vui lòng nộp ______ của bạn trước thứ Sáu.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-4",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 4,
+    "stem": "Mr. Tanaka has extensive ______ in project management.",
+    "options": {
+      "A": "experience",
+      "B": "experienced",
+      "C": "experiences",
+      "D": "experiencing"
+    },
+    "answer": "A",
+    "explanationVi": "Sau tính từ \"extensive\" cần danh từ; \"experience\" mang nghĩa kinh nghiệm là danh từ không đếm được nên không thêm -s → experience.",
+    "translationVi": "Ông Tanaka có ______ sâu rộng trong lĩnh vực quản lý dự án.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-5",
+    "lessonId": "noun",
+    "sectionId": "noun-2",
+    "numberInSource": 5,
+    "stem": "The new software will improve the ______ of our staff.",
+    "options": {
+      "A": "productive",
+      "B": "productively",
+      "C": "productivity",
+      "D": "produce"
+    },
+    "answer": "C",
+    "explanationVi": "Giữa \"the ______ of\" cần danh từ → productivity (năng suất, đuôi -ity).",
+    "translationVi": "Phần mềm mới sẽ cải thiện ______ của nhân viên chúng tôi.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-6",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 6,
+    "stem": "We received many ______ about the delayed shipment.",
+    "options": {
+      "A": "complain",
+      "B": "complaints",
+      "C": "complaint",
+      "D": "complained"
+    },
+    "answer": "B",
+    "explanationVi": "Sau lượng từ \"many\" phải dùng danh từ đếm được số nhiều → complaints.",
+    "translationVi": "Chúng tôi đã nhận được nhiều ______ về lô hàng bị giao trễ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-7",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 7,
+    "stem": "The hotel offers free ______ to the fitness center for all guests.",
+    "options": {
+      "A": "access",
+      "B": "accesses",
+      "C": "accessible",
+      "D": "accessed"
+    },
+    "answer": "A",
+    "explanationVi": "Sau tính từ \"free\" cần danh từ; \"access\" là danh từ không đếm được nên không có dạng số nhiều \"accesses\" → access.",
+    "translationVi": "Khách sạn cung cấp ______ miễn phí vào phòng tập thể dục cho tất cả khách.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-8",
+    "lessonId": "noun",
+    "sectionId": "noun-5",
+    "numberInSource": 8,
+    "stem": "Customer ______ is our top priority.",
+    "options": {
+      "A": "satisfy",
+      "B": "satisfied",
+      "C": "satisfying",
+      "D": "satisfaction"
+    },
+    "answer": "D",
+    "explanationVi": "Tạo thành danh từ ghép \"Customer satisfaction\" (sự hài lòng của khách hàng) làm chủ ngữ → satisfaction.",
+    "translationVi": "______ của khách hàng là ưu tiên hàng đầu của chúng tôi.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-9",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 9,
+    "stem": "The manager gave us some useful ______ on the presentation.",
+    "options": {
+      "A": "advice",
+      "B": "advices",
+      "C": "advise",
+      "D": "advised"
+    },
+    "answer": "A",
+    "explanationVi": "\"advice\" (lời khuyên) là danh từ không đếm được, không bao giờ thêm -s (\"advices\" sai) → advice.",
+    "translationVi": "Người quản lý đã cho chúng tôi một số ______ hữu ích về bài thuyết trình.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-10",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 10,
+    "stem": "Each ______ will receive a confirmation email.",
+    "options": {
+      "A": "participant",
+      "B": "participants",
+      "C": "participate",
+      "D": "participation"
+    },
+    "answer": "A",
+    "explanationVi": "Sau \"Each\" phải dùng danh từ đếm được số ít; nghĩa của câu cần người nhận email → participant (người tham gia).",
+    "translationVi": "Mỗi ______ sẽ nhận được một email xác nhận.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-11",
+    "lessonId": "noun",
+    "sectionId": "noun-2",
+    "numberInSource": 11,
+    "stem": "The ______ of the contract will be discussed at the next meeting.",
+    "options": {
+      "A": "renew",
+      "B": "renewal",
+      "C": "renewed",
+      "D": "renewable"
+    },
+    "answer": "B",
+    "explanationVi": "Giữa \"The ______ of\" cần danh từ; \"renewal\" là danh từ đuôi -al (sự gia hạn).",
+    "translationVi": "Việc ______ hợp đồng sẽ được thảo luận trong cuộc họp tới.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-12",
+    "lessonId": "noun",
+    "sectionId": "noun-5",
+    "numberInSource": 12,
+    "stem": "Ms. Lee was promoted because of her strong ______.",
+    "options": {
+      "A": "lead",
+      "B": "leader",
+      "C": "leadership",
+      "D": "leading"
+    },
+    "answer": "C",
+    "explanationVi": "Sau tính từ sở hữu + tính từ (\"her strong\") cần danh từ trừu tượng chỉ năng lực → leadership (năng lực lãnh đạo).",
+    "translationVi": "Cô Lee được thăng chức nhờ ______ tốt của cô ấy.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-13",
+    "lessonId": "noun",
+    "sectionId": "noun-3",
+    "numberInSource": 13,
+    "stem": "The ______ of the meeting has been changed to Room 302.",
+    "options": {
+      "A": "locate",
+      "B": "location",
+      "C": "located",
+      "D": "locating"
+    },
+    "answer": "B",
+    "explanationVi": "Giữa \"The ______ of\" cần danh từ → location (vị trí, địa điểm).",
+    "translationVi": "______ của cuộc họp đã được đổi sang phòng 302.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-14",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 14,
+    "stem": "A number of ______ have applied for the position.",
+    "options": {
+      "A": "candidate",
+      "B": "candidates",
+      "C": "candidacy",
+      "D": "candidly"
+    },
+    "answer": "B",
+    "explanationVi": "Cấu trúc \"A number of + danh từ số nhiều + động từ số nhiều (have)\" → candidates.",
+    "translationVi": "Một số ______ đã ứng tuyển vào vị trí này.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-15",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 15,
+    "stem": "The warehouse needs new ______ to handle the increased orders.",
+    "options": {
+      "A": "equipment",
+      "B": "equipments",
+      "C": "equip",
+      "D": "equipped"
+    },
+    "answer": "A",
+    "explanationVi": "\"equipment\" (thiết bị) là danh từ không đếm được, không thêm -s → equipment.",
+    "translationVi": "Nhà kho cần ______ mới để xử lý lượng đơn hàng tăng lên.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-16",
+    "lessonId": "noun",
+    "sectionId": "noun-3",
+    "numberInSource": 16,
+    "stem": "Due to the heavy rain, there was a sharp ______ in the number of visitors.",
+    "options": {
+      "A": "reduce",
+      "B": "reduced",
+      "C": "reduction",
+      "D": "reducing"
+    },
+    "answer": "C",
+    "explanationVi": "Sau mạo từ \"a\" và tính từ \"sharp\" cần danh từ → reduction (sự giảm).",
+    "translationVi": "Do mưa lớn, đã có sự ______ mạnh về số lượng khách tham quan.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-17",
+    "lessonId": "noun",
+    "sectionId": "noun-5",
+    "numberInSource": 17,
+    "stem": "The ______ at the annual conference was higher than expected.",
+    "options": {
+      "A": "attend",
+      "B": "attendee",
+      "C": "attendance",
+      "D": "attending"
+    },
+    "answer": "C",
+    "explanationVi": "Cần danh từ chỉ sự việc/số lượng người tham dự (động từ \"was\" chia số ít) → attendance, không chọn người số ít \"attendee\" thiếu mạo từ hoặc sai nghĩa.",
+    "translationVi": "______ tại hội nghị thường niên cao hơn dự kiến.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-18",
+    "lessonId": "noun",
+    "sectionId": "noun-2",
+    "numberInSource": 18,
+    "stem": "Please contact our sales ______ for more information.",
+    "options": {
+      "A": "represent",
+      "B": "representative",
+      "C": "representation",
+      "D": "represented"
+    },
+    "answer": "B",
+    "explanationVi": "Cần danh từ chỉ người trong cụm \"sales representative\" (nhân viên kinh doanh) — bẫy danh từ đuôi -ive.",
+    "translationVi": "Vui lòng liên hệ ______ kinh doanh của chúng tôi để biết thêm thông tin.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-19",
+    "lessonId": "noun",
+    "sectionId": "noun-4",
+    "numberInSource": 19,
+    "stem": "There is little ______ that the project will finish on time.",
+    "options": {
+      "A": "doubt",
+      "B": "doubts",
+      "C": "doubtful",
+      "D": "doubtfully"
+    },
+    "answer": "A",
+    "explanationVi": "Sau \"There is little\" (lượng từ đi với danh từ không đếm được, động từ \"is\" số ít) → doubt.",
+    "translationVi": "Hầu như không có ______ rằng dự án sẽ hoàn thành đúng hạn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "noun-20",
+    "lessonId": "noun",
+    "sectionId": "noun-3",
+    "numberInSource": 20,
+    "stem": "Thank you for your ______ in our new product line.",
+    "options": {
+      "A": "interest",
+      "B": "interested",
+      "C": "interesting",
+      "D": "interestingly"
+    },
+    "answer": "A",
+    "explanationVi": "Sau tính từ sở hữu \"your\" cần danh từ → interest (sự quan tâm).",
+    "translationVi": "Cảm ơn ______ của bạn đối với dòng sản phẩm mới của chúng tôi.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-1",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 1,
+    "stem": "Ms. Park is on vacation, so ______ cannot attend the meeting.",
+    "options": {
+      "A": "she",
+      "B": "her",
+      "C": "hers",
+      "D": "herself"
+    },
+    "answer": "A",
+    "explanationVi": "Đứng trước động từ \"cannot attend\" làm chủ ngữ, thay cho \"Ms. Park\" → she.",
+    "translationVi": "Cô Park đang đi nghỉ, nên ______ không thể tham dự cuộc họp.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-2",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 2,
+    "stem": "Please give the documents to ______ before noon.",
+    "options": {
+      "A": "I",
+      "B": "me",
+      "C": "my",
+      "D": "mine"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng sau giới từ \"to\" cần đại từ tân ngữ → me.",
+    "translationVi": "Vui lòng đưa tài liệu cho ______ trước buổi trưa.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-3",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 3,
+    "stem": "The employees received ______ bonuses last Friday.",
+    "options": {
+      "A": "they",
+      "B": "them",
+      "C": "their",
+      "D": "theirs"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước danh từ \"bonuses\" cần tính từ sở hữu (thay cho \"The employees\") → their.",
+    "translationVi": "Các nhân viên đã nhận tiền thưởng ______ vào thứ Sáu tuần trước.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-4",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 4,
+    "stem": "This umbrella is not mine. I think it is ______.",
+    "options": {
+      "A": "your",
+      "B": "yours",
+      "C": "you",
+      "D": "yourself"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng một mình cuối câu (thay cho \"your umbrella\") cần đại từ sở hữu → yours.",
+    "translationVi": "Chiếc ô này không phải của tôi. Tôi nghĩ nó là ______.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-5",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-3",
+    "numberInSource": 5,
+    "stem": "Mr. Brown repaired the printer by ______.",
+    "options": {
+      "A": "he",
+      "B": "him",
+      "C": "his",
+      "D": "himself"
+    },
+    "answer": "D",
+    "explanationVi": "Cụm \"by + đại từ phản thân\" = tự mình (chủ ngữ \"Mr. Brown\") → himself.",
+    "translationVi": "Ông Brown đã sửa máy in by ______.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-6",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 6,
+    "stem": "The company will open ______ third store next month.",
+    "options": {
+      "A": "it",
+      "B": "its",
+      "C": "it's",
+      "D": "itself"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước cụm danh từ \"third store\", thay cho \"The company\" (số ít) → tính từ sở hữu \"its\" (không nhầm với \"it's\" = it is).",
+    "translationVi": "Công ty sẽ mở cửa hàng thứ ba ______ vào tháng tới.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-7",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-4",
+    "numberInSource": 7,
+    "stem": "______ who wish to join the training should contact Ms. Lee.",
+    "options": {
+      "A": "They",
+      "B": "Them",
+      "C": "Those",
+      "D": "These"
+    },
+    "answer": "C",
+    "explanationVi": "Cấu trúc cố định \"Those who...\" = những người mà... (không dùng They/Them who) → Those.",
+    "translationVi": "______ muốn tham gia khóa đào tạo nên liên hệ cô Lee.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-8",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 8,
+    "stem": "Everyone in the department ______ to attend the safety seminar.",
+    "options": {
+      "A": "need",
+      "B": "needs",
+      "C": "needing",
+      "D": "to need"
+    },
+    "answer": "B",
+    "explanationVi": "Đại từ bất định \"Everyone\" luôn đi với động từ chia số ít → needs.",
+    "translationVi": "Mọi người trong phòng ban ______ tham dự buổi hội thảo về an toàn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-9",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 9,
+    "stem": "Mr. Tanaka and ______ will present the new plan.",
+    "options": {
+      "A": "I",
+      "B": "me",
+      "C": "my",
+      "D": "mine"
+    },
+    "answer": "A",
+    "explanationVi": "Đứng trước động từ \"will present\" làm chủ ngữ cùng với Mr. Tanaka → I.",
+    "translationVi": "Ông Tanaka và ______ sẽ trình bày kế hoạch mới.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-10",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 10,
+    "stem": "The manager asked ______ to finish the report by Monday.",
+    "options": {
+      "A": "we",
+      "B": "us",
+      "C": "our",
+      "D": "ours"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng sau ngoại động từ \"asked\" làm tân ngữ → us.",
+    "translationVi": "Người quản lý đã yêu cầu ______ hoàn thành báo cáo trước thứ Hai.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-11",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-4",
+    "numberInSource": 11,
+    "stem": "Our prices are lower than ______ of other suppliers.",
+    "options": {
+      "A": "that",
+      "B": "those",
+      "C": "this",
+      "D": "these"
+    },
+    "answer": "B",
+    "explanationVi": "Thay thế cho danh từ số nhiều \"prices\" trong cấu trúc so sánh \"______ of\" → those.",
+    "translationVi": "Giá của chúng tôi thấp hơn ______ của các nhà cung cấp khác.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-12",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-4",
+    "numberInSource": 12,
+    "stem": "The quality of this model is better than ______ of the old one.",
+    "options": {
+      "A": "that",
+      "B": "those",
+      "C": "these",
+      "D": "them"
+    },
+    "answer": "A",
+    "explanationVi": "Thay thế cho danh từ không đếm được/số ít \"quality\" trong cấu trúc so sánh \"______ of\" → that.",
+    "translationVi": "Chất lượng của mẫu này tốt hơn ______ của mẫu cũ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-13",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 13,
+    "stem": "We have two printers. One is broken, but ______ works well.",
+    "options": {
+      "A": "another",
+      "B": "other",
+      "C": "the other",
+      "D": "others"
+    },
+    "answer": "C",
+    "explanationVi": "Có 2 máy in: một máy là \"One\", máy còn lại trong 2 cái dùng \"the other\" → the other.",
+    "translationVi": "Chúng tôi có hai máy in. Một máy bị hỏng, nhưng ______ hoạt động tốt.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-14",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 14,
+    "stem": "If this room is not available, we can book ______ one.",
+    "options": {
+      "A": "another",
+      "B": "other",
+      "C": "others",
+      "D": "the others"
+    },
+    "answer": "A",
+    "explanationVi": "Trước danh từ số ít \"one\" (phòng) với nghĩa \"một cái khác\" → another.",
+    "translationVi": "Nếu phòng này không còn trống, chúng ta có thể đặt ______.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-15",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 15,
+    "stem": "Some employees prefer to work from home, while ______ prefer the office.",
+    "options": {
+      "A": "another",
+      "B": "other",
+      "C": "others",
+      "D": "the other"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng một mình làm chủ ngữ cho động từ số nhiều \"prefer\" (những người khác nói chung) → others.",
+    "translationVi": "Một số nhân viên thích làm việc tại nhà, trong khi ______ lại thích làm ở văn phòng.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-16",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 16,
+    "stem": "I didn't receive ______ from the supplier yesterday.",
+    "options": {
+      "A": "something",
+      "B": "anything",
+      "C": "nothing",
+      "D": "everyone"
+    },
+    "answer": "B",
+    "explanationVi": "Câu phủ định (\"didn't receive\") dùng nhóm any- → anything.",
+    "translationVi": "Hôm qua tôi đã không nhận được ______ từ nhà cung cấp.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-17",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 17,
+    "stem": "______ has signed up for the workshop yet, so we may cancel it.",
+    "options": {
+      "A": "Anybody",
+      "B": "Nobody",
+      "C": "Everybody",
+      "D": "Somebody"
+    },
+    "answer": "B",
+    "explanationVi": "Động từ ở dạng khẳng định (\"has signed up\") nhưng mang nghĩa phủ định (\"chưa ai đăng ký nên có thể hủy\") → Nobody.",
+    "translationVi": "______ đăng ký tham gia buổi hội thảo, nên chúng tôi có thể hủy nó.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-18",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 18,
+    "stem": "The two companies have worked with ______ for ten years.",
+    "options": {
+      "A": "each other",
+      "B": "themselves",
+      "C": "another",
+      "D": "the other"
+    },
+    "answer": "A",
+    "explanationVi": "Hai công ty làm việc \"với lẫn nhau\" → each other.",
+    "translationVi": "Hai công ty đã làm việc với ______ trong mười năm.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-19",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-3",
+    "numberInSource": 19,
+    "stem": "Ms. Garcia introduced ______ to the new clients.",
+    "options": {
+      "A": "she",
+      "B": "her",
+      "C": "hers",
+      "D": "herself"
+    },
+    "answer": "D",
+    "explanationVi": "Chủ ngữ (Ms. Garcia) và tân ngữ là cùng một người → đại từ phản thân \"herself\".",
+    "translationVi": "Cô Garcia đã giới thiệu ______ với các khách hàng mới.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-20",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-3",
+    "numberInSource": 20,
+    "stem": "The director ______ will give the opening speech.",
+    "options": {
+      "A": "he",
+      "B": "him",
+      "C": "his",
+      "D": "himself"
+    },
+    "answer": "D",
+    "explanationVi": "Dùng để nhấn mạnh \"chính giám đốc\" sẽ phát biểu → himself.",
+    "translationVi": "Giám đốc ______ sẽ phát biểu khai mạc.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-21",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 21,
+    "stem": "Customers can change ______ passwords online.",
+    "options": {
+      "A": "they",
+      "B": "them",
+      "C": "their",
+      "D": "theirs"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước danh từ \"passwords\", thay cho \"Customers\" → tính từ sở hữu \"their\".",
+    "translationVi": "Khách hàng có thể thay đổi mật khẩu ______ trực tuyến.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-22",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 22,
+    "stem": "The new software is easy to use, and ______ price is reasonable.",
+    "options": {
+      "A": "it",
+      "B": "its",
+      "C": "it's",
+      "D": "itself"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước danh từ \"price\", thay cho \"The new software\" → tính từ sở hữu \"its\".",
+    "translationVi": "Phần mềm mới dễ sử dụng, và giá ______ hợp lý.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-23",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 23,
+    "stem": "If you have any questions, please contact ______ at the front desk.",
+    "options": {
+      "A": "we",
+      "B": "us",
+      "C": "our",
+      "D": "ourselves"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng sau động từ \"contact\" làm tân ngữ → us.",
+    "translationVi": "Nếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ ______ tại quầy lễ tân.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-24",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 24,
+    "stem": "My presentation was short, but ______ was very long.",
+    "options": {
+      "A": "he",
+      "B": "him",
+      "C": "his",
+      "D": "himself"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng một mình làm chủ ngữ, thay cho \"his presentation\" → đại từ sở hữu \"his\".",
+    "translationVi": "Bài thuyết trình của tôi ngắn, nhưng ______ thì rất dài.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-25",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 25,
+    "stem": "Mr. Kim asked ______ assistant to book a hotel room.",
+    "options": {
+      "A": "he",
+      "B": "him",
+      "C": "his",
+      "D": "himself"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước danh từ \"assistant\", thay cho \"Mr. Kim\" → tính từ sở hữu \"his\".",
+    "translationVi": "Ông Kim đã nhờ trợ lý ______ đặt phòng khách sạn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-26",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-4",
+    "numberInSource": 26,
+    "stem": "These new chairs are more comfortable than ______ in the old office.",
+    "options": {
+      "A": "that",
+      "B": "this",
+      "C": "those",
+      "D": "them"
+    },
+    "answer": "C",
+    "explanationVi": "Thay cho danh từ số nhiều \"chairs\" ở văn phòng cũ → those.",
+    "translationVi": "Những chiếc ghế mới này thoải mái hơn ______ ở văn phòng cũ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-27",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-5",
+    "numberInSource": 27,
+    "stem": "Please make sure ______ reads the safety instructions before using the machine.",
+    "options": {
+      "A": "everyone",
+      "B": "anyone",
+      "C": "no one",
+      "D": "each other"
+    },
+    "answer": "A",
+    "explanationVi": "Câu khẳng định mang nghĩa \"mọi người đều đọc hướng dẫn\", đi với động từ số ít \"reads\" → everyone.",
+    "translationVi": "Vui lòng đảm bảo ______ đọc hướng dẫn an toàn trước khi sử dụng máy.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-28",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-3",
+    "numberInSource": 28,
+    "stem": "The staff organized the year-end party by ______.",
+    "options": {
+      "A": "they",
+      "B": "them",
+      "C": "their",
+      "D": "themselves"
+    },
+    "answer": "D",
+    "explanationVi": "Cụm \"by + đại từ phản thân\" (tự mình); \"The staff\" chỉ tập thể nhiều người và câu dùng \"by themselves\" → themselves.",
+    "translationVi": "Các nhân viên đã tổ chức tiệc cuối năm by ______.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-29",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-1",
+    "numberInSource": 29,
+    "stem": "Between you and ______, I think the project will be delayed.",
+    "options": {
+      "A": "I",
+      "B": "me",
+      "C": "my",
+      "D": "mine"
+    },
+    "answer": "B",
+    "explanationVi": "Sau giới từ \"Between\" phải dùng đại từ tân ngữ (\"Between you and me\") → me.",
+    "translationVi": "Nói riêng giữa bạn và ______, tôi nghĩ dự án sẽ bị trễ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "pronoun-30",
+    "lessonId": "pronoun",
+    "sectionId": "pronoun-2",
+    "numberInSource": 30,
+    "stem": "Ms. Chen left ______ laptop in the meeting room.",
+    "options": {
+      "A": "she",
+      "B": "her",
+      "C": "hers",
+      "D": "herself"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước danh từ \"laptop\", thay cho \"Ms. Chen\" → tính từ sở hữu \"her\".",
+    "translationVi": "Cô Chen đã để quên máy tính xách tay ______ trong phòng họp.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-1",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 1,
+    "stem": "The company is looking for ______ candidates with at least three years of experience.",
+    "options": {
+      "A": "qualify",
+      "B": "qualified",
+      "C": "qualification",
+      "D": "qualifying"
+    },
+    "answer": "B",
+    "explanationVi": "Trước danh từ \"candidates\" cần tính từ mang nghĩa \"đủ năng lực\" (phân từ -ed dùng như tính từ) → qualified.",
+    "translationVi": "Công ty đang tìm các ứng viên đủ năng lực với ít nhất ba năm kinh nghiệm.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-2",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 2,
+    "stem": "The new printer is very ______ and easy to use.",
+    "options": {
+      "A": "rely",
+      "B": "reliably",
+      "C": "reliable",
+      "D": "reliability"
+    },
+    "answer": "C",
+    "explanationVi": "Sau động từ \"is\" và trạng từ mức độ \"very\" cần tính từ → reliable.",
+    "translationVi": "Máy in mới rất đáng tin cậy và dễ sử dụng.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-3",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 3,
+    "stem": "Ms. Lee gave an ______ presentation at the conference.",
+    "options": {
+      "A": "impress",
+      "B": "impressive",
+      "C": "impression",
+      "D": "impressively"
+    },
+    "answer": "B",
+    "explanationVi": "Giữa mạo từ \"an\" và danh từ \"presentation\" cần tính từ → impressive.",
+    "translationVi": "Cô Lee đã có một bài thuyết trình ấn tượng tại hội nghị.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-4",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 4,
+    "stem": "All employees must remain ______ during the safety inspection.",
+    "options": {
+      "A": "attentive",
+      "B": "attention",
+      "C": "attentively",
+      "D": "attend"
+    },
+    "answer": "A",
+    "explanationVi": "Sau động từ nối (linking verb) \"remain\" cần tính từ → attentive.",
+    "translationVi": "Tất cả nhân viên phải luôn chú ý trong suốt đợt kiểm tra an toàn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-5",
+    "lessonId": "adjective",
+    "sectionId": "adjective-2",
+    "numberInSource": 5,
+    "stem": "The hotel offers ______ rooms at reasonable prices.",
+    "options": {
+      "A": "comfort",
+      "B": "comfortable",
+      "C": "comfortably",
+      "D": "comforts"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước danh từ \"rooms\" để bổ nghĩa cho danh từ → comfortable.",
+    "translationVi": "Khách sạn cung cấp các phòng thoải mái với giá hợp lý.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-6",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 6,
+    "stem": "Customers were ______ with the quality of the service.",
+    "options": {
+      "A": "satisfy",
+      "B": "satisfying",
+      "C": "satisfaction",
+      "D": "satisfied"
+    },
+    "answer": "D",
+    "explanationVi": "Chỉ cảm xúc của người (\"Customers\") và đi với giới từ \"with\" → satisfied (đuôi -ed).",
+    "translationVi": "Khách hàng hài lòng với chất lượng dịch vụ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-7",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 7,
+    "stem": "The results of the survey were quite ______.",
+    "options": {
+      "A": "surprise",
+      "B": "surprised",
+      "C": "surprising",
+      "D": "surprisingly"
+    },
+    "answer": "C",
+    "explanationVi": "Chủ ngữ là vật/sự việc (\"The results\") gây ra cảm xúc → surprising (đuôi -ing).",
+    "translationVi": "Kết quả khảo sát khá đáng ngạc nhiên.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-8",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 8,
+    "stem": "Please keep all customer information ______.",
+    "options": {
+      "A": "confidential",
+      "B": "confidentially",
+      "C": "confidence",
+      "D": "confide"
+    },
+    "answer": "A",
+    "explanationVi": "Cấu trúc \"keep + tân ngữ + tính từ\" → confidential (bảo mật).",
+    "translationVi": "Vui lòng giữ bảo mật tất cả thông tin khách hàng.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-9",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 9,
+    "stem": "This laptop is ______ than the model we bought last year.",
+    "options": {
+      "A": "light",
+      "B": "lighter",
+      "C": "lightest",
+      "D": "lightly"
+    },
+    "answer": "B",
+    "explanationVi": "Có dấu hiệu so sánh hơn \"than\" và tính từ ngắn \"light\" → lighter.",
+    "translationVi": "Chiếc máy tính xách tay này nhẹ hơn mẫu chúng tôi mua năm ngoái.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-10",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 10,
+    "stem": "It was the ______ sales month in the company's history.",
+    "options": {
+      "A": "successful",
+      "B": "more successful",
+      "C": "most successful",
+      "D": "successfully"
+    },
+    "answer": "C",
+    "explanationVi": "Có \"the\" và phạm vi \"in the company's history\" → so sánh nhất với tính từ dài \"successful\" → most successful.",
+    "translationVi": "Đó là tháng bán hàng thành công nhất trong lịch sử công ty.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-11",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 11,
+    "stem": "The manager is ______ for approving all travel expenses.",
+    "options": {
+      "A": "responsible",
+      "B": "responsibility",
+      "C": "responsibly",
+      "D": "respond"
+    },
+    "answer": "A",
+    "explanationVi": "Cụm tính từ đi với giới từ cố định: \"be responsible for\" (chịu trách nhiệm về) → responsible.",
+    "translationVi": "Người quản lý chịu trách nhiệm phê duyệt tất cả chi phí đi lại.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-12",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 12,
+    "stem": "The museum is ______ to visitors from 9 a.m. to 5 p.m.",
+    "options": {
+      "A": "open",
+      "B": "opening",
+      "C": "opens",
+      "D": "openly"
+    },
+    "answer": "A",
+    "explanationVi": "Sau \"is\" chỉ trạng thái \"mở cửa\" dùng tính từ → open.",
+    "translationVi": "Bảo tàng mở cửa đón khách từ 9 giờ sáng đến 5 giờ chiều.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-13",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 13,
+    "stem": "Our team found the new software extremely ______.",
+    "options": {
+      "A": "use",
+      "B": "useful",
+      "C": "usefully",
+      "D": "usage"
+    },
+    "answer": "B",
+    "explanationVi": "Cấu trúc \"find + tân ngữ + (extremely) + tính từ\" → useful.",
+    "translationVi": "Nhóm chúng tôi thấy phần mềm mới cực kỳ hữu ích.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-14",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 14,
+    "stem": "The marketing director made a ______ decision to cancel the event.",
+    "options": {
+      "A": "wisdom",
+      "B": "wisely",
+      "C": "wise",
+      "D": "wiseness"
+    },
+    "answer": "C",
+    "explanationVi": "Giữa \"a\" và danh từ \"decision\" cần tính từ → wise.",
+    "translationVi": "Giám đốc tiếp thị đã đưa ra một quyết định sáng suốt là hủy sự kiện.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-15",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 15,
+    "stem": "Only ______ members can attend the annual meeting.",
+    "options": {
+      "A": "register",
+      "B": "registration",
+      "C": "registered",
+      "D": "registering"
+    },
+    "answer": "C",
+    "explanationVi": "Trước danh từ \"members\" cần tính từ phân từ -ed mang nghĩa bị động (\"đã đăng ký\") → registered.",
+    "translationVi": "Chỉ những thành viên đã đăng ký mới có thể tham dự cuộc họp thường niên.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-16",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 16,
+    "stem": "The store offers a ______ range of products.",
+    "options": {
+      "A": "wide",
+      "B": "widely",
+      "C": "width",
+      "D": "widen"
+    },
+    "answer": "A",
+    "explanationVi": "Giữa \"a\" và danh từ \"range\" cần tính từ → wide (a wide range of: nhiều loại đa dạng).",
+    "translationVi": "Cửa hàng cung cấp nhiều loại sản phẩm đa dạng.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-17",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 17,
+    "stem": "Mr. Park became ______ with the new procedures after a week.",
+    "options": {
+      "A": "familiarity",
+      "B": "familiar",
+      "C": "familiarly",
+      "D": "familiarize"
+    },
+    "answer": "B",
+    "explanationVi": "Sau động từ nối \"became\" và đi với giới từ \"with\" → familiar (familiar with: quen thuộc với).",
+    "translationVi": "Ông Park đã quen với các quy trình mới sau một tuần.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-18",
+    "lessonId": "adjective",
+    "sectionId": "adjective-4",
+    "numberInSource": 18,
+    "stem": "The staff at the front desk are always ______ and helpful.",
+    "options": {
+      "A": "friend",
+      "B": "friendship",
+      "C": "friendly",
+      "D": "friendliness"
+    },
+    "answer": "C",
+    "explanationVi": "Sau \"are always\" cần tính từ; \"friendly\" có đuôi -ly nhưng là tính từ (thân thiện) → friendly.",
+    "translationVi": "Nhân viên quầy lễ tân luôn thân thiện và nhiệt tình giúp đỡ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-19",
+    "lessonId": "adjective",
+    "sectionId": "adjective-2",
+    "numberInSource": 19,
+    "stem": "Due to ______ weather, the outdoor event was postponed.",
+    "options": {
+      "A": "bad",
+      "B": "badly",
+      "C": "worse than",
+      "D": "worst"
+    },
+    "answer": "A",
+    "explanationVi": "Trước danh từ \"weather\" (không có \"the\" hay \"than\") cần tính từ gốc → bad.",
+    "translationVi": "Do thời tiết xấu, sự kiện ngoài trời đã bị hoãn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-20",
+    "lessonId": "adjective",
+    "sectionId": "adjective-4",
+    "numberInSource": 20,
+    "stem": "The new policy will have a ______ effect on sales.",
+    "options": {
+      "A": "significant",
+      "B": "signify",
+      "C": "significance",
+      "D": "significantly"
+    },
+    "answer": "A",
+    "explanationVi": "Giữa \"a\" và danh từ \"effect\" cần tính từ → significant (đuôi -ant).",
+    "translationVi": "Chính sách mới sẽ có ảnh hưởng đáng kể đến doanh số.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-21",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 21,
+    "stem": "The price of this model is as ______ as the old one.",
+    "options": {
+      "A": "cheap",
+      "B": "cheaper",
+      "C": "cheapest",
+      "D": "cheaply"
+    },
+    "answer": "A",
+    "explanationVi": "Cấu trúc so sánh bằng \"as + adj + as\" giữ nguyên tính từ → cheap.",
+    "translationVi": "Giá của mẫu này rẻ ngang mẫu cũ.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-22",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 22,
+    "stem": "We are looking for someone ______ of leading the project.",
+    "options": {
+      "A": "capably",
+      "B": "capable",
+      "C": "capability",
+      "D": "capableness"
+    },
+    "answer": "B",
+    "explanationVi": "Sau đại từ bất định \"someone\" dùng tính từ, và cụm cố định \"capable of\" → capable.",
+    "translationVi": "Chúng tôi đang tìm một người có khả năng dẫn dắt dự án.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-23",
+    "lessonId": "adjective",
+    "sectionId": "adjective-2",
+    "numberInSource": 23,
+    "stem": "The report contains ______ information about the market.",
+    "options": {
+      "A": "value",
+      "B": "valuable",
+      "C": "valuably",
+      "D": "valuation"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước danh từ không đếm được \"information\" cần tính từ → valuable.",
+    "translationVi": "Báo cáo chứa thông tin có giá trị về thị trường.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-24",
+    "lessonId": "adjective",
+    "sectionId": "adjective-4",
+    "numberInSource": 24,
+    "stem": "The training session is ______ for all new employees.",
+    "options": {
+      "A": "mandatory",
+      "B": "mandate",
+      "C": "mandatorily",
+      "D": "mandates"
+    },
+    "answer": "A",
+    "explanationVi": "Sau động từ \"is\" cần tính từ → mandatory (đuôi -ory, bắt buộc).",
+    "translationVi": "Buổi đào tạo là bắt buộc đối với tất cả nhân viên mới.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-25",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 25,
+    "stem": "Employees who work overtime are ______ for additional pay.",
+    "options": {
+      "A": "eligibility",
+      "B": "eligibly",
+      "C": "eligible",
+      "D": "elect"
+    },
+    "answer": "C",
+    "explanationVi": "Sau \"are\" và đi với giới từ \"for\" → eligible (be eligible for: đủ điều kiện).",
+    "translationVi": "Nhân viên làm thêm giờ đủ điều kiện nhận thêm tiền.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-26",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 26,
+    "stem": "The company reported a ______ increase in profits this quarter.",
+    "options": {
+      "A": "considerably",
+      "B": "considerate",
+      "C": "consider",
+      "D": "considerable"
+    },
+    "answer": "D",
+    "explanationVi": "Trước danh từ \"increase\" cần tính từ mang nghĩa \"đáng kể\" → considerable (phân biệt với \"considerate\": chu đáo).",
+    "translationVi": "Công ty báo cáo lợi nhuận tăng đáng kể trong quý này.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-27",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 27,
+    "stem": "This car is very ______ because it uses less fuel.",
+    "options": {
+      "A": "economy",
+      "B": "economical",
+      "C": "economic",
+      "D": "economically"
+    },
+    "answer": "B",
+    "explanationVi": "Sau \"is very\" cần tính từ mang nghĩa \"tiết kiệm\" (vì tốn ít nhiên liệu hơn) → economical (phân biệt với \"economic\": thuộc kinh tế).",
+    "translationVi": "Chiếc xe này rất tiết kiệm vì nó tốn ít nhiên liệu hơn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-28",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 28,
+    "stem": "The team worked ______ to finish the project on time.",
+    "options": {
+      "A": "efficient",
+      "B": "efficiency",
+      "C": "more efficient",
+      "D": "efficiently"
+    },
+    "answer": "D",
+    "explanationVi": "Bổ nghĩa cho động từ thường \"worked\" (làm việc như thế nào?) nên phải dùng trạng từ → efficiently.",
+    "translationVi": "Nhóm đã làm việc hiệu quả để hoàn thành dự án đúng hạn.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-29",
+    "lessonId": "adjective",
+    "sectionId": "adjective-5",
+    "numberInSource": 29,
+    "stem": "Please read the ______ version of the contract before signing it.",
+    "options": {
+      "A": "revise",
+      "B": "revision",
+      "C": "revising",
+      "D": "revised"
+    },
+    "answer": "D",
+    "explanationVi": "Trước danh từ \"version\" cần tính từ phân từ -ed mang nghĩa bị động (\"đã được sửa đổi\") → revised.",
+    "translationVi": "Vui lòng đọc bản hợp đồng đã được sửa đổi trước khi ký.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adjective-30",
+    "lessonId": "adjective",
+    "sectionId": "adjective-3",
+    "numberInSource": 30,
+    "stem": "The conference room is too ______ for 50 people.",
+    "options": {
+      "A": "small",
+      "B": "smaller",
+      "C": "smallest",
+      "D": "smallness"
+    },
+    "answer": "A",
+    "explanationVi": "Sau \"is too\" cần tính từ nguyên mẫu (không so sánh) → small.",
+    "translationVi": "Phòng hội nghị quá nhỏ đối với 50 người.",
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-1",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 1,
+    "stem": "The manager ______ checked the report before the meeting.",
+    "options": {
+      "A": "careful",
+      "B": "carefully",
+      "C": "care",
+      "D": "carefulness"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước động từ thường \"checked\" để bổ nghĩa cách thức kiểm tra → trạng từ \"carefully\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-2",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 2,
+    "stem": "Our new website is ______ easy to use.",
+    "options": {
+      "A": "extreme",
+      "B": "extremes",
+      "C": "extremely",
+      "D": "extremity"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước tính từ \"easy\" để chỉ mức độ → trạng từ \"extremely\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-3",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 3,
+    "stem": "The company has ______ opened a new office in Da Nang.",
+    "options": {
+      "A": "recent",
+      "B": "recently",
+      "C": "recentness",
+      "D": "more recent"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng giữa trợ động từ \"has\" và động từ chính \"opened\" → trạng từ \"recently\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-4",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 4,
+    "stem": "Ms. Lan speaks English very ______.",
+    "options": {
+      "A": "fluent",
+      "B": "fluency",
+      "C": "fluently",
+      "D": "more fluent"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng sau động từ thường + tân ngữ (\"speaks English\") và sau \"very\" → trạng từ \"fluently\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-5",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 5,
+    "stem": "______, the train arrived on time despite the heavy rain.",
+    "options": {
+      "A": "Fortune",
+      "B": "Fortunate",
+      "C": "Fortunately",
+      "D": "Fortunes"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng đầu câu trước dấu phẩy để bổ nghĩa cho cả câu → trạng từ \"Fortunately\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-6",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-3",
+    "part": "A",
+    "numberInSource": 6,
+    "stem": "The new employees worked ______ to finish the project.",
+    "options": {
+      "A": "hard",
+      "B": "hardly",
+      "C": "hardness",
+      "D": "hardship"
+    },
+    "answer": "A",
+    "explanationVi": "Bổ nghĩa cho động từ \"worked\" với nghĩa \"chăm chỉ\" → trạng từ \"hard\" (tránh bẫy \"hardly\" = hầu như không).",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-7",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-3",
+    "part": "A",
+    "numberInSource": 7,
+    "stem": "Mr. Nam did his job very ______ last month.",
+    "options": {
+      "A": "good",
+      "B": "well",
+      "C": "goodness",
+      "D": "best"
+    },
+    "answer": "B",
+    "explanationVi": "Bổ nghĩa cho động từ \"did\" sau \"very\" → trạng từ bất quy tắc của \"good\" là \"well\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-8",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 8,
+    "stem": "The meeting room is ______ cleaned by the staff.",
+    "options": {
+      "A": "regular",
+      "B": "regularly",
+      "C": "regularity",
+      "D": "regulate"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng giữa \"is\" và V3 \"cleaned\" trong câu bị động → trạng từ \"regularly\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-9",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-4",
+    "part": "A",
+    "numberInSource": 9,
+    "stem": "The sales team is ______ working on a new marketing plan.",
+    "options": {
+      "A": "current",
+      "B": "currently",
+      "C": "currency",
+      "D": "currents"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng giữa \"is\" và V-ing \"working\" → trạng từ \"currently\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-10",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-1",
+    "part": "A",
+    "numberInSource": 10,
+    "stem": "This printer works ______ than the old one.",
+    "options": {
+      "A": "quick",
+      "B": "quickly",
+      "C": "more quickly",
+      "D": "most quickly"
+    },
+    "answer": "C",
+    "explanationVi": "Bổ nghĩa cho động từ \"works\" (cần trạng từ) và có dấu hiệu so sánh hơn \"than\" → \"more quickly\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-11",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 11,
+    "stem": "The ______ of the new product will be next month.",
+    "options": {
+      "A": "introduce",
+      "B": "introduction",
+      "C": "introductory",
+      "D": "introduced"
+    },
+    "answer": "B",
+    "explanationVi": "Giữa \"The ______ of\" cần danh từ → introduction.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-12",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 12,
+    "stem": "Ms. Hoa sent the documents to ______ yesterday.",
+    "options": {
+      "A": "I",
+      "B": "my",
+      "C": "me",
+      "D": "mine"
+    },
+    "answer": "C",
+    "explanationVi": "Sau giới từ \"to\" cần đại từ tân ngữ → me.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-13",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 13,
+    "stem": "The hotel staff were very ______ to all guests.",
+    "options": {
+      "A": "help",
+      "B": "helpful",
+      "C": "helpfully",
+      "D": "helpfulness"
+    },
+    "answer": "B",
+    "explanationVi": "Sau động từ to be \"were\" và \"very\" cần tính từ → helpful.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-14",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 14,
+    "stem": "Please read the instructions ______ before using the machine.",
+    "options": {
+      "A": "careful",
+      "B": "care",
+      "C": "carefully",
+      "D": "caring"
+    },
+    "answer": "C",
+    "explanationVi": "Câu đã đủ S + V + O (\"read the instructions\"), chỗ trống bổ nghĩa cách thức cho động từ \"read\" → trạng từ \"carefully\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-15",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 15,
+    "stem": "Mr. Tuan and ______ assistant will visit the factory tomorrow.",
+    "options": {
+      "A": "he",
+      "B": "him",
+      "C": "his",
+      "D": "himself"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước danh từ \"assistant\" cần tính từ sở hữu → his.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-16",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 16,
+    "stem": "We received many ______ from customers about the new service.",
+    "options": {
+      "A": "complain",
+      "B": "complaints",
+      "C": "complained",
+      "D": "complaining"
+    },
+    "answer": "B",
+    "explanationVi": "Sau \"many\" cần danh từ đếm được số nhiều → complaints.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-17",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 17,
+    "stem": "The company offers ______ prices for students.",
+    "options": {
+      "A": "special",
+      "B": "specially",
+      "C": "specialize",
+      "D": "specialty"
+    },
+    "answer": "A",
+    "explanationVi": "Đứng trước danh từ \"prices\" để bổ nghĩa cho danh từ → tính từ \"special\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-18",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 18,
+    "stem": "The customer service staff are always ______ to visitors.",
+    "options": {
+      "A": "friend",
+      "B": "friendly",
+      "C": "friendship",
+      "D": "friendliness"
+    },
+    "answer": "B",
+    "explanationVi": "Sau \"are always\" cần tính từ; \"friendly\" là tính từ đuôi -ly → friendly.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-19",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 19,
+    "stem": "This laptop is mine, and that one is ______.",
+    "options": {
+      "A": "you",
+      "B": "your",
+      "C": "yours",
+      "D": "yourself"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng một mình sau \"is\" (thay cho \"your laptop\") cần đại từ sở hữu → yours.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-20",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 20,
+    "stem": "The price of fuel has increased ______ this year.",
+    "options": {
+      "A": "significant",
+      "B": "significantly",
+      "C": "significance",
+      "D": "signify"
+    },
+    "answer": "B",
+    "explanationVi": "Bổ nghĩa cho động từ \"has increased\" → trạng từ \"significantly\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-21",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 21,
+    "stem": "All ______ must wear their ID cards at work.",
+    "options": {
+      "A": "employ",
+      "B": "employment",
+      "C": "employees",
+      "D": "employed"
+    },
+    "answer": "C",
+    "explanationVi": "Sau \"All\" và đối chiếu với \"their ID cards\" → danh từ chỉ người số nhiều \"employees\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-22",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 22,
+    "stem": "The manager wrote the report ______.",
+    "options": {
+      "A": "her",
+      "B": "herself",
+      "C": "she",
+      "D": "hers"
+    },
+    "answer": "B",
+    "explanationVi": "Cuối câu đã đủ thành phần, dùng đại từ phản thân để nhấn mạnh \"chính cô ấy đã tự viết\" → herself.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-23",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 23,
+    "stem": "The new software makes our work more ______.",
+    "options": {
+      "A": "efficient",
+      "B": "efficiently",
+      "C": "efficiency",
+      "D": "efficiencies"
+    },
+    "answer": "A",
+    "explanationVi": "Cấu trúc \"make + tân ngữ (our work) + (more) + tính từ\" → efficient.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-24",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 24,
+    "stem": "The meeting was postponed because of the ______ of the director.",
+    "options": {
+      "A": "absent",
+      "B": "absence",
+      "C": "absently",
+      "D": "absented"
+    },
+    "answer": "B",
+    "explanationVi": "Giữa \"the ______ of\" (sau \"because of\") cần danh từ → absence (sự vắng mặt).",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-25",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 25,
+    "stem": "Ms. Mai is busy today, so ______ cannot attend the meeting.",
+    "options": {
+      "A": "she",
+      "B": "her",
+      "C": "hers",
+      "D": "herself"
+    },
+    "answer": "A",
+    "explanationVi": "Đứng trước động từ \"cannot attend\" làm chủ ngữ, thay cho \"Ms. Mai\" → she.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-26",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 26,
+    "stem": "The results of the survey were ______ surprising.",
+    "options": {
+      "A": "total",
+      "B": "totally",
+      "C": "totals",
+      "D": "totality"
+    },
+    "answer": "B",
+    "explanationVi": "Đứng trước tính từ \"surprising\" để bổ nghĩa cho tính từ → trạng từ \"totally\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-27",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 27,
+    "stem": "We need a ______ answer from the supplier by Friday.",
+    "options": {
+      "A": "quick",
+      "B": "quickly",
+      "C": "quickness",
+      "D": "quicken"
+    },
+    "answer": "A",
+    "explanationVi": "Giữa \"a\" và danh từ \"answer\" cần tính từ → quick.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-28",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 28,
+    "stem": "Thank you for your ______ in our company.",
+    "options": {
+      "A": "interest",
+      "B": "interested",
+      "C": "interesting",
+      "D": "interestingly"
+    },
+    "answer": "A",
+    "explanationVi": "Sau tính từ sở hữu \"your\" cần danh từ → interest.",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-29",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 29,
+    "stem": "Mr. Long ______ agreed to help the new staff.",
+    "options": {
+      "A": "happy",
+      "B": "happiness",
+      "C": "happily",
+      "D": "happier"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng trước động từ thường \"agreed\" để bổ nghĩa cách thức → trạng từ \"happily\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  },
+  {
+    "id": "adverb-30",
+    "lessonId": "adverb",
+    "sectionId": "adverb-1-7",
+    "part": "B",
+    "numberInSource": 30,
+    "stem": "The conference was ______ organized, and everyone enjoyed it.",
+    "options": {
+      "A": "success",
+      "B": "successful",
+      "C": "successfully",
+      "D": "succeed"
+    },
+    "answer": "C",
+    "explanationVi": "Đứng giữa \"was\" và V3 \"organized\" trong câu bị động → trạng từ \"successfully\".",
+    "translationVi": null,
+    "answerStatus": "ai-generated"
+  }
+]

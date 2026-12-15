@@ -1,0 +1,9286 @@
+[
+  {
+    "id": "access-n",
+    "term": "access",
+    "pos": "n",
+    "meaningVi": "quyền truy cập, lối vào",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "accessible",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "accounting-n",
+    "term": "accounting",
+    "pos": "n",
+    "meaningVi": "kế toán (lĩnh vực)",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "advertising-n",
+    "term": "advertising",
+    "pos": "n",
+    "meaningVi": "quảng cáo (lĩnh vực)",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "advertise",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "advice-n",
+    "term": "advice",
+    "pos": "n",
+    "meaningVi": "lời khuyên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "advise",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "agreement-n",
+    "term": "agreement",
+    "pos": "n",
+    "meaningVi": "thỏa thuận",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "agree",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "alternative-n",
+    "term": "alternative",
+    "pos": "n",
+    "meaningVi": "phương án thay thế",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -ive",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "analysis-n",
+    "term": "analysis",
+    "pos": "n",
+    "meaningVi": "sự phân tích",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "analyses",
+    "related": [
+      {
+        "term": "analyze",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "applicant-n",
+    "term": "applicant",
+    "pos": "n",
+    "meaningVi": "người nộp đơn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "apply",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "application-n",
+    "term": "application",
+    "pos": "n",
+    "meaningVi": "đơn, sự nộp đơn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "apply",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "approval-n",
+    "term": "approval",
+    "pos": "n",
+    "meaningVi": "sự phê duyệt",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -al",
+    "related": [
+      {
+        "term": "approve",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "arrival-n",
+    "term": "arrival",
+    "pos": "n",
+    "meaningVi": "sự đến",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -al",
+    "related": [
+      {
+        "term": "arrive",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "attendance-n",
+    "term": "attendance",
+    "pos": "n",
+    "meaningVi": "sự tham dự, số người tham dự",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "attend",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "attendee-n",
+    "term": "attendee",
+    "pos": "n",
+    "meaningVi": "người tham dự",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "attend",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "availability-n",
+    "term": "availability",
+    "pos": "n",
+    "meaningVi": "sự sẵn có",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "available",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "awareness-n",
+    "term": "awareness",
+    "pos": "n",
+    "meaningVi": "sự nhận thức",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "aware",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "baggage-n",
+    "term": "baggage",
+    "pos": "n",
+    "meaningVi": "hành lý",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [
+      "luggage"
+    ],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "branch-n",
+    "term": "branch",
+    "pos": "n",
+    "meaningVi": "chi nhánh",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "branches",
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "candidate-n",
+    "term": "candidate",
+    "pos": "n",
+    "meaningVi": "ứng viên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "candidacy",
+        "pos": "n",
+        "meaningVi": "sự ứng cử"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "child-n",
+    "term": "child",
+    "pos": "n",
+    "meaningVi": "trẻ em",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "children",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "client-n",
+    "term": "client",
+    "pos": "n",
+    "meaningVi": "khách hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "closure-n",
+    "term": "closure",
+    "pos": "n",
+    "meaningVi": "sự đóng cửa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "close",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "company-n",
+    "term": "company",
+    "pos": "n",
+    "meaningVi": "công ty",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "companies",
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "competition-n",
+    "term": "competition",
+    "pos": "n",
+    "meaningVi": "sự cạnh tranh, cuộc thi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "compete",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "competitor-n",
+    "term": "competitor",
+    "pos": "n",
+    "meaningVi": "đối thủ | đối thủ cạnh tranh",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "compete",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "complaint-n",
+    "term": "complaint",
+    "pos": "n",
+    "meaningVi": "lời phàn nàn | lời phàn nàn, khiếu nại | khiếu nại",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "complain",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "confirmation-n",
+    "term": "confirmation",
+    "pos": "n",
+    "meaningVi": "sự xác nhận",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "confirm",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "consultant-n",
+    "term": "consultant",
+    "pos": "n",
+    "meaningVi": "chuyên gia tư vấn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "consult",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "consultation-n",
+    "term": "consultation",
+    "pos": "n",
+    "meaningVi": "buổi tư vấn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "consult",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "contract-n",
+    "term": "contract",
+    "pos": "n",
+    "meaningVi": "hợp đồng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "cooperation-n",
+    "term": "cooperation",
+    "pos": "n",
+    "meaningVi": "sự hợp tác",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "cooperate",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "criterion-n",
+    "term": "criterion",
+    "pos": "n",
+    "meaningVi": "tiêu chí",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "criteria",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "customer-n",
+    "term": "customer",
+    "pos": "n",
+    "meaningVi": "khách hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "decision-n",
+    "term": "decision",
+    "pos": "n",
+    "meaningVi": "quyết định",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "decide",
+        "pos": "v"
+      },
+      {
+        "term": "decisive",
+        "pos": "adj"
+      },
+      {
+        "term": "decisively",
+        "pos": "adv"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "delivery-n",
+    "term": "delivery",
+    "pos": "n",
+    "meaningVi": "sự giao hàng | việc giao hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "deliveries",
+    "related": [
+      {
+        "term": "deliver",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "development-n",
+    "term": "development",
+    "pos": "n",
+    "meaningVi": "sự phát triển",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "develop",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "director-n",
+    "term": "director",
+    "pos": "n",
+    "meaningVi": "giám đốc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "direct",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "doubt-n",
+    "term": "doubt",
+    "pos": "n",
+    "meaningVi": "sự nghi ngờ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "doubtful",
+        "pos": "adj"
+      },
+      {
+        "term": "doubtfully",
+        "pos": "adv"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "effectiveness-n",
+    "term": "effectiveness",
+    "pos": "n",
+    "meaningVi": "tính hiệu quả",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "effective",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "employee-n",
+    "term": "employee",
+    "pos": "n",
+    "meaningVi": "nhân viên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [
+      "staff"
+    ],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "employ",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "employer-n",
+    "term": "employer",
+    "pos": "n",
+    "meaningVi": "người sử dụng lao động",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "employ",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "employment-n",
+    "term": "employment",
+    "pos": "n",
+    "meaningVi": "việc làm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "employ",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "equipment-n",
+    "term": "equipment",
+    "pos": "n",
+    "meaningVi": "thiết bị",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "equip",
+        "pos": "v"
+      },
+      {
+        "term": "equipped",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "executive-n",
+    "term": "executive",
+    "pos": "n",
+    "meaningVi": "giám đốc điều hành",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -ive",
+    "isPerson": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "experience-n",
+    "term": "experience",
+    "pos": "n",
+    "meaningVi": "kinh nghiệm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "không đếm được khi mang nghĩa kinh nghiệm",
+    "uncountable": true,
+    "related": [
+      {
+        "term": "experienced",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "factory-n",
+    "term": "factory",
+    "pos": "n",
+    "meaningVi": "nhà máy",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "failure-n",
+    "term": "failure",
+    "pos": "n",
+    "meaningVi": "sự thất bại",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "fail",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "feedback-n",
+    "term": "feedback",
+    "pos": "n",
+    "meaningVi": "phản hồi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "furniture-n",
+    "term": "furniture",
+    "pos": "n",
+    "meaningVi": "đồ nội thất",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "guest-n",
+    "term": "guest",
+    "pos": "n",
+    "meaningVi": "khách (khách sạn, sự kiện) | khách",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "helmet-n",
+    "term": "helmet",
+    "pos": "n",
+    "meaningVi": "mũ bảo hộ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "holiday-n",
+    "term": "holiday",
+    "pos": "n",
+    "meaningVi": "ngày lễ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "holidays",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "housing-n",
+    "term": "housing",
+    "pos": "n",
+    "meaningVi": "nhà ở",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "information-n",
+    "term": "information",
+    "pos": "n",
+    "meaningVi": "thông tin",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "inform",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "interest-n",
+    "term": "interest",
+    "pos": "n",
+    "meaningVi": "sự quan tâm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "interested",
+        "pos": "adj"
+      },
+      {
+        "term": "interesting",
+        "pos": "adj"
+      },
+      {
+        "term": "interestingly",
+        "pos": "adv"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "knowledge-n",
+    "term": "knowledge",
+    "pos": "n",
+    "meaningVi": "kiến thức",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "know",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "leader-n",
+    "term": "leader",
+    "pos": "n",
+    "meaningVi": "người lãnh đạo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "lead",
+        "pos": "v"
+      },
+      {
+        "term": "leading",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "leadership-n",
+    "term": "leadership",
+    "pos": "n",
+    "meaningVi": "năng lực lãnh đạo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "lead",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "location-n",
+    "term": "location",
+    "pos": "n",
+    "meaningVi": "vị trí, địa điểm | vị trí",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "locate",
+        "pos": "v"
+      },
+      {
+        "term": "located",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "machinery-n",
+    "term": "machinery",
+    "pos": "n",
+    "meaningVi": "máy móc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "machine",
+        "pos": "n"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "man-n",
+    "term": "man",
+    "pos": "n",
+    "meaningVi": "người đàn ông",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "men",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "management-n",
+    "term": "management",
+    "pos": "n",
+    "meaningVi": "sự quản lý, ban quản lý",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "manage",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "manager-n",
+    "term": "manager",
+    "pos": "n",
+    "meaningVi": "người quản lý",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "manage",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "marketing-n",
+    "term": "marketing",
+    "pos": "n",
+    "meaningVi": "tiếp thị",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "meeting-n",
+    "term": "meeting",
+    "pos": "n",
+    "meaningVi": "cuộc họp",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "meet",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "member-n",
+    "term": "member",
+    "pos": "n",
+    "meaningVi": "thành viên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "membership-n",
+    "term": "membership",
+    "pos": "n",
+    "meaningVi": "tư cách thành viên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "merchandise-n",
+    "term": "merchandise",
+    "pos": "n",
+    "meaningVi": "hàng hóa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "objective-n",
+    "term": "objective",
+    "pos": "n",
+    "meaningVi": "mục tiêu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -ive",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "opening-n",
+    "term": "opening",
+    "pos": "n",
+    "meaningVi": "sự khai trương; vị trí còn trống",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "open",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "order-n",
+    "term": "order",
+    "pos": "n",
+    "meaningVi": "đơn hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "package-n",
+    "term": "package",
+    "pos": "n",
+    "meaningVi": "gói hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "pack",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "participant-n",
+    "term": "participant",
+    "pos": "n",
+    "meaningVi": "người tham gia",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "participate",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "participation-n",
+    "term": "participation",
+    "pos": "n",
+    "meaningVi": "sự tham gia",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "participate",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "partner-n",
+    "term": "partner",
+    "pos": "n",
+    "meaningVi": "đối tác",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "partnership-n",
+    "term": "partnership",
+    "pos": "n",
+    "meaningVi": "quan hệ đối tác",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "payment-n",
+    "term": "payment",
+    "pos": "n",
+    "meaningVi": "sự thanh toán",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "pay",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "performance-n",
+    "term": "performance",
+    "pos": "n",
+    "meaningVi": "hiệu suất, kết quả làm việc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "perform",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "person-n",
+    "term": "person",
+    "pos": "n",
+    "meaningVi": "người",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "people",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "plan-n",
+    "term": "plan",
+    "pos": "n",
+    "meaningVi": "kế hoạch",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "position-n",
+    "term": "position",
+    "pos": "n",
+    "meaningVi": "vị trí công việc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "presentation-n",
+    "term": "presentation",
+    "pos": "n",
+    "meaningVi": "bài thuyết trình",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "present",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "priority-n",
+    "term": "priority",
+    "pos": "n",
+    "meaningVi": "sự ưu tiên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "procedure-n",
+    "term": "procedure",
+    "pos": "n",
+    "meaningVi": "quy trình, thủ tục",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "proceed",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "production-n",
+    "term": "production",
+    "pos": "n",
+    "meaningVi": "sự sản xuất, sản lượng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "produce",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "productivity-n",
+    "term": "productivity",
+    "pos": "n",
+    "meaningVi": "năng suất",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "productive",
+        "pos": "adj"
+      },
+      {
+        "term": "productively",
+        "pos": "adv"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "promotion-n",
+    "term": "promotion",
+    "pos": "n",
+    "meaningVi": "sự thăng chức, khuyến mãi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "promote",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "proposal-n",
+    "term": "proposal",
+    "pos": "n",
+    "meaningVi": "đề xuất",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -al",
+    "related": [
+      {
+        "term": "propose",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "quality-n",
+    "term": "quality",
+    "pos": "n",
+    "meaningVi": "chất lượng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "readiness-n",
+    "term": "readiness",
+    "pos": "n",
+    "meaningVi": "sự sẵn sàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "ready",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "reduction-n",
+    "term": "reduction",
+    "pos": "n",
+    "meaningVi": "sự giảm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "reduce",
+        "pos": "v"
+      },
+      {
+        "term": "reduced",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "reference-n",
+    "term": "reference",
+    "pos": "n",
+    "meaningVi": "sự tham khảo, thư giới thiệu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "refer",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "regulation-n",
+    "term": "regulation",
+    "pos": "n",
+    "meaningVi": "quy định",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "regulate",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "renewal-n",
+    "term": "renewal",
+    "pos": "n",
+    "meaningVi": "sự gia hạn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -al",
+    "related": [
+      {
+        "term": "renew",
+        "pos": "v"
+      },
+      {
+        "term": "renewable",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "report-n",
+    "term": "report",
+    "pos": "n",
+    "meaningVi": "báo cáo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "representative-n",
+    "term": "representative",
+    "pos": "n",
+    "meaningVi": "người đại diện",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "note": "danh từ đuôi -ive",
+    "isPerson": true,
+    "related": [
+      {
+        "term": "represent",
+        "pos": "v"
+      },
+      {
+        "term": "representation",
+        "pos": "n",
+        "meaningVi": "sự đại diện"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "request-n",
+    "term": "request",
+    "pos": "n",
+    "meaningVi": "yêu cầu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "research-n",
+    "term": "research",
+    "pos": "n",
+    "meaningVi": "nghiên cứu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "resume-n",
+    "term": "resume",
+    "pos": "n",
+    "meaningVi": "sơ yếu lý lịch (CV)",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "safety-n",
+    "term": "safety",
+    "pos": "n",
+    "meaningVi": "sự an toàn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "safe",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "satisfaction-n",
+    "term": "satisfaction",
+    "pos": "n",
+    "meaningVi": "sự hài lòng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "satisfy",
+        "pos": "v"
+      },
+      {
+        "term": "satisfied",
+        "pos": "adj"
+      },
+      {
+        "term": "satisfying",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "seating-n",
+    "term": "seating",
+    "pos": "n",
+    "meaningVi": "chỗ ngồi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "security-n",
+    "term": "security",
+    "pos": "n",
+    "meaningVi": "sự an ninh",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "secure",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "shipment-n",
+    "term": "shipment",
+    "pos": "n",
+    "meaningVi": "lô hàng, sự vận chuyển",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "ship",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "shortage-n",
+    "term": "shortage",
+    "pos": "n",
+    "meaningVi": "sự thiếu hụt",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "short",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "software-n",
+    "term": "software",
+    "pos": "n",
+    "meaningVi": "phần mềm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "specialist-n",
+    "term": "specialist",
+    "pos": "n",
+    "meaningVi": "chuyên gia",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "special",
+        "pos": "adj"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "staff-n",
+    "term": "staff",
+    "pos": "n",
+    "meaningVi": "nhân viên (cả tập thể)",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "stationery-n",
+    "term": "stationery",
+    "pos": "n",
+    "meaningVi": "văn phòng phẩm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "storage-n",
+    "term": "storage",
+    "pos": "n",
+    "meaningVi": "sự lưu trữ, kho chứa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "store",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "supervision-n",
+    "term": "supervision",
+    "pos": "n",
+    "meaningVi": "sự giám sát",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "supervise",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "supervisor-n",
+    "term": "supervisor",
+    "pos": "n",
+    "meaningVi": "người giám sát",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "supervise",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "supplier-n",
+    "term": "supplier",
+    "pos": "n",
+    "meaningVi": "nhà cung cấp",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "supply",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "survey-n",
+    "term": "survey",
+    "pos": "n",
+    "meaningVi": "khảo sát | cuộc khảo sát",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "surveys",
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "tax-n",
+    "term": "tax",
+    "pos": "n",
+    "meaningVi": "thuế",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "taxes",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "training-n",
+    "term": "training",
+    "pos": "n",
+    "meaningVi": "sự đào tạo | khóa đào tạo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "uncountable": true,
+    "related": [
+      {
+        "term": "train",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "visitor-n",
+    "term": "visitor",
+    "pos": "n",
+    "meaningVi": "khách tham quan",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "isPerson": true,
+    "related": [
+      {
+        "term": "visit",
+        "pos": "v"
+      }
+    ],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "warehouse-n",
+    "term": "warehouse",
+    "pos": "n",
+    "meaningVi": "nhà kho",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "woman-n",
+    "term": "woman",
+    "pos": "n",
+    "meaningVi": "người phụ nữ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "women",
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "access-to-phrase",
+    "term": "access to",
+    "pos": "phrase",
+    "meaningVi": "quyền sử dụng, lối vào (cái gì)",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "annual-conference-phrase",
+    "term": "annual conference",
+    "pos": "phrase",
+    "meaningVi": "hội nghị thường niên",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "application-form-phrase",
+    "term": "application form",
+    "pos": "phrase",
+    "meaningVi": "mẫu đơn đăng ký",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "complaint-about-phrase",
+    "term": "complaint about",
+    "pos": "phrase",
+    "meaningVi": "lời phàn nàn về",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "confirmation-email-phrase",
+    "term": "confirmation email",
+    "pos": "phrase",
+    "meaningVi": "email xác nhận",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "customer-satisfaction-phrase",
+    "term": "customer satisfaction",
+    "pos": "phrase",
+    "meaningVi": "sự hài lòng của khách hàng",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "customs-office-phrase",
+    "term": "customs office",
+    "pos": "phrase",
+    "meaningVi": "văn phòng hải quan",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "experience-in-phrase",
+    "term": "experience in",
+    "pos": "phrase",
+    "meaningVi": "kinh nghiệm trong (lĩnh vực)",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "expiration-date-phrase",
+    "term": "expiration date",
+    "pos": "phrase",
+    "meaningVi": "ngày hết hạn",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "fitness-center-phrase",
+    "term": "fitness center",
+    "pos": "phrase",
+    "meaningVi": "phòng tập thể dục",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "id-card-phrase",
+    "term": "ID card",
+    "pos": "phrase",
+    "meaningVi": "thẻ căn cước, thẻ nhân viên",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "interest-in-phrase",
+    "term": "interest in",
+    "pos": "phrase",
+    "meaningVi": "sự quan tâm đến",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "job-opening-phrase",
+    "term": "job opening",
+    "pos": "phrase",
+    "meaningVi": "vị trí tuyển dụng",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "product-line-phrase",
+    "term": "product line",
+    "pos": "phrase",
+    "meaningVi": "dòng sản phẩm",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "project-management-phrase",
+    "term": "project management",
+    "pos": "phrase",
+    "meaningVi": "quản lý dự án",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "responsible-for-phrase",
+    "term": "responsible for",
+    "pos": "phrase",
+    "meaningVi": "chịu trách nhiệm về",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "safety-regulations-phrase",
+    "term": "safety regulations",
+    "pos": "phrase",
+    "meaningVi": "quy định an toàn",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "sales-department-phrase",
+    "term": "sales department",
+    "pos": "phrase",
+    "meaningVi": "phòng kinh doanh",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "sales-representative-phrase",
+    "term": "sales representative",
+    "pos": "phrase",
+    "meaningVi": "nhân viên kinh doanh",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "savings-account-phrase",
+    "term": "savings account",
+    "pos": "phrase",
+    "meaningVi": "tài khoản tiết kiệm",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "thank-you-for-phrase",
+    "term": "thank you for",
+    "pos": "phrase",
+    "meaningVi": "cảm ơn vì",
+    "group": "DANH TỪ GHÉP VÀ CỤM TỪ CỐ ĐỊNH",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "additional-adj",
+    "term": "additional",
+    "pos": "adj",
+    "meaningVi": "thêm, bổ sung",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "annual-adj",
+    "term": "annual",
+    "pos": "adj",
+    "meaningVi": "hằng năm",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "announce-v",
+    "term": "announce",
+    "pos": "v",
+    "meaningVi": "thông báo | công bố, thông báo | công bố",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "apply-for-v",
+    "term": "apply for",
+    "pos": "v",
+    "meaningVi": "nộp đơn, ứng tuyển",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "approve-v",
+    "term": "approve",
+    "pos": "v",
+    "meaningVi": "phê duyệt",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "contact-v",
+    "term": "contact",
+    "pos": "v",
+    "meaningVi": "liên hệ",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "delayed-adj",
+    "term": "delayed",
+    "pos": "adj",
+    "meaningVi": "bị trễ, bị hoãn",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "discuss-v",
+    "term": "discuss",
+    "pos": "v",
+    "meaningVi": "thảo luận",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "expect-v",
+    "term": "expect",
+    "pos": "v",
+    "meaningVi": "kỳ vọng, dự kiến",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "extensive-adj",
+    "term": "extensive",
+    "pos": "adj",
+    "meaningVi": "rộng, sâu (kinh nghiệm)",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "financial-adj",
+    "term": "financial",
+    "pos": "adj",
+    "meaningVi": "thuộc về tài chính",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "finish-v",
+    "term": "finish",
+    "pos": "v",
+    "meaningVi": "hoàn thành",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "free-adj",
+    "term": "free",
+    "pos": "adj",
+    "meaningVi": "miễn phí",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "handle-v",
+    "term": "handle",
+    "pos": "v",
+    "meaningVi": "xử lý",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "heavy-adj",
+    "term": "heavy",
+    "pos": "adj",
+    "meaningVi": "nặng; (mưa) lớn",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "improve-v",
+    "term": "improve",
+    "pos": "v",
+    "meaningVi": "cải thiện",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "increase-v-n",
+    "term": "increase",
+    "pos": "v/n",
+    "meaningVi": "tăng / sự tăng",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "interview-v-n",
+    "term": "interview",
+    "pos": "v/n",
+    "meaningVi": "phỏng vấn / buổi phỏng vấn",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "join-v",
+    "term": "join",
+    "pos": "v",
+    "meaningVi": "tham gia, gia nhập | tham gia",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt"
+  },
+  {
+    "id": "offer-v",
+    "term": "offer",
+    "pos": "v",
+    "meaningVi": "cung cấp",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "receive-v",
+    "term": "receive",
+    "pos": "v",
+    "meaningVi": "nhận",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "reliable-adj",
+    "term": "reliable",
+    "pos": "adj",
+    "meaningVi": "đáng tin cậy",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "sharp-adj",
+    "term": "sharp",
+    "pos": "adj",
+    "meaningVi": "(tăng, giảm) mạnh, đột ngột",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "sign-v",
+    "term": "sign",
+    "pos": "v",
+    "meaningVi": "ký",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "strong-adj",
+    "term": "strong",
+    "pos": "adj",
+    "meaningVi": "mạnh, tốt",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun"
+    ],
+    "sourceFile": "vocab-noun.txt"
+  },
+  {
+    "id": "submit-v",
+    "term": "submit",
+    "pos": "v",
+    "meaningVi": "nộp",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "useful-adj",
+    "term": "useful",
+    "pos": "adj",
+    "meaningVi": "hữu ích",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "wear-v",
+    "term": "wear",
+    "pos": "v",
+    "meaningVi": "mặc, đội, đeo | đeo, mặc",
+    "group": "ĐỘNG TỪ, TÍNH TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "noun",
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-noun.txt, vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "pronounform-i-chu-ngu",
+    "term": "I",
+    "pos": "pron",
+    "meaningVi": "tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-me-tan-ngu",
+    "term": "me",
+    "pos": "pron",
+    "meaningVi": "tôi (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-my-tinh-tu-so-huu",
+    "term": "my",
+    "pos": "pron",
+    "meaningVi": "của tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-mine-ai-tu-so-huu",
+    "term": "mine",
+    "pos": "pron",
+    "meaningVi": "cái của tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-myself-ai-tu-phan-than",
+    "term": "myself",
+    "pos": "pron",
+    "meaningVi": "chính tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-you-chu-ngu",
+    "term": "you",
+    "pos": "pron",
+    "meaningVi": "bạn, các bạn",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-you-tan-ngu",
+    "term": "you",
+    "pos": "pron",
+    "meaningVi": "bạn, các bạn (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-your-tinh-tu-so-huu",
+    "term": "your",
+    "pos": "pron",
+    "meaningVi": "của bạn",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-yours-ai-tu-so-huu",
+    "term": "yours",
+    "pos": "pron",
+    "meaningVi": "cái của bạn",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-yourself-ai-tu-phan-than-so-it",
+    "term": "yourself",
+    "pos": "pron",
+    "meaningVi": "chính bạn",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân (số ít)",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-yourselves-ai-tu-phan-than-so-nhieu",
+    "term": "yourselves",
+    "pos": "pron",
+    "meaningVi": "chính các bạn",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân (số nhiều)",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-he-chu-ngu",
+    "term": "he",
+    "pos": "pron",
+    "meaningVi": "anh ấy",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-him-tan-ngu",
+    "term": "him",
+    "pos": "pron",
+    "meaningVi": "anh ấy (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-his-tinh-tu-so-huu",
+    "term": "his",
+    "pos": "pron",
+    "meaningVi": "của anh ấy (+ danh từ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-his-ai-tu-so-huu",
+    "term": "his",
+    "pos": "pron",
+    "meaningVi": "cái của anh ấy (đứng một mình)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-himself-ai-tu-phan-than",
+    "term": "himself",
+    "pos": "pron",
+    "meaningVi": "chính anh ấy",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-she-chu-ngu",
+    "term": "she",
+    "pos": "pron",
+    "meaningVi": "cô ấy",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-her-tan-ngu",
+    "term": "her",
+    "pos": "pron",
+    "meaningVi": "cô ấy (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-her-tinh-tu-so-huu",
+    "term": "her",
+    "pos": "pron",
+    "meaningVi": "của cô ấy (+ danh từ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-hers-ai-tu-so-huu",
+    "term": "hers",
+    "pos": "pron",
+    "meaningVi": "cái của cô ấy",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-herself-ai-tu-phan-than",
+    "term": "herself",
+    "pos": "pron",
+    "meaningVi": "chính cô ấy",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-it-chu-ngu",
+    "term": "it",
+    "pos": "pron",
+    "meaningVi": "nó",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-it-tan-ngu",
+    "term": "it",
+    "pos": "pron",
+    "meaningVi": "nó (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-its-tinh-tu-so-huu",
+    "term": "its",
+    "pos": "pron",
+    "meaningVi": "của nó",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu. Không có đại từ sở hữu cho \"it\"",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-itself-ai-tu-phan-than",
+    "term": "itself",
+    "pos": "pron",
+    "meaningVi": "chính nó",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-we-chu-ngu",
+    "term": "we",
+    "pos": "pron",
+    "meaningVi": "chúng tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-us-tan-ngu",
+    "term": "us",
+    "pos": "pron",
+    "meaningVi": "chúng tôi (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-our-tinh-tu-so-huu",
+    "term": "our",
+    "pos": "pron",
+    "meaningVi": "của chúng tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-ours-ai-tu-so-huu",
+    "term": "ours",
+    "pos": "pron",
+    "meaningVi": "cái của chúng tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-ourselves-ai-tu-phan-than",
+    "term": "ourselves",
+    "pos": "pron",
+    "meaningVi": "chính chúng tôi",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-they-chu-ngu",
+    "term": "they",
+    "pos": "pron",
+    "meaningVi": "họ",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Chủ ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-them-tan-ngu",
+    "term": "them",
+    "pos": "pron",
+    "meaningVi": "họ (tân ngữ)",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tân ngữ",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-their-tinh-tu-so-huu",
+    "term": "their",
+    "pos": "pron",
+    "meaningVi": "của họ",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Tính từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-theirs-ai-tu-so-huu",
+    "term": "theirs",
+    "pos": "pron",
+    "meaningVi": "cái của họ",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ sở hữu",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "pronounform-themselves-ai-tu-phan-than",
+    "term": "themselves",
+    "pos": "pron",
+    "meaningVi": "chính họ",
+    "group": "ĐẠI TỪ NHÂN XƯNG, SỞ HỮU, PHẢN THÂN",
+    "type": "pronounForm",
+    "aliases": [],
+    "note": "Vai trò: Đại từ phản thân",
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "this-pron",
+    "term": "this",
+    "pos": "pron",
+    "meaningVi": "cái này (số ít)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "that-pron",
+    "term": "that",
+    "pos": "pron",
+    "meaningVi": "cái đó (số ít)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "these-pron",
+    "term": "these",
+    "pos": "pron",
+    "meaningVi": "những cái này (số nhiều)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "those-pron",
+    "term": "those",
+    "pos": "pron",
+    "meaningVi": "những cái đó (số nhiều)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "that-of-pron",
+    "term": "that of",
+    "pos": "pron",
+    "meaningVi": "cái của (dùng khi so sánh)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "those-of-pron",
+    "term": "those of",
+    "pos": "pron",
+    "meaningVi": "những cái của (dùng khi so sánh)",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "those-who-pron",
+    "term": "those who",
+    "pos": "pron",
+    "meaningVi": "những người mà",
+    "group": "ĐẠI TỪ CHỈ ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "someone-pron",
+    "term": "someone",
+    "pos": "pron",
+    "meaningVi": "ai đó",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [
+      "somebody"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "something-pron",
+    "term": "something",
+    "pos": "pron",
+    "meaningVi": "điều gì đó",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "anyone-pron",
+    "term": "anyone",
+    "pos": "pron",
+    "meaningVi": "bất kỳ ai",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [
+      "anybody"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "anything-pron",
+    "term": "anything",
+    "pos": "pron",
+    "meaningVi": "bất kỳ điều gì",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "no-one-pron",
+    "term": "no one",
+    "pos": "pron",
+    "meaningVi": "không ai",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [
+      "nobody"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "nothing-pron",
+    "term": "nothing",
+    "pos": "pron",
+    "meaningVi": "không có gì",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "everyone-pron",
+    "term": "everyone",
+    "pos": "pron",
+    "meaningVi": "mọi người",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [
+      "everybody"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "everything-pron",
+    "term": "everything",
+    "pos": "pron",
+    "meaningVi": "mọi thứ",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "another-pron",
+    "term": "another",
+    "pos": "pron",
+    "meaningVi": "một cái khác (+ danh từ số ít)",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "other-pron",
+    "term": "other",
+    "pos": "pron",
+    "meaningVi": "khác (+ danh từ số nhiều)",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "the-other-pron",
+    "term": "the other",
+    "pos": "pron",
+    "meaningVi": "cái còn lại (trong 2 cái)",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "others-pron",
+    "term": "others",
+    "pos": "pron",
+    "meaningVi": "những cái / người khác",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "the-others-pron",
+    "term": "the others",
+    "pos": "pron",
+    "meaningVi": "những cái / người còn lại",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "each-other-pron",
+    "term": "each other",
+    "pos": "pron",
+    "meaningVi": "lẫn nhau",
+    "group": "ĐẠI TỪ BẤT ĐỊNH",
+    "type": "pronounForm",
+    "aliases": [
+      "one another"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "airport-n",
+    "term": "airport",
+    "pos": "n",
+    "meaningVi": "sân bay",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "assistant-n",
+    "term": "assistant",
+    "pos": "n",
+    "meaningVi": "trợ lý",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "bonus-n",
+    "term": "bonus",
+    "pos": "n",
+    "meaningVi": "tiền thưởng",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "pluralForm": "bonuses",
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "chair-n",
+    "term": "chair",
+    "pos": "n",
+    "meaningVi": "cái ghế",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "copy-n",
+    "term": "copy",
+    "pos": "n",
+    "meaningVi": "bản sao, bản",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "department-n",
+    "term": "department",
+    "pos": "n",
+    "meaningVi": "phòng ban",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "desk-n",
+    "term": "desk",
+    "pos": "n",
+    "meaningVi": "bàn làm việc",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "document-n",
+    "term": "document",
+    "pos": "n",
+    "meaningVi": "tài liệu",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "firm-n",
+    "term": "firm",
+    "pos": "n",
+    "meaningVi": "công ty, hãng",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "friend-n",
+    "term": "friend",
+    "pos": "n",
+    "meaningVi": "bạn bè",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "front-desk-n",
+    "term": "front desk",
+    "pos": "n",
+    "meaningVi": "quầy lễ tân",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "hotel-room-n",
+    "term": "hotel room",
+    "pos": "n",
+    "meaningVi": "phòng khách sạn",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "id-card-n",
+    "term": "ID card",
+    "pos": "n",
+    "meaningVi": "thẻ nhân viên, thẻ căn cước",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "laptop-n",
+    "term": "laptop",
+    "pos": "n",
+    "meaningVi": "máy tính xách tay",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "logo-n",
+    "term": "logo",
+    "pos": "n",
+    "meaningVi": "biểu tượng, logo",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "machine-n",
+    "term": "machine",
+    "pos": "n",
+    "meaningVi": "máy móc",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "marketing-department-n",
+    "term": "marketing department",
+    "pos": "n",
+    "meaningVi": "phòng tiếp thị",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "meeting-room-n",
+    "term": "meeting room",
+    "pos": "n",
+    "meaningVi": "phòng họp",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "message-n",
+    "term": "message",
+    "pos": "n",
+    "meaningVi": "lời nhắn",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "model-n",
+    "term": "model",
+    "pos": "n",
+    "meaningVi": "mẫu (sản phẩm)",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "noon-n",
+    "term": "noon",
+    "pos": "n",
+    "meaningVi": "buổi trưa",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "office-n",
+    "term": "office",
+    "pos": "n",
+    "meaningVi": "văn phòng",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "opening-speech-n",
+    "term": "opening speech",
+    "pos": "n",
+    "meaningVi": "bài phát biểu khai mạc",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "option-n",
+    "term": "option",
+    "pos": "n",
+    "meaningVi": "lựa chọn",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "parking-space-n",
+    "term": "parking space",
+    "pos": "n",
+    "meaningVi": "chỗ đậu xe",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "password-n",
+    "term": "password",
+    "pos": "n",
+    "meaningVi": "mật khẩu",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "policy-n",
+    "term": "policy",
+    "pos": "n",
+    "meaningVi": "chính sách",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "price-n",
+    "term": "price",
+    "pos": "n",
+    "meaningVi": "giá",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "printer-n",
+    "term": "printer",
+    "pos": "n",
+    "meaningVi": "máy in",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "product-n",
+    "term": "product",
+    "pos": "n",
+    "meaningVi": "sản phẩm",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "project-n",
+    "term": "project",
+    "pos": "n",
+    "meaningVi": "dự án",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "question-n",
+    "term": "question",
+    "pos": "n",
+    "meaningVi": "câu hỏi",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "safety-instructions-n",
+    "term": "safety instructions",
+    "pos": "n",
+    "meaningVi": "hướng dẫn an toàn",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "safety-seminar-n",
+    "term": "safety seminar",
+    "pos": "n",
+    "meaningVi": "buổi hội thảo về an toàn",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "sales-figures-n",
+    "term": "sales figures",
+    "pos": "n",
+    "meaningVi": "số liệu doanh số",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "store-n",
+    "term": "store",
+    "pos": "n",
+    "meaningVi": "cửa hàng",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "team-n",
+    "term": "team",
+    "pos": "n",
+    "meaningVi": "nhóm",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "team-member-n",
+    "term": "team member",
+    "pos": "n",
+    "meaningVi": "thành viên nhóm",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "umbrella-n",
+    "term": "umbrella",
+    "pos": "n",
+    "meaningVi": "cái ô",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "vacation-n",
+    "term": "vacation",
+    "pos": "n",
+    "meaningVi": "kỳ nghỉ",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "workshop-n",
+    "term": "workshop",
+    "pos": "n",
+    "meaningVi": "buổi hội thảo chuyên đề",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "year-end-party-n",
+    "term": "year-end party",
+    "pos": "n",
+    "meaningVi": "tiệc cuối năm",
+    "group": "DANH TỪ VÀ CỤM DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "agree-v",
+    "term": "agree",
+    "pos": "v",
+    "meaningVi": "đồng ý",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "answer-v",
+    "term": "answer",
+    "pos": "v",
+    "meaningVi": "trả lời",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "arrive-v",
+    "term": "arrive",
+    "pos": "v",
+    "meaningVi": "đến",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "ask-v",
+    "term": "ask",
+    "pos": "v",
+    "meaningVi": "yêu cầu, nhờ, hỏi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "attend-v",
+    "term": "attend",
+    "pos": "v",
+    "meaningVi": "tham dự",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "book-v",
+    "term": "book",
+    "pos": "v",
+    "meaningVi": "đặt (phòng, chỗ)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "call-v",
+    "term": "call",
+    "pos": "v",
+    "meaningVi": "gọi điện",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "cancel-v",
+    "term": "cancel",
+    "pos": "v",
+    "meaningVi": "hủy",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "change-v",
+    "term": "change",
+    "pos": "v",
+    "meaningVi": "thay đổi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "check-v",
+    "term": "check",
+    "pos": "v",
+    "meaningVi": "kiểm tra",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "damage-v",
+    "term": "damage",
+    "pos": "v",
+    "meaningVi": "làm hư hỏng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "delay-v",
+    "term": "delay",
+    "pos": "v",
+    "meaningVi": "làm trễ, hoãn | làm trễ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "give-v",
+    "term": "give",
+    "pos": "v",
+    "meaningVi": "đưa, cho",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "help-v",
+    "term": "help",
+    "pos": "v",
+    "meaningVi": "giúp đỡ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "introduce-v",
+    "term": "introduce",
+    "pos": "v",
+    "meaningVi": "giới thiệu",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "leave-v",
+    "term": "leave",
+    "pos": "v",
+    "meaningVi": "để lại, bỏ quên",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "make-sure-v",
+    "term": "make sure",
+    "pos": "v",
+    "meaningVi": "đảm bảo",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "need-v",
+    "term": "need",
+    "pos": "v",
+    "meaningVi": "cần",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "open-v",
+    "term": "open",
+    "pos": "v",
+    "meaningVi": "mở",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "organize-v",
+    "term": "organize",
+    "pos": "v",
+    "meaningVi": "tổ chức",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "prefer-v",
+    "term": "prefer",
+    "pos": "v",
+    "meaningVi": "thích hơn",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "present-v",
+    "term": "present",
+    "pos": "v",
+    "meaningVi": "trình bày",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "read-v",
+    "term": "read",
+    "pos": "v",
+    "meaningVi": "đọc",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "register-v",
+    "term": "register",
+    "pos": "v",
+    "meaningVi": "đăng ký",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [
+      "sign up"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "repair-v",
+    "term": "repair",
+    "pos": "v",
+    "meaningVi": "sửa chữa",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "send-v",
+    "term": "send",
+    "pos": "v",
+    "meaningVi": "gửi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "use-v",
+    "term": "use",
+    "pos": "v",
+    "meaningVi": "sử dụng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "want-v",
+    "term": "want",
+    "pos": "v",
+    "meaningVi": "muốn",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [
+      "wish"
+    ],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "work-v",
+    "term": "work",
+    "pos": "v",
+    "meaningVi": "làm việc; hoạt động (máy móc) | làm việc; hoạt động",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "at-all-times-phrase",
+    "term": "at all times",
+    "pos": "phrase",
+    "meaningVi": "luôn luôn, mọi lúc",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "available-adj",
+    "term": "available",
+    "pos": "adj",
+    "meaningVi": "còn trống, có sẵn | có sẵn, rảnh",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt",
+    "collocation": "for / to"
+  },
+  {
+    "id": "better-adj",
+    "term": "better",
+    "pos": "adj",
+    "meaningVi": "tốt hơn",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "lower-adj",
+    "term": "lower",
+    "pos": "adj",
+    "meaningVi": "thấp hơn",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "between-prep",
+    "term": "between",
+    "pos": "prep",
+    "meaningVi": "giữa",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "broken-adj",
+    "term": "broken",
+    "pos": "adj",
+    "meaningVi": "bị hỏng",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "by-prep",
+    "term": "by",
+    "pos": "prep",
+    "meaningVi": "trước (thời hạn); bởi; by oneself = tự mình",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "closely-adv",
+    "term": "closely",
+    "pos": "adv",
+    "meaningVi": "chặt chẽ",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "comfortable-adj",
+    "term": "comfortable",
+    "pos": "adj",
+    "meaningVi": "thoải mái",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "due-adj",
+    "term": "due",
+    "pos": "adj",
+    "meaningVi": "đến hạn",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "easy-adj",
+    "term": "easy",
+    "pos": "adj",
+    "meaningVi": "dễ",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "from-home-phrase",
+    "term": "from home",
+    "pos": "phrase",
+    "meaningVi": "tại nhà",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "large-adj",
+    "term": "large",
+    "pos": "adj",
+    "meaningVi": "rộng, lớn",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "small-adj",
+    "term": "small",
+    "pos": "adj",
+    "meaningVi": "nhỏ",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "last-week-phrase",
+    "term": "last week",
+    "pos": "phrase",
+    "meaningVi": "tuần trước",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "last-year-phrase",
+    "term": "last year",
+    "pos": "phrase",
+    "meaningVi": "năm ngoái",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "new-adj",
+    "term": "new",
+    "pos": "adj",
+    "meaningVi": "mới",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "old-adj",
+    "term": "old",
+    "pos": "adj",
+    "meaningVi": "cũ",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "online-adv",
+    "term": "online",
+    "pos": "adv",
+    "meaningVi": "trực tuyến",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "on-vacation-phrase",
+    "term": "on vacation",
+    "pos": "phrase",
+    "meaningVi": "đang đi nghỉ",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "reasonable-adj",
+    "term": "reasonable",
+    "pos": "adj",
+    "meaningVi": "hợp lý",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adjective"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adjective.txt"
+  },
+  {
+    "id": "short-adj",
+    "term": "short",
+    "pos": "adj",
+    "meaningVi": "ngắn",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "long-adj",
+    "term": "long",
+    "pos": "adj",
+    "meaningVi": "dài",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun"
+    ],
+    "sourceFile": "vocab-pronoun.txt"
+  },
+  {
+    "id": "yet-adv",
+    "term": "yet",
+    "pos": "adv",
+    "meaningVi": "(chưa) … cả, đến giờ | chưa (câu phủ định, câu hỏi)",
+    "group": "TÍNH TỪ, TRẠNG TỪ VÀ CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "pronoun",
+      "adverb"
+    ],
+    "sourceFile": "vocab-pronoun.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "affordable-adj",
+    "term": "affordable",
+    "pos": "adj",
+    "meaningVi": "giá phải chăng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "attached-adj",
+    "term": "attached",
+    "pos": "adj",
+    "meaningVi": "được đính kèm",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "attractive-adj",
+    "term": "attractive",
+    "pos": "adj",
+    "meaningVi": "hấp dẫn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "aware-adj",
+    "term": "aware",
+    "pos": "adj",
+    "meaningVi": "nhận thức được, biết về",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "of",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "basic-adj",
+    "term": "basic",
+    "pos": "adj",
+    "meaningVi": "cơ bản",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "brief-adj",
+    "term": "brief",
+    "pos": "adj",
+    "meaningVi": "ngắn gọn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "busy-adj",
+    "term": "busy",
+    "pos": "adj",
+    "meaningVi": "bận | đông đúc, bận",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "calm-adj",
+    "term": "calm",
+    "pos": "adj",
+    "meaningVi": "bình tĩnh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "capable-adj",
+    "term": "capable",
+    "pos": "adj",
+    "meaningVi": "có khả năng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "of",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "careful-adj",
+    "term": "careful",
+    "pos": "adj",
+    "meaningVi": "cẩn thận",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "careless-adj",
+    "term": "careless",
+    "pos": "adj",
+    "meaningVi": "bất cẩn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "clear-adj",
+    "term": "clear",
+    "pos": "adj",
+    "meaningVi": "rõ ràng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "closed-adj",
+    "term": "closed",
+    "pos": "adj",
+    "meaningVi": "đóng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "comparable-adj",
+    "term": "comparable",
+    "pos": "adj",
+    "meaningVi": "có thể so sánh, tương đương",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "to",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "comparative-adj",
+    "term": "comparative",
+    "pos": "adj",
+    "meaningVi": "mang tính so sánh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "competitive-adj",
+    "term": "competitive",
+    "pos": "adj",
+    "meaningVi": "cạnh tranh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "confused-adj",
+    "term": "confused",
+    "pos": "adj",
+    "meaningVi": "bối rối",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "confusing-adj",
+    "term": "confusing",
+    "pos": "adj",
+    "meaningVi": "gây khó hiểu",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "considerable-adj",
+    "term": "considerable",
+    "pos": "adj",
+    "meaningVi": "đáng kể",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "considerate-adj",
+    "term": "considerate",
+    "pos": "adj",
+    "meaningVi": "chu đáo, ân cần",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "convenient-adj",
+    "term": "convenient",
+    "pos": "adj",
+    "meaningVi": "thuận tiện",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "costly-adj",
+    "term": "costly",
+    "pos": "adj",
+    "meaningVi": "tốn kém",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "daily-adj",
+    "term": "daily",
+    "pos": "adj",
+    "meaningVi": "hằng ngày",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "weekly-adj",
+    "term": "weekly",
+    "pos": "adj",
+    "meaningVi": "hằng tuần",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "monthly-adj",
+    "term": "monthly",
+    "pos": "adj",
+    "meaningVi": "hằng tháng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "different-adj",
+    "term": "different",
+    "pos": "adj",
+    "meaningVi": "khác (với)",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "from",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "difficult-adj",
+    "term": "difficult",
+    "pos": "adj",
+    "meaningVi": "khó khăn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "disappointed-adj",
+    "term": "disappointed",
+    "pos": "adj",
+    "meaningVi": "thất vọng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "disappointing-adj",
+    "term": "disappointing",
+    "pos": "adj",
+    "meaningVi": "gây thất vọng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "economic-adj",
+    "term": "economic",
+    "pos": "adj",
+    "meaningVi": "thuộc về kinh tế",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "economical-adj",
+    "term": "economical",
+    "pos": "adj",
+    "meaningVi": "tiết kiệm",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "effective-adj",
+    "term": "effective",
+    "pos": "adj",
+    "meaningVi": "hiệu quả",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "efficient-adj",
+    "term": "efficient",
+    "pos": "adj",
+    "meaningVi": "hiệu suất cao, làm việc hiệu quả",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "eligible-adj",
+    "term": "eligible",
+    "pos": "adj",
+    "meaningVi": "đủ điều kiện",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "for",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "excellent-adj",
+    "term": "excellent",
+    "pos": "adj",
+    "meaningVi": "xuất sắc",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "excited-adj",
+    "term": "excited",
+    "pos": "adj",
+    "meaningVi": "hào hứng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "exciting-adj",
+    "term": "exciting",
+    "pos": "adj",
+    "meaningVi": "hấp dẫn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "existing-adj",
+    "term": "existing",
+    "pos": "adj",
+    "meaningVi": "hiện có, hiện tại",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "expensive-adj",
+    "term": "expensive",
+    "pos": "adj",
+    "meaningVi": "đắt",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "familiar-adj",
+    "term": "familiar",
+    "pos": "adj",
+    "meaningVi": "quen thuộc (với)",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "with",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "famous-adj",
+    "term": "famous",
+    "pos": "adj",
+    "meaningVi": "nổi tiếng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "fast-adj",
+    "term": "fast",
+    "pos": "adj",
+    "meaningVi": "nhanh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "flexible-adj",
+    "term": "flexible",
+    "pos": "adj",
+    "meaningVi": "linh hoạt",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "friendly-adj",
+    "term": "friendly",
+    "pos": "adj",
+    "meaningVi": "thân thiện",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "full-time-adj",
+    "term": "full-time",
+    "pos": "adj",
+    "meaningVi": "toàn thời gian",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "part-time-adj",
+    "term": "part-time",
+    "pos": "adj",
+    "meaningVi": "bán thời gian",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "generous-adj",
+    "term": "generous",
+    "pos": "adj",
+    "meaningVi": "hào phóng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "healthy-adj",
+    "term": "healthy",
+    "pos": "adj",
+    "meaningVi": "khỏe mạnh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "high-quality-adj",
+    "term": "high-quality",
+    "pos": "adj",
+    "meaningVi": "chất lượng cao",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "important-adj",
+    "term": "important",
+    "pos": "adj",
+    "meaningVi": "quan trọng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "informative-adj",
+    "term": "informative",
+    "pos": "adj",
+    "meaningVi": "bổ ích, nhiều thông tin",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "interested-adj",
+    "term": "interested",
+    "pos": "adj",
+    "meaningVi": "quan tâm",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "interesting-adj",
+    "term": "interesting",
+    "pos": "adj",
+    "meaningVi": "thú vị",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "leading-adj",
+    "term": "leading",
+    "pos": "adj",
+    "meaningVi": "hàng đầu",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "likely-adj",
+    "term": "likely",
+    "pos": "adj",
+    "meaningVi": "có khả năng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "long-term-adj",
+    "term": "long-term",
+    "pos": "adj",
+    "meaningVi": "dài hạn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "short-term-adj",
+    "term": "short-term",
+    "pos": "adj",
+    "meaningVi": "ngắn hạn",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "mandatory-adj",
+    "term": "mandatory",
+    "pos": "adj",
+    "meaningVi": "bắt buộc",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "necessary-adj",
+    "term": "necessary",
+    "pos": "adj",
+    "meaningVi": "cần thiết",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "numerous-adj",
+    "term": "numerous",
+    "pos": "adj",
+    "meaningVi": "nhiều",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "popular-adj",
+    "term": "popular",
+    "pos": "adj",
+    "meaningVi": "phổ biến",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "professional-adj",
+    "term": "professional",
+    "pos": "adj",
+    "meaningVi": "chuyên nghiệp",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "qualified-adj",
+    "term": "qualified",
+    "pos": "adj",
+    "meaningVi": "đủ trình độ, đủ năng lực",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "quiet-adj",
+    "term": "quiet",
+    "pos": "adj",
+    "meaningVi": "yên tĩnh",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "reliant-adj",
+    "term": "reliant",
+    "pos": "adj",
+    "meaningVi": "phụ thuộc (vào)",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "on",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "responsible-adj",
+    "term": "responsible",
+    "pos": "adj",
+    "meaningVi": "chịu trách nhiệm (về)",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "for",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "rising-adj",
+    "term": "rising",
+    "pos": "adj",
+    "meaningVi": "đang tăng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "satisfied-adj",
+    "term": "satisfied",
+    "pos": "adj",
+    "meaningVi": "hài lòng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "satisfying-adj",
+    "term": "satisfying",
+    "pos": "adj",
+    "meaningVi": "đáng hài lòng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "significant-adj",
+    "term": "significant",
+    "pos": "adj",
+    "meaningVi": "đáng kể",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "similar-adj",
+    "term": "similar",
+    "pos": "adj",
+    "meaningVi": "tương tự (với)",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "to",
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "specific-adj",
+    "term": "specific",
+    "pos": "adj",
+    "meaningVi": "cụ thể",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "stable-adj",
+    "term": "stable",
+    "pos": "adj",
+    "meaningVi": "ổn định",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "successful-adj",
+    "term": "successful",
+    "pos": "adj",
+    "meaningVi": "thành công",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "successive-adj",
+    "term": "successive",
+    "pos": "adj",
+    "meaningVi": "liên tiếp",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "surprised-adj",
+    "term": "surprised",
+    "pos": "adj",
+    "meaningVi": "ngạc nhiên",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "surprising-adj",
+    "term": "surprising",
+    "pos": "adj",
+    "meaningVi": "đáng ngạc nhiên",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "temporary-adj",
+    "term": "temporary",
+    "pos": "adj",
+    "meaningVi": "tạm thời",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "timely-adj",
+    "term": "timely",
+    "pos": "adj",
+    "meaningVi": "kịp thời",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "tired-adj",
+    "term": "tired",
+    "pos": "adj",
+    "meaningVi": "mệt mỏi",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "tiring-adj",
+    "term": "tiring",
+    "pos": "adj",
+    "meaningVi": "gây mệt mỏi",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "two-day-adj",
+    "term": "two-day",
+    "pos": "adj",
+    "meaningVi": "kéo dài hai ngày",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "three-hour-adj",
+    "term": "three-hour",
+    "pos": "adj",
+    "meaningVi": "kéo dài ba giờ",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "up-to-date-adj",
+    "term": "up-to-date",
+    "pos": "adj",
+    "meaningVi": "cập nhật, mới nhất",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "updated-adj",
+    "term": "updated",
+    "pos": "adj",
+    "meaningVi": "đã được cập nhật",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "useless-adj",
+    "term": "useless",
+    "pos": "adj",
+    "meaningVi": "vô ích",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "various-adj",
+    "term": "various",
+    "pos": "adj",
+    "meaningVi": "đa dạng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "visible-adj",
+    "term": "visible",
+    "pos": "adj",
+    "meaningVi": "có thể nhìn thấy",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "wealthy-adj",
+    "term": "wealthy",
+    "pos": "adj",
+    "meaningVi": "giàu có",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "well-known-adj",
+    "term": "well-known",
+    "pos": "adj",
+    "meaningVi": "nổi tiếng",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "wireless-adj",
+    "term": "wireless",
+    "pos": "adj",
+    "meaningVi": "không dây",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "always-adv",
+    "term": "always",
+    "pos": "adv",
+    "meaningVi": "luôn luôn",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "calmly-adv",
+    "term": "calmly",
+    "pos": "adv",
+    "meaningVi": "một cách bình tĩnh",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "carefully-adv",
+    "term": "carefully",
+    "pos": "adv",
+    "meaningVi": "một cách cẩn thận",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "careful",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "clearly-adv",
+    "term": "clearly",
+    "pos": "adv",
+    "meaningVi": "một cách rõ ràng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "clear",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "efficiently-adv",
+    "term": "efficiently",
+    "pos": "adv",
+    "meaningVi": "một cách hiệu quả",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "efficient",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "extremely-adv",
+    "term": "extremely",
+    "pos": "adv",
+    "meaningVi": "cực kỳ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "extreme",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "highly-adv",
+    "term": "highly",
+    "pos": "adv",
+    "meaningVi": "rất, hết sức",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "high",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "quickly-adv",
+    "term": "quickly",
+    "pos": "adv",
+    "meaningVi": "nhanh chóng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "quick",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "quietly-adv",
+    "term": "quietly",
+    "pos": "adv",
+    "meaningVi": "một cách yên tĩnh",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "quite-adv",
+    "term": "quite",
+    "pos": "adv",
+    "meaningVi": "khá",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "significantly-adv",
+    "term": "significantly",
+    "pos": "adv",
+    "meaningVi": "đáng kể",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "significant",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "so-adv",
+    "term": "so",
+    "pos": "adv",
+    "meaningVi": "quá, rất",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "too-adv",
+    "term": "too",
+    "pos": "adv",
+    "meaningVi": "quá (mức)",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "very-adv",
+    "term": "very",
+    "pos": "adv",
+    "meaningVi": "rất",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "accountant-n",
+    "term": "accountant",
+    "pos": "n",
+    "meaningVi": "kế toán viên",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "accounting-software-n",
+    "term": "accounting software",
+    "pos": "n",
+    "meaningVi": "phần mềm kế toán",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "amount-n",
+    "term": "amount",
+    "pos": "n",
+    "meaningVi": "lượng, số lượng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "app-n",
+    "term": "app",
+    "pos": "n",
+    "meaningVi": "ứng dụng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "badge-n",
+    "term": "badge",
+    "pos": "n",
+    "meaningVi": "thẻ đeo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "brand-n",
+    "term": "brand",
+    "pos": "n",
+    "meaningVi": "thương hiệu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "campaign-n",
+    "term": "campaign",
+    "pos": "n",
+    "meaningVi": "chiến dịch",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "car-n",
+    "term": "car",
+    "pos": "n",
+    "meaningVi": "xe hơi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "conference-n",
+    "term": "conference",
+    "pos": "n",
+    "meaningVi": "hội nghị",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "cost-n",
+    "term": "cost",
+    "pos": "n",
+    "meaningVi": "chi phí",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "delivery-service-n",
+    "term": "delivery service",
+    "pos": "n",
+    "meaningVi": "dịch vụ giao hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "discount-n",
+    "term": "discount",
+    "pos": "n",
+    "meaningVi": "giảm giá",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "door-n",
+    "term": "door",
+    "pos": "n",
+    "meaningVi": "cửa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "driver-n",
+    "term": "driver",
+    "pos": "n",
+    "meaningVi": "tài xế",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "economic-growth-n",
+    "term": "economic growth",
+    "pos": "n",
+    "meaningVi": "tăng trưởng kinh tế",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "event-n",
+    "term": "event",
+    "pos": "n",
+    "meaningVi": "sự kiện",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "file-n",
+    "term": "file",
+    "pos": "n",
+    "meaningVi": "tệp",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "finances-n",
+    "term": "finances",
+    "pos": "n",
+    "meaningVi": "tình hình tài chính",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "health-insurance-n",
+    "term": "health insurance",
+    "pos": "n",
+    "meaningVi": "bảo hiểm y tế",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "hotel-n",
+    "term": "hotel",
+    "pos": "n",
+    "meaningVi": "khách sạn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "imports-n",
+    "term": "imports",
+    "pos": "n",
+    "meaningVi": "hàng nhập khẩu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "instructions-n",
+    "term": "instructions",
+    "pos": "n",
+    "meaningVi": "hướng dẫn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "job-n",
+    "term": "job",
+    "pos": "n",
+    "meaningVi": "công việc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "manual-n",
+    "term": "manual",
+    "pos": "n",
+    "meaningVi": "sách hướng dẫn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "marketing-team-n",
+    "term": "marketing team",
+    "pos": "n",
+    "meaningVi": "nhóm tiếp thị",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "opening-ceremony-n",
+    "term": "opening ceremony",
+    "pos": "n",
+    "meaningVi": "lễ khai mạc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "parking-rules-n",
+    "term": "parking rules",
+    "pos": "n",
+    "meaningVi": "quy định đỗ xe",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "public-transportation-n",
+    "term": "public transportation",
+    "pos": "n",
+    "meaningVi": "phương tiện công cộng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "response-n",
+    "term": "response",
+    "pos": "n",
+    "meaningVi": "phản hồi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "result-n",
+    "term": "result",
+    "pos": "n",
+    "meaningVi": "kết quả",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "room-n",
+    "term": "room",
+    "pos": "n",
+    "meaningVi": "phòng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "safety-glasses-n",
+    "term": "safety glasses",
+    "pos": "n",
+    "meaningVi": "kính bảo hộ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "sales-department-n",
+    "term": "sales department",
+    "pos": "n",
+    "meaningVi": "phòng kinh doanh",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "schedule-n",
+    "term": "schedule",
+    "pos": "n",
+    "meaningVi": "lịch trình",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "seminar-n",
+    "term": "seminar",
+    "pos": "n",
+    "meaningVi": "buổi hội thảo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [
+      "workshop"
+    ],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "situation-n",
+    "term": "situation",
+    "pos": "n",
+    "meaningVi": "tình hình",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "speech-n",
+    "term": "speech",
+    "pos": "n",
+    "meaningVi": "bài phát biểu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "station-n",
+    "term": "station",
+    "pos": "n",
+    "meaningVi": "nhà ga",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "study-n",
+    "term": "study",
+    "pos": "n",
+    "meaningVi": "nghiên cứu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "system-n",
+    "term": "system",
+    "pos": "n",
+    "meaningVi": "hệ thống",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "target-n",
+    "term": "target",
+    "pos": "n",
+    "meaningVi": "chỉ tiêu, mục tiêu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "training-program-n",
+    "term": "training program",
+    "pos": "n",
+    "meaningVi": "chương trình đào tạo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "year-n",
+    "term": "year",
+    "pos": "n",
+    "meaningVi": "năm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "become-v",
+    "term": "become",
+    "pos": "v",
+    "meaningVi": "trở nên",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "drive-v",
+    "term": "drive",
+    "pos": "v",
+    "meaningVi": "lái xe",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "explain-v",
+    "term": "explain",
+    "pos": "v",
+    "meaningVi": "giải thích",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "feel-v",
+    "term": "feel",
+    "pos": "v",
+    "meaningVi": "cảm thấy",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "find-v",
+    "term": "find",
+    "pos": "v",
+    "meaningVi": "thấy (rằng)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "grow-v",
+    "term": "grow",
+    "pos": "v",
+    "meaningVi": "tăng trưởng, phát triển",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "hire-v",
+    "term": "hire",
+    "pos": "v",
+    "meaningVi": "thuê, tuyển dụng | tuyển dụng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "keep-v",
+    "term": "keep",
+    "pos": "v",
+    "meaningVi": "giữ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "look-v",
+    "term": "look",
+    "pos": "v",
+    "meaningVi": "trông có vẻ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "look-for-v",
+    "term": "look for",
+    "pos": "v",
+    "meaningVi": "tìm kiếm",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "make-v",
+    "term": "make",
+    "pos": "v",
+    "meaningVi": "làm cho",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "meet-v",
+    "term": "meet",
+    "pos": "v",
+    "meaningVi": "đạt (chỉ tiêu) | kịp (hạn chót)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "a target / a deadline",
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "provide-v",
+    "term": "provide",
+    "pos": "v",
+    "meaningVi": "cung cấp",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "remain-v",
+    "term": "remain",
+    "pos": "v",
+    "meaningVi": "vẫn, duy trì",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "review-v",
+    "term": "review",
+    "pos": "v",
+    "meaningVi": "xem xét",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective",
+      "adverb"
+    ],
+    "sourceFile": "vocab-adjective.txt, vocab-adverb.txt"
+  },
+  {
+    "id": "seem-v",
+    "term": "seem",
+    "pos": "v",
+    "meaningVi": "có vẻ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "sound-v",
+    "term": "sound",
+    "pos": "v",
+    "meaningVi": "nghe có vẻ",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "stay-v",
+    "term": "stay",
+    "pos": "v",
+    "meaningVi": "vẫn, giữ nguyên",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "taste-v",
+    "term": "taste",
+    "pos": "v",
+    "meaningVi": "có vị",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "at-reasonable-prices-phrase",
+    "term": "at reasonable prices",
+    "pos": "phrase",
+    "meaningVi": "với giá hợp lý",
+    "group": "CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "despite-prep",
+    "term": "despite",
+    "pos": "prep",
+    "meaningVi": "mặc dù",
+    "group": "CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "make-a-decision-phrase",
+    "term": "make a decision",
+    "pos": "phrase",
+    "meaningVi": "đưa ra quyết định",
+    "group": "CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "near-prep",
+    "term": "near",
+    "pos": "prep",
+    "meaningVi": "gần",
+    "group": "CỤM TỪ KHÁC",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "next-week-phrase",
+    "term": "next week",
+    "pos": "phrase",
+    "meaningVi": "tuần tới",
+    "group": "CỤM TỪ KHÁC",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adjective"
+    ],
+    "sourceFile": "vocab-adjective.txt"
+  },
+  {
+    "id": "almost-adv",
+    "term": "almost",
+    "pos": "adv",
+    "meaningVi": "gần như",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [
+      "nearly"
+    ],
+    "related": [
+      {
+        "term": "near",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "already-adv",
+    "term": "already",
+    "pos": "adv",
+    "meaningVi": "đã… rồi",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "also-adv",
+    "term": "also",
+    "pos": "adv",
+    "meaningVi": "cũng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "approximately-adv",
+    "term": "approximately",
+    "pos": "adv",
+    "meaningVi": "khoảng, xấp xỉ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "approximate",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "automatically-adv",
+    "term": "automatically",
+    "pos": "adv",
+    "meaningVi": "một cách tự động",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "automatic",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "basically-adv",
+    "term": "basically",
+    "pos": "adv",
+    "meaningVi": "về cơ bản",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "basic",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "considerably-adv",
+    "term": "considerably",
+    "pos": "adv",
+    "meaningVi": "đáng kể",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "considerable",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "conveniently-adv",
+    "term": "conveniently",
+    "pos": "adv",
+    "meaningVi": "một cách thuận tiện",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "convenient",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "currently-adv",
+    "term": "currently",
+    "pos": "adv",
+    "meaningVi": "hiện tại",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "current",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "early-adv",
+    "term": "early",
+    "pos": "adv",
+    "meaningVi": "sớm",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "easily-adv",
+    "term": "easily",
+    "pos": "adv",
+    "meaningVi": "một cách dễ dàng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "easy",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "fairly-adv",
+    "term": "fairly",
+    "pos": "adv",
+    "meaningVi": "tương đối",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "fair",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "fast-adv",
+    "term": "fast",
+    "pos": "adv",
+    "meaningVi": "nhanh",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "finally-adv",
+    "term": "finally",
+    "pos": "adv",
+    "meaningVi": "cuối cùng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "final",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "happily-adv",
+    "term": "happily",
+    "pos": "adv",
+    "meaningVi": "một cách vui vẻ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "happy",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "hard-adv",
+    "term": "hard",
+    "pos": "adv",
+    "meaningVi": "chăm chỉ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "hardly-adv",
+    "term": "hardly",
+    "pos": "adv",
+    "meaningVi": "hầu như không",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "immediately-adv",
+    "term": "immediately",
+    "pos": "adv",
+    "meaningVi": "ngay lập tức",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "immediate",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "late-adv",
+    "term": "late",
+    "pos": "adv",
+    "meaningVi": "muộn",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "lately-adv",
+    "term": "lately",
+    "pos": "adv",
+    "meaningVi": "gần đây",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "never-adv",
+    "term": "never",
+    "pos": "adv",
+    "meaningVi": "không bao giờ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "officially-adv",
+    "term": "officially",
+    "pos": "adv",
+    "meaningVi": "một cách chính thức",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "official",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "often-adv",
+    "term": "often",
+    "pos": "adv",
+    "meaningVi": "thường",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "possibly-adv",
+    "term": "possibly",
+    "pos": "adv",
+    "meaningVi": "có thể",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "possible",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "previously-adv",
+    "term": "previously",
+    "pos": "adv",
+    "meaningVi": "trước đây",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "previous",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "promptly-adv",
+    "term": "promptly",
+    "pos": "adv",
+    "meaningVi": "nhanh chóng; đúng giờ",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "prompt",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "rarely-adv",
+    "term": "rarely",
+    "pos": "adv",
+    "meaningVi": "hiếm khi",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "rare",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "reasonably-adv",
+    "term": "reasonably",
+    "pos": "adv",
+    "meaningVi": "một cách hợp lý",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "reasonable",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "recently-adv",
+    "term": "recently",
+    "pos": "adv",
+    "meaningVi": "gần đây",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "recent",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "regularly-adv",
+    "term": "regularly",
+    "pos": "adv",
+    "meaningVi": "đều đặn",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "regular",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "shortly-adv",
+    "term": "shortly",
+    "pos": "adv",
+    "meaningVi": "sắp, ngay sau đó",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "short",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "simply-adv",
+    "term": "simply",
+    "pos": "adv",
+    "meaningVi": "một cách đơn giản",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "simple",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "sometimes-adv",
+    "term": "sometimes",
+    "pos": "adv",
+    "meaningVi": "thỉnh thoảng",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "soon-adv",
+    "term": "soon",
+    "pos": "adv",
+    "meaningVi": "sớm, sắp",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "still-adv",
+    "term": "still",
+    "pos": "adv",
+    "meaningVi": "vẫn còn",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "successfully-adv",
+    "term": "successfully",
+    "pos": "adv",
+    "meaningVi": "một cách thành công",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "successful",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "temporarily-adv",
+    "term": "temporarily",
+    "pos": "adv",
+    "meaningVi": "tạm thời",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "temporary",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "unfortunately-adv",
+    "term": "unfortunately",
+    "pos": "adv",
+    "meaningVi": "thật không may",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "unfortunate",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "usually-adv",
+    "term": "usually",
+    "pos": "adv",
+    "meaningVi": "thường xuyên",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "usual",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "well-adv",
+    "term": "well",
+    "pos": "adv",
+    "meaningVi": "tốt, giỏi",
+    "group": "TRẠNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [
+      {
+        "term": "good",
+        "pos": ""
+      }
+    ],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "however-phrase",
+    "term": "however",
+    "pos": "phrase",
+    "meaningVi": "tuy nhiên",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [
+      "nevertheless"
+    ],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "therefore-phrase",
+    "term": "therefore",
+    "pos": "phrase",
+    "meaningVi": "vì vậy",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "as-a-result-phrase",
+    "term": "as a result",
+    "pos": "phrase",
+    "meaningVi": "kết quả là",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "moreover-phrase",
+    "term": "moreover",
+    "pos": "phrase",
+    "meaningVi": "hơn nữa",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "in-addition-phrase",
+    "term": "in addition",
+    "pos": "phrase",
+    "meaningVi": "ngoài ra",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "for-example-phrase",
+    "term": "for example",
+    "pos": "phrase",
+    "meaningVi": "ví dụ",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [
+      "for instance"
+    ],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "first-phrase",
+    "term": "first",
+    "pos": "phrase",
+    "meaningVi": "đầu tiên",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "then-phrase",
+    "term": "then",
+    "pos": "phrase",
+    "meaningVi": "sau đó",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "instead-phrase",
+    "term": "instead",
+    "pos": "phrase",
+    "meaningVi": "thay vào đó",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "in-a-friendly-way-phrase",
+    "term": "in a friendly way",
+    "pos": "phrase",
+    "meaningVi": "một cách thân thiện",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "in-a-timely-manner-phrase",
+    "term": "in a timely manner",
+    "pos": "phrase",
+    "meaningVi": "một cách kịp thời",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "hardly-any-phrase",
+    "term": "hardly any",
+    "pos": "phrase",
+    "meaningVi": "hầu như không có",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "on-time-phrase",
+    "term": "on time",
+    "pos": "phrase",
+    "meaningVi": "đúng hạn, đúng giờ",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "out-of-service-phrase",
+    "term": "out of service",
+    "pos": "phrase",
+    "meaningVi": "ngưng hoạt động",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "as-previously-announced-phrase",
+    "term": "as previously announced",
+    "pos": "phrase",
+    "meaningVi": "như đã thông báo trước đó",
+    "group": "TRẠNG TỪ LIÊN KẾT VÀ CỤM TRẠNG TỪ",
+    "type": "phrase",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "bad-adj",
+    "term": "bad",
+    "pos": "adj",
+    "meaningVi": "xấu, tệ",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "good-adj",
+    "term": "good",
+    "pos": "adj",
+    "meaningVi": "tốt",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "great-adj",
+    "term": "great",
+    "pos": "adj",
+    "meaningVi": "tuyệt vời",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "lovely-adj",
+    "term": "lovely",
+    "pos": "adj",
+    "meaningVi": "đáng yêu",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "young-adj",
+    "term": "young",
+    "pos": "adj",
+    "meaningVi": "trẻ",
+    "group": "TÍNH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "address-n",
+    "term": "address",
+    "pos": "n",
+    "meaningVi": "địa chỉ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "advertising-campaign-n",
+    "term": "advertising campaign",
+    "pos": "n",
+    "meaningVi": "chiến dịch quảng cáo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "award-n",
+    "term": "award",
+    "pos": "n",
+    "meaningVi": "giải thưởng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "breakfast-n",
+    "term": "breakfast",
+    "pos": "n",
+    "meaningVi": "bữa sáng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "meal-n",
+    "term": "meal",
+    "pos": "n",
+    "meaningVi": "bữa ăn",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "cafe-n",
+    "term": "café",
+    "pos": "n",
+    "meaningVi": "quán cà phê",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "concert-n",
+    "term": "concert",
+    "pos": "n",
+    "meaningVi": "buổi hòa nhạc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "customer-service-team-n",
+    "term": "customer service team",
+    "pos": "n",
+    "meaningVi": "đội chăm sóc khách hàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "deadline-n",
+    "term": "deadline",
+    "pos": "n",
+    "meaningVi": "hạn chót",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "elevator-n",
+    "term": "elevator",
+    "pos": "n",
+    "meaningVi": "thang máy",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "email-n",
+    "term": "email",
+    "pos": "n",
+    "meaningVi": "thư điện tử",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "flight-n",
+    "term": "flight",
+    "pos": "n",
+    "meaningVi": "chuyến bay",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "museum-n",
+    "term": "museum",
+    "pos": "n",
+    "meaningVi": "bảo tàng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "online-store-n",
+    "term": "online store",
+    "pos": "n",
+    "meaningVi": "cửa hàng trực tuyến",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "operations-n",
+    "term": "operations",
+    "pos": "n",
+    "meaningVi": "hoạt động (kinh doanh)",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "passenger-n",
+    "term": "passenger",
+    "pos": "n",
+    "meaningVi": "hành khách",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "renovation-n",
+    "term": "renovation",
+    "pos": "n",
+    "meaningVi": "việc cải tạo, sửa chữa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "repair-work-n",
+    "term": "repair work",
+    "pos": "n",
+    "meaningVi": "công việc sửa chữa",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "road-n",
+    "term": "road",
+    "pos": "n",
+    "meaningVi": "con đường",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "sales-n",
+    "term": "sales",
+    "pos": "n",
+    "meaningVi": "doanh số",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "seat-n",
+    "term": "seat",
+    "pos": "n",
+    "meaningVi": "chỗ ngồi",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "storm-n",
+    "term": "storm",
+    "pos": "n",
+    "meaningVi": "cơn bão",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "task-n",
+    "term": "task",
+    "pos": "n",
+    "meaningVi": "nhiệm vụ",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "team-leader-n",
+    "term": "team leader",
+    "pos": "n",
+    "meaningVi": "trưởng nhóm",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "trade-fair-n",
+    "term": "trade fair",
+    "pos": "n",
+    "meaningVi": "hội chợ thương mại",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "train-station-n",
+    "term": "train station",
+    "pos": "n",
+    "meaningVi": "ga tàu",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "training-session-n",
+    "term": "training session",
+    "pos": "n",
+    "meaningVi": "buổi đào tạo",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "weather-n",
+    "term": "weather",
+    "pos": "n",
+    "meaningVi": "thời tiết",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "weekend-n",
+    "term": "weekend",
+    "pos": "n",
+    "meaningVi": "cuối tuần",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "winner-n",
+    "term": "winner",
+    "pos": "n",
+    "meaningVi": "người chiến thắng",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "work-environment-n",
+    "term": "work environment",
+    "pos": "n",
+    "meaningVi": "môi trường làm việc",
+    "group": "DANH TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "adapt-v",
+    "term": "adapt",
+    "pos": "v",
+    "meaningVi": "thích nghi (với)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "to",
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "clean-v",
+    "term": "clean",
+    "pos": "v",
+    "meaningVi": "vệ sinh, lau chùi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "close-v",
+    "term": "close",
+    "pos": "v",
+    "meaningVi": "đóng, chặn",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "complete-v",
+    "term": "complete",
+    "pos": "v",
+    "meaningVi": "hoàn thành",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [
+      "finish"
+    ],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "deliver-v",
+    "term": "deliver",
+    "pos": "v",
+    "meaningVi": "giao hàng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "expand-v",
+    "term": "expand",
+    "pos": "v",
+    "meaningVi": "mở rộng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "increase-v",
+    "term": "increase",
+    "pos": "v",
+    "meaningVi": "tăng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "inspect-v",
+    "term": "inspect",
+    "pos": "v",
+    "meaningVi": "kiểm tra",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "locate-v",
+    "term": "locate",
+    "pos": "v",
+    "meaningVi": "đặt ở vị trí (be located: nằm ở)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "miss-v",
+    "term": "miss",
+    "pos": "v",
+    "meaningVi": "trễ (hạn chót)",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "a deadline",
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "pack-v",
+    "term": "pack",
+    "pos": "v",
+    "meaningVi": "đóng gói",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "respond-v",
+    "term": "respond",
+    "pos": "v",
+    "meaningVi": "phản hồi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "to",
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "ship-v",
+    "term": "ship",
+    "pos": "v",
+    "meaningVi": "gửi hàng",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "speak-v",
+    "term": "speak",
+    "pos": "v",
+    "meaningVi": "nói",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "start-v",
+    "term": "start",
+    "pos": "v",
+    "meaningVi": "bắt đầu",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "test-v",
+    "term": "test",
+    "pos": "v",
+    "meaningVi": "kiểm thử",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "understand-v",
+    "term": "understand",
+    "pos": "v",
+    "meaningVi": "hiểu",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "wait-v",
+    "term": "wait",
+    "pos": "v",
+    "meaningVi": "chờ đợi",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "collocation": "for",
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  },
+  {
+    "id": "write-v",
+    "term": "write",
+    "pos": "v",
+    "meaningVi": "viết",
+    "group": "ĐỘNG TỪ",
+    "type": "word",
+    "aliases": [],
+    "related": [],
+    "lessonIds": [
+      "adverb"
+    ],
+    "sourceFile": "vocab-adverb.txt"
+  }
+]
