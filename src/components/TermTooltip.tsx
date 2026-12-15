@@ -32,7 +32,7 @@ export function TermTooltip({ matchedText, entry }: TermTooltipProps) {
     if (!open) return;
     updatePosition();
 
-    const handleOutside = (e: MouseEvent) => {
+    const handleOutside = (e: Event) => {
       if (buttonRef.current && !buttonRef.current.contains(e.target as Node)) {
         setOpen(false);
       }
@@ -43,11 +43,13 @@ export function TermTooltip({ matchedText, entry }: TermTooltipProps) {
     const handleScrollOrResize = () => updatePosition();
 
     document.addEventListener('mousedown', handleOutside);
+    document.addEventListener('touchstart', handleOutside, { passive: true });
     document.addEventListener('keydown', handleKey);
     window.addEventListener('scroll', handleScrollOrResize, true);
     window.addEventListener('resize', handleScrollOrResize);
     return () => {
       document.removeEventListener('mousedown', handleOutside);
+      document.removeEventListener('touchstart', handleOutside);
       document.removeEventListener('keydown', handleKey);
       window.removeEventListener('scroll', handleScrollOrResize, true);
       window.removeEventListener('resize', handleScrollOrResize);

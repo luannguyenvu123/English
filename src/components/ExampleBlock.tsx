@@ -40,13 +40,13 @@ export function ExampleBlock({ englishText, translationVi, markClassName }: Exam
             markClassName={markClassName}
           />
         </p>
-        <div className="flex items-center gap-1.5 shrink-0">
+        <div className="flex items-center gap-2 shrink-0">
           <SpeakButton text={speechText || englishText} />
           {translationVi && (
             <button
               type="button"
               onClick={() => setShowTranslation((prev) => !prev)}
-              className="inline-flex min-h-[34px] items-center gap-1 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-2.5 text-xs font-semibold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+              className="inline-flex min-h-[44px] sm:min-h-[34px] items-center gap-1 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 sm:px-2.5 text-xs font-semibold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)] cursor-pointer"
             >
               {showTranslation ? (
                 <>

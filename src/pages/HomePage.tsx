@@ -222,14 +222,14 @@ export function HomePage() {
                 <div className="flex flex-wrap items-center gap-2.5 pt-3 border-t border-[var(--border-default)]">
                   <Link
                     to={`/lesson/${lesson.id}`}
-                    className={`inline-flex min-h-[42px] flex-1 items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-sm font-bold text-white transition-colors ${theme.bgSolid} ${theme.bgSolidHover}`}
+                    className={`inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-sm font-bold text-white transition-colors ${theme.bgSolid} ${theme.bgSolidHover}`}
                   >
                     <BookOpen className="h-4 w-4" strokeWidth={1.85} aria-hidden="true" />
                     <span>Vào học lý thuyết</span>
                   </Link>
                   <Link
                     to={`/quiz/${lesson.id}`}
-                    className={`inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-lg border ${theme.border} ${theme.bgSoft} px-4 py-2 text-sm font-bold ${theme.text} hover:opacity-90`}
+                    className={`inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border ${theme.border} ${theme.bgSoft} px-4 py-2 text-sm font-bold ${theme.text} hover:opacity-90`}
                   >
                     <span>Làm bài ({scopeQuestions.length} câu)</span>
                     <ArrowRight className="h-4 w-4" strokeWidth={1.85} aria-hidden="true" />

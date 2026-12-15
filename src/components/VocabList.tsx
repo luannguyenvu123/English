@@ -86,7 +86,7 @@ export function VocabList({ items, fixedLessonId }: VocabListProps) {
 
           <Link
             to={studyUrl}
-            className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] hover:bg-[var(--accent-primary-hover)] px-3.5 py-1.5 text-xs font-bold text-white transition-colors"
+            className="inline-flex min-h-[44px] sm:min-h-[38px] items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] hover:bg-[var(--accent-primary-hover)] px-3.5 py-2 sm:py-1.5 text-xs font-bold text-white transition-colors"
           >
             <Layers className="h-3.5 w-3.5" strokeWidth={1.85} aria-hidden="true" />
             <span>Học bộ này</span>
@@ -200,12 +200,12 @@ export function VocabList({ items, fixedLessonId }: VocabListProps) {
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-1.5 shrink-0">
+                  <div className="flex flex-wrap items-center gap-2 shrink-0">
                     <SpeakButton text={item.term} />
                     <button
                       type="button"
                       onClick={() => handleToggleKnown(item.id)}
-                      className={`inline-flex min-h-[34px] items-center gap-1 rounded-lg border px-2.5 text-xs font-semibold transition-colors cursor-pointer ${
+                      className={`inline-flex min-h-[44px] sm:min-h-[34px] items-center gap-1 rounded-lg border px-3 sm:px-2.5 text-xs font-semibold transition-colors cursor-pointer ${
                         isKnown
                           ? 'border-[#047857] bg-[#047857] text-white dark:bg-[#059669] dark:border-[#059669]'
                           : 'border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]'

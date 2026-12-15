@@ -373,7 +373,7 @@ export function QuizRunner({
         </div>
       </Card>
 
-      <div className="flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap gap-2 sm:gap-1.5">
         {activeQuestions.map((q, idx) => {
           const ans = answers[q.id];
           const isCurrent = idx === currentIndex;
@@ -395,7 +395,7 @@ export function QuizRunner({
               type="button"
               onClick={() => setCurrentIndex(idx)}
               aria-label={`Chuyển đến câu ${idx + 1}`}
-              className={`font-mono-num h-9 w-9 rounded-lg border text-xs font-semibold transition-colors cursor-pointer ${dotClass} ${
+              className={`font-mono-num h-11 w-11 sm:h-9 sm:w-9 rounded-lg border text-xs font-semibold transition-colors cursor-pointer ${dotClass} ${
                 isCurrent ? 'ring-2 ring-[var(--accent-primary)] ring-offset-1 ring-offset-[var(--bg-page)]' : ''
               }`}
             >
@@ -508,7 +508,7 @@ export function QuizRunner({
           </div>
         )}
 
-        <div className="flex items-center justify-between gap-3 pt-3 border-t border-[var(--border-default)]">
+        <div className="sticky bottom-0 z-20 -mx-5 sm:mx-0 px-5 sm:px-0 pt-3 safe-sticky-bottom sm:pb-0 bg-[var(--bg-surface)]/95 sm:bg-transparent border-t border-[var(--border-default)] flex items-center justify-between gap-3">
           <Button
             variant="outline"
             size="md"

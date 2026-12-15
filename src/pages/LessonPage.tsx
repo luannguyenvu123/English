@@ -93,7 +93,7 @@ export function LessonPage() {
               key={sec.id}
               href={`#${sec.id}`}
               onClick={() => setActiveSectionId(sec.id)}
-              className={`rounded-md border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+              className={`inline-flex min-h-[40px] items-center rounded-md border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
                 activeSectionId === sec.id
                   ? `${theme.border} ${theme.bgSoft} ${theme.text}`
                   : 'border-[var(--border-default)] bg-[var(--bg-surface-muted)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
@@ -204,8 +204,8 @@ export function LessonPage() {
         </div>
       </Card>
 
-      {/* Thanh Tab trên Mobile */}
-      <div className="lg:hidden sticky top-[96px] z-20 rounded-xl border border-[var(--border-default)] overflow-hidden bg-[var(--bg-surface)]">
+      {/* Thanh Tab trên Mobile — nằm gọn trong luồng trang để không va chạm header trên 320-430px và xoay ngang */}
+      <div className="lg:hidden rounded-xl border border-[var(--border-default)] overflow-hidden bg-[var(--bg-surface)]">
         <Tabs
           ariaLabel="Chuyển mục học trên di động"
           variant="underline"
@@ -261,7 +261,7 @@ export function LessonPage() {
                   </Link>
                 </div>
 
-                <div className="space-y-3 max-h-[calc(100vh-14rem)] overflow-y-auto pr-1">
+                <div className="space-y-3 max-h-[calc(100dvh-14rem)] overflow-y-auto pr-1">
                   {tryNowQuestions.map((q) => (
                     <QuickCheckCard
                       key={q.id}
