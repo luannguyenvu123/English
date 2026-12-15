@@ -19,22 +19,22 @@ export function Navbar() {
   }, []);
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 text-sm font-semibold transition-colors whitespace-nowrap border-b-2 ${
+    `inline-flex min-h-[44px] sm:min-h-[40px] items-center gap-1.5 px-2.5 sm:px-3 py-2 text-sm font-semibold transition-colors whitespace-nowrap border-b-2 ${
       isActive
         ? 'border-[var(--accent-primary)] text-[var(--text-primary)]'
         : 'border-transparent text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]'
     }`;
 
   return (
-    <header className="sticky top-0 z-30 border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2.5 sm:px-6">
+    <header className="sticky top-0 z-30 header-unstick-landscape border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-1.5 pb-2 safe-header">
         <div className="flex items-center justify-between w-full lg:w-auto gap-3">
-          <Link to="/" className="flex items-center gap-2.5 text-[var(--text-primary)] shrink-0">
+          <Link to="/" className="flex min-h-[44px] items-center gap-2.5 text-[var(--text-primary)] shrink-0">
             <span className="font-mono-num flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface-muted)] text-[var(--text-primary)] font-bold text-sm">
               P5
             </span>
             <div className="leading-tight">
-              <span className="font-editorial block font-bold text-lg sm:text-xl tracking-tight">
+              <span className="font-editorial block font-bold text-base sm:text-xl tracking-tight">
                 Sổ tay TOEIC Part 5
               </span>
               <span className="hidden sm:block text-xs text-[var(--text-muted)]">
@@ -49,7 +49,10 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-3 w-full lg:w-auto justify-between lg:justify-end">
-          <nav aria-label="Điều hướng chính" className="flex flex-wrap sm:flex-nowrap items-center gap-0.5 sm:gap-1">
+          <nav
+            aria-label="Điều hướng chính"
+            className="flex flex-wrap sm:flex-nowrap items-center gap-x-1 gap-y-0.5"
+          >
             <NavLink to="/" end className={navLinkClass}>
               <BookOpen className="h-4 w-4 shrink-0" strokeWidth={1.85} aria-hidden="true" />
               <span>Bài học</span>

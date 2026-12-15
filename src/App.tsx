@@ -14,9 +14,9 @@ import { StudyMatchPage } from './pages/StudyMatchPage';
 export function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
+      <div className="min-h-dvh flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
         <Navbar />
-        <div className="flex-1">
+        <div className="flex-1 safe-horizontal">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/lesson/:id" element={<LessonPage />} />
@@ -30,7 +30,7 @@ export function App() {
             <Route path="/study/match" element={<StudyMatchPage />} />
           </Routes>
         </div>
-        <footer className="border-t border-[var(--border-default)] bg-[var(--bg-surface)] py-5 px-4 text-center text-xs text-[var(--text-muted)]">
+        <footer className="border-t border-[var(--border-default)] bg-[var(--bg-surface)] py-5 px-4 safe-horizontal safe-bottom text-center text-xs text-[var(--text-muted)]">
           Sổ tay TOEIC Part 5 cho người mất gốc • Tiến độ lưu cục bộ trên trình duyệt • Đáp án trắc nghiệm được gắn nhãn{' '}
           <code className="font-mono-num">ai-generated</code> để đối chiếu.
         </footer>

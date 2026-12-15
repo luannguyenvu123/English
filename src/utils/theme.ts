@@ -15,6 +15,18 @@ export function applyThemePreference(pref: ThemePreference): boolean {
     const root = document.documentElement;
     root.classList.toggle('dark', isDark);
     root.style.colorScheme = isDark ? 'dark' : 'light';
+
+    // Cập nhật thẻ theme-color để thanh địa chỉ Safari đồng bộ khi người dùng chọn Sáng/Tối thủ công
+    const bgHex = isDark ? '#141210' : '#FAF7F2';
+    const metas = document.querySelectorAll('meta[name="theme-color"]');
+    metas.forEach((meta) => {
+      if (pref === 'system') {
+        const media = meta.getAttribute('media') ?? '';
+        meta.setAttribute('content', media.includes('dark') ? '#141210' : '#FAF7F2');
+      } else {
+        meta.setAttribute('content', bgHex);
+      }
+    });
   }
   return isDark;
 }

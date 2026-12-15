@@ -40,7 +40,7 @@ export function ThemeToggle() {
         onClick={cycleNext}
         aria-label={`Giao diện hiện tại: ${currentOpt.label}. Nhấn để đổi giao diện sáng, tối hoặc theo hệ thống`}
         title={`Giao diện: ${currentOpt.label} (nhấn để đổi)`}
-        className="lg:hidden inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface-muted)] px-2.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-hover)] cursor-pointer whitespace-nowrap"
+        className="lg:hidden inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface-muted)] px-3 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-hover)] cursor-pointer whitespace-nowrap"
       >
         {pref === 'light' && <Sun className="h-3.5 w-3.5 text-[#B45309] dark:text-[#FBBF24]" strokeWidth={2} aria-hidden="true" />}
         {pref === 'dark' && <Moon className="h-3.5 w-3.5 text-[#1D4ED8] dark:text-[#60A5FA]" strokeWidth={2} aria-hidden="true" />}

@@ -67,6 +67,7 @@
     font-family: var(--font-sans);
     background-color: var(--bg-page);
     color: var(--text-primary);
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
@@ -75,12 +76,63 @@
     line-height: 1.65;
     background-color: var(--bg-page);
     color: var(--text-primary);
+    overflow-x: clip;
   }
 
-  /* Focus rõ ràng cho điều hướng bằng bàn phím */
+  /* Bỏ độ trễ double-tap 300ms trên iOS Safari */
+  button,
+  a,
+  [role='button'],
+  select,
+  input,
+  textarea {
+    touch-action: manipulation;
+  }
+
   :focus-visible {
     outline: 2px solid var(--accent-primary);
     outline-offset: 2px;
+  }
+}
+
+/* Safe-area helpers cho iPhone Dynamic Island, notch xoay ngang và Home Indicator */
+.safe-header {
+  padding-top: max(0.625rem, env(safe-area-inset-top));
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+@media (min-width: 640px) {
+  .safe-header {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+
+.safe-horizontal {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.safe-bottom {
+  padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+}
+
+.safe-sticky-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Khi xoay ngang điện thoại hoặc màn hình rất nhỏ (< 360px), bỏ sticky header để không che nội dung */
+@media (max-height: 520px) and (orientation: landscape), (max-width: 359px) {
+  .header-unstick-landscape {
+    position: static;
+  }
+}
+
+/* Chỉ áp dụng hover highlight trên thiết bị có con trỏ hover thực */
+@media (hover: hover) {
+  .hover-surface-muted:hover {
+    background-color: var(--bg-surface-muted);
   }
 }
 
@@ -95,7 +147,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Độ rộng dòng đọc lý tưởng 60-75 ký tự, line-height >= 1.65, chữ >= 16px */
 .reading-measure {
   max-width: 68ch;
   font-size: 1.03125rem;
@@ -124,14 +175,17 @@ mark.grammar-highlight {
   font-weight: 700;
 }
 
-/* Tiện ích lật thẻ 3D cho Flashcard */
+/* Tiện ích lật thẻ 3D chuẩn Safari WebKit (tránh nhấp nháy & mất mặt sau) */
 .perspective-1000 {
   perspective: 1200px;
+  -webkit-perspective: 1200px;
 }
 
 .transform-style-3d {
   transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
   transition: transform var(--transition-flip);
+  will-change: transform;
 }
 
 .backface-hidden {
@@ -139,8 +193,14 @@ mark.grammar-highlight {
   -webkit-backface-visibility: hidden;
 }
 
+.rotate-y-0-front {
+  transform: rotateY(0deg) translateZ(1px);
+  -webkit-transform: rotateY(0deg) translateZ(1px);
+}
+
 .rotate-y-180 {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
+  -webkit-transform: rotateY(180deg) translateZ(1px);
 }
 
 /* Tôn trọng thiết lập giảm chuyển động của người dùng */
