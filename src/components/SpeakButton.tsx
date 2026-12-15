@@ -18,13 +18,16 @@ export function SpeakButton({ text, label = 'Nghe phát âm', size = 'sm' }: Spe
   const handleSpeak = (e: React.MouseEvent) => {
     e.stopPropagation();
     setSpeaking(true);
-    speakEnglish(text, () => setSpeaking(false));
+    speakEnglish(text, {
+      onEnd: () => setSpeaking(false),
+      onBlocked: () => setSpeaking(false),
+    });
   };
 
   const sizeClass =
     size === 'sm'
-      ? 'min-h-[34px] px-2.5 text-xs gap-1'
-      : 'min-h-[40px] px-3.5 text-sm gap-1.5';
+      ? 'min-h-[44px] min-w-[44px] sm:min-h-[34px] sm:min-w-0 px-3 sm:px-2.5 text-xs gap-1'
+      : 'min-h-[44px] px-3.5 text-sm gap-1.5';
 
   return (
     <button

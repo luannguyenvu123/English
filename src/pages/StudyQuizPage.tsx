@@ -145,7 +145,7 @@ export function StudyQuizPage() {
           <div className="flex items-center gap-2.5">
             <Link
               to={backToStudyUrl}
-              className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]"
+              className="inline-flex min-h-[44px] sm:min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 sm:px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]"
             >
               <ArrowLeft className="h-3.5 w-3.5" strokeWidth={1.85} aria-hidden="true" />
               <span>Bộ thẻ</span>

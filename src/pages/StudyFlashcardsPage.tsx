@@ -55,13 +55,15 @@ export function StudyFlashcardsPage() {
   const [isFlipped, setIsFlipped] = useState(false);
   const [direction, setDirection] = useState<StudyDirection>('en-vi');
   const [autoSpeak, setAutoSpeak] = useState(false);
+  const [autoSpeakBlockedHint, setAutoSpeakBlockedHint] = useState(false);
 
   const [knownIds, setKnownIds] = useState<string[]>(() => storageService.getProgress().knownVocabIds);
   const [starredIds, setStarredIds] = useState<string[]>(
     () => storageService.getProgress().starredVocabIds
   );
 
-  const touchStartX = useRef<number | null>(null);
+  // Lưu tọa độ đầu ngón tay để phân biệt vuốt thẻ và vuốt cạnh quay lại của iOS Safari
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     setCards(initialItems);
@@ -72,14 +74,24 @@ export function StudyFlashcardsPage() {
   const currentCard = cards[currentIndex];
   const backToStudyUrl = `/study?${buildStudySearchString(filters)}`;
 
+  const triggerSpeakSafe = useCallback((term: string) => {
+    speakEnglish(term, {
+      onStart: () => setAutoSpeakBlockedHint(false),
+      onBlocked: () => setAutoSpeakBlockedHint(true),
+    });
+  }, []);
+
   useEffect(() => {
-    if (!autoSpeak || !currentCard) return;
+    if (!autoSpeak || !currentCard) {
+      setAutoSpeakBlockedHint(false);
+      return;
+    }
     const isEnglishVisible =
       (direction === 'en-vi' && !isFlipped) || (direction === 'vi-en' && isFlipped);
     if (isEnglishVisible) {
-      speakEnglish(currentCard.term);
+      triggerSpeakSafe(currentCard.term);
     }
-  }, [autoSpeak, currentCard, direction, isFlipped]);
+  }, [autoSpeak, currentCard, direction, isFlipped, triggerSpeakSafe]);
 
   const goPrev = useCallback(() => {
     setIsFlipped(false);
@@ -189,8 +201,8 @@ export function StudyFlashcardsPage() {
         </span>
       </div>
 
-      <div className="my-auto py-6 text-center space-y-3">
-        <p className="font-editorial text-4xl sm:text-5xl font-bold text-[var(--text-primary)] tracking-tight break-words">
+      <div className="my-auto py-4 sm:py-6 text-center space-y-3">
+        <p className="font-editorial text-3xl sm:text-5xl font-bold text-[var(--text-primary)] tracking-tight break-words">
           {currentCard.term}
         </p>
         {currentCard.collocation && (
@@ -203,13 +215,13 @@ export function StudyFlashcardsPage() {
             Dạng khác: <strong className="text-[var(--text-primary)]">{currentCard.aliases.join(', ')}</strong>
           </p>
         )}
-        <div className="pt-2 flex justify-center">
+        <div className="pt-1 flex justify-center">
           <SpeakButton text={currentCard.term} size="md" />
         </div>
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-muted)] pt-3 border-t border-[var(--border-default)]">
-        <span>Bấm vào thẻ hoặc nhấn Space để lật</span>
+        <span>Chạm thẻ hoặc Space để lật</span>
         <div className="flex flex-wrap gap-1">
           {currentCard.lessonIds.map((lid) => (
             <LessonBadge key={lid} lessonId={lid} />
@@ -235,8 +247,8 @@ export function StudyFlashcardsPage() {
         </span>
       </div>
 
-      <div className="my-auto py-5 text-center space-y-4">
-        <p className="text-2xl sm:text-3xl font-bold text-[var(--text-primary)] leading-snug">
+      <div className="my-auto py-4 sm:py-5 text-center space-y-3.5">
+        <p className="text-xl sm:text-3xl font-bold text-[var(--text-primary)] leading-snug break-words">
           {currentCard.meaningVi}
         </p>
 
@@ -273,7 +285,7 @@ export function StudyFlashcardsPage() {
 
       <div className="flex items-center justify-between text-xs text-[var(--text-muted)] pt-3 border-t border-[var(--border-default)]">
         <span className="truncate">{currentCard.group}</span>
-        <span className="shrink-0">Bấm để lật lại</span>
+        <span className="shrink-0">Chạm để lật lại</span>
       </div>
     </div>
   );
@@ -282,13 +294,13 @@ export function StudyFlashcardsPage() {
   const backFace = direction === 'en-vi' ? vietnameseFace : englishFace;
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-6 sm:px-6 space-y-5">
+    <main className="mx-auto max-w-4xl px-4 py-4 sm:py-6 sm:px-6 space-y-4 sm:space-y-5">
       <Card className="p-4 sm:p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
             <Link
               to={backToStudyUrl}
-              className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]"
+              className="inline-flex min-h-[44px] sm:min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 sm:px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]"
             >
               <ArrowLeft className="h-3.5 w-3.5" strokeWidth={1.85} aria-hidden="true" />
               <span>Bộ thẻ</span>
@@ -315,7 +327,14 @@ export function StudyFlashcardsPage() {
               size="sm"
               variant={autoSpeak ? 'primary' : 'outline'}
               aria-pressed={autoSpeak}
-              onClick={() => setAutoSpeak((v) => !v)}
+              onClick={() => {
+                const next = !autoSpeak;
+                setAutoSpeak(next);
+                if (next && currentCard) {
+                  // Kích hoạt đọc ngay trong sự kiện chạm của người dùng để iOS Safari mở khóa audio
+                  triggerSpeakSafe(currentCard.term);
+                }
+              }}
             >
               <Volume2 className="h-3.5 w-3.5" strokeWidth={1.85} aria-hidden="true" />
               <span>Tự đọc: {autoSpeak ? 'Bật' : 'Tắt'}</span>
@@ -344,20 +363,41 @@ export function StudyFlashcardsPage() {
             />
           </div>
         </div>
+
+        {autoSpeak && autoSpeakBlockedHint && (
+          <p
+            role="status"
+            className="rounded-lg border border-[#FDE68A] bg-[#FFFBEB] px-3 py-2 text-xs text-[#92400E] dark:border-[#B45309] dark:bg-[#451A03]/50 dark:text-[#FDE68A]"
+          >
+            Trình duyệt di động có thể chặn phát âm tự động. Hãy bấm nút <strong>Nghe</strong> trên thẻ để phát trực tiếp.
+          </p>
+        )}
       </Card>
 
-      {/* Thẻ lật 3D chính — phong cách thẻ giấy chỉn chu */}
+      {/* Thẻ lật 3D: giữ pan-y để cuộn dọc mượt, tránh bắt vuốt sát 28px mép màn hình Safari */}
       <div
         className="perspective-1000"
+        style={{ touchAction: 'pan-y' }}
         onTouchStart={(e) => {
-          touchStartX.current = e.touches[0].clientX;
+          const t = e.touches[0];
+          const edgeMargin = 28;
+          if (t.clientX < edgeMargin || t.clientX > window.innerWidth - edgeMargin) {
+            touchStart.current = null;
+            return;
+          }
+          touchStart.current = { x: t.clientX, y: t.clientY };
         }}
         onTouchEnd={(e) => {
-          if (touchStartX.current === null) return;
-          const dx = e.changedTouches[0].clientX - touchStartX.current;
-          touchStartX.current = null;
-          if (dx > 60) goPrev();
-          else if (dx < -60) goNext();
+          if (!touchStart.current) return;
+          const t = e.changedTouches[0];
+          const dx = t.clientX - touchStart.current.x;
+          const dy = t.clientY - touchStart.current.y;
+          touchStart.current = null;
+          // Chỉ tính là vuốt ngang khi biên độ ngang vượt trội biên độ dọc
+          if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            if (dx > 0) goPrev();
+            else goNext();
+          }
         }}
       >
         <div
@@ -375,27 +415,27 @@ export function StudyFlashcardsPage() {
               setIsFlipped((f) => !f);
             }
           }}
-          className={`relative min-h-[360px] sm:min-h-[410px] w-full cursor-pointer transform-style-3d ${
+          className={`relative min-h-[290px] sm:min-h-[390px] w-full cursor-pointer transform-style-3d ${
             isFlipped ? 'rotate-y-180' : ''
           }`}
         >
-          <div className="backface-hidden absolute inset-0 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-6 sm:p-8 shadow-[var(--shadow-flashcard)]">
+          <div className="backface-hidden rotate-y-0-front absolute inset-0 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 sm:p-8 shadow-[var(--shadow-flashcard)]">
             {frontFace}
           </div>
 
-          <div className="backface-hidden rotate-y-180 absolute inset-0 rounded-2xl border-2 border-[var(--accent-primary)]/40 bg-[var(--bg-surface)] p-6 sm:p-8 shadow-[var(--shadow-flashcard)]">
+          <div className="backface-hidden rotate-y-180 absolute inset-0 rounded-2xl border-2 border-[var(--accent-primary)]/40 bg-[var(--bg-surface)] p-5 sm:p-8 shadow-[var(--shadow-flashcard)]">
             {backFace}
           </div>
         </div>
       </div>
 
-      {/* Thanh hành động */}
-      <Card className="p-4 space-y-3">
+      {/* Thanh hành động vùng ngón cái, tránh Home Indicator */}
+      <Card className="p-4 safe-sticky-bottom sm:pb-4 space-y-3">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           <button
             type="button"
             onClick={() => markCurrentKnown(false)}
-            className={`inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
+            className={`inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
               !isKnown
                 ? 'border-[#DC2626] bg-[#FEF2F2] text-[#991B1B] dark:border-[#EF4444] dark:bg-[#450A0A] dark:text-[#FECACA]'
                 : 'border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
@@ -408,7 +448,7 @@ export function StudyFlashcardsPage() {
           <button
             type="button"
             onClick={() => markCurrentKnown(true)}
-            className={`inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
+            className={`inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
               isKnown
                 ? 'border-[#047857] bg-[#047857] text-white dark:bg-[#059669] dark:border-[#059669]'
                 : 'border-[#A7F3D0] bg-[#ECFDF5] text-[#065F46] dark:border-[#047857] dark:bg-[#052E16] dark:text-[#A7F3D0] hover:opacity-90'
@@ -422,7 +462,7 @@ export function StudyFlashcardsPage() {
             type="button"
             onClick={toggleStar}
             aria-pressed={isStarred}
-            className={`inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
+            className={`inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-bold transition-colors cursor-pointer ${
               isStarred
                 ? 'border-[#D97706] bg-[#FFFBEB] text-[#92400E] dark:border-[#F59E0B] dark:bg-[#451A03] dark:text-[#FDE68A]'
                 : 'border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]'
@@ -451,7 +491,9 @@ export function StudyFlashcardsPage() {
           <span className="hidden sm:inline text-xs text-[var(--text-muted)]">
             Phím tắt: Space lật • ← → chuyển thẻ • 1 chưa biết • 2 đã biết
           </span>
-          <span className="sm:hidden text-xs text-[var(--text-muted)]">Vuốt trái/phải đổi thẻ</span>
+          <span className="sm:hidden text-xs text-[var(--text-muted)] text-center">
+            Vuốt giữa thẻ để chuyển
+          </span>
 
           <Button
             variant="secondary"
