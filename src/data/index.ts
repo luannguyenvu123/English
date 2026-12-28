@@ -1,45 +1,77 @@
-import lessonsRaw from './lessons.json';
-import questionsRaw from './questions.json';
-import vocabRaw from './vocab.json';
-import glossaryRaw from './glossary.json';
-import vocabTablesRaw from './vocab-tables.json';
-import type { GlossaryEntry, Lesson, LessonId, Question, QuizScopeId, VocabItem } from '../types';
+import { isCardDue } from '../utils/leitner';
+import type { ResolvedDeck, UserProgress, VocabCard } from '../types';
+import { allVocabIds, cardsById, vocabCards } from './vocabulary';
+import { isSmartDeckId, smartDeckMeta, topicDecks } from './decks';
 
-export const lessons = lessonsRaw as Lesson[];
-export const questions = questionsRaw as Question[];
-export const vocabList = vocabRaw as VocabItem[];
-export const glossaryList = glossaryRaw as GlossaryEntry[];
-export const vocabTables = vocabTablesRaw as {
-  determinerTable: { category: string; items: string }[];
-  pronounTable: {
-    personLabel: string;
-    subject: string;
-    object: string;
-    possessiveAdj: string;
-    possessivePronoun: string;
-    reflexive: string;
-    meanings: string;
-  }[];
-};
+export { vocabCards, cardsById, allVocabIds } from './vocabulary';
+export { topicDecks, smartDeckMeta, SMART_DECK_IDS, isSmartDeckId } from './decks';
 
-export function getLessonById(id: string | undefined): Lesson | undefined {
-  return lessons.find((l) => l.id === id);
+function cardsFromIds(ids: string[]): VocabCard[] {
+  return ids.map((id) => cardsById[id]).filter(Boolean);
 }
 
-export function getQuestionsForScope(scopeId: QuizScopeId): Question[] {
-  if (scopeId === 'mixed') {
-    return questions.filter((q) => q.lessonId === 'adverb' && q.part === 'B');
+export function resolveDeck(
+  deckId: string | undefined,
+  progress: UserProgress,
+  now: Date = new Date()
+): ResolvedDeck | undefined {
+  if (!deckId) return undefined;
+
+  if (isSmartDeckId(deckId)) {
+    const meta = smartDeckMeta.find((item) => item.id === deckId)!;
+
+    if (deckId === 'all') {
+      return {
+        ...meta,
+        kind: 'smart',
+        cardIds: allVocabIds,
+        cards: vocabCards,
+      };
+    }
+
+    if (deckId === 'due') {
+      const dueCards = vocabCards
+        .filter((card) => isCardDue(progress.vocabSrs[card.id], now))
+        .sort((a, b) => {
+          const dueA = new Date(progress.vocabSrs[a.id].dueAt).getTime();
+          const dueB = new Date(progress.vocabSrs[b.id].dueAt).getTime();
+          if (dueA !== dueB) return dueA - dueB;
+          return progress.vocabSrs[a.id].box - progress.vocabSrs[b.id].box;
+        });
+
+      return {
+        ...meta,
+        kind: 'smart',
+        cardIds: dueCards.map((card) => card.id),
+        cards: dueCards,
+      };
+    }
+
+    const starred = vocabCards.filter((card) => progress.starredVocabIds.includes(card.id));
+    return {
+      ...meta,
+      kind: 'smart',
+      cardIds: starred.map((card) => card.id),
+      cards: starred,
+    };
   }
-  if (scopeId === 'adverb') {
-    return questions.filter((q) => q.lessonId === 'adverb' && q.part === 'A');
-  }
-  return questions.filter((q) => q.lessonId === scopeId);
+
+  const topic = topicDecks.find((item) => item.id === deckId);
+  if (!topic) return undefined;
+
+  const cards = cardsFromIds(topic.cardIds);
+  return {
+    ...topic,
+    kind: 'topic',
+    cards,
+  };
 }
 
-export function getQuestionById(id: string): Question | undefined {
-  return questions.find((q) => q.id === id);
+export function getAllDecks(progress: UserProgress, now: Date = new Date()): ResolvedDeck[] {
+  return [
+    ...smartDeckMeta.map((meta) => resolveDeck(meta.id, progress, now)!),
+    ...topicDecks.map((deck) => resolveDeck(deck.id, progress, now)!),
+  ];
 }
 
-export function getVocabByLesson(lessonId: LessonId): VocabItem[] {
-  return vocabList.filter((v) => v.lessonIds.includes(lessonId));
-}
+export const VOCAB_TOTAL = vocabCards.length;

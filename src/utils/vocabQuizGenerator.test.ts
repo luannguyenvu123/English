@@ -1,122 +1,93 @@
 import { describe, expect, it } from 'vitest';
-import vocabData from '../data/vocab.json';
-import { buildVocabQuizQuestion, generateVocabQuiz, pickDistractors } from './vocabQuizGenerator';
-import { getPronounRoleInfo } from './studyDeck';
-import type { VocabItem } from '../types';
+import { cardsById, vocabCards } from '../data/vocabulary';
+import {
+  buildMultipleChoiceQuestion,
+  generateMultipleChoiceQuiz,
+  isTypingAnswerCorrect,
+  pickDistractors,
+} from './vocabQuizGenerator';
+import { buildTestSession } from './testGenerator';
 
-const allVocab = vocabData as VocabItem[];
-
-// Bộ tạo số giả ngẫu nhiên tất định để test ổn định
 function createSeededRng(seed = 42): () => number {
-  let s = seed;
+  let state = seed;
   return () => {
-    s = (s * 1664525 + 1013904223) % 4294967296;
-    return s / 4294967296;
+    state = (state * 1664525 + 1013904223) % 4294967296;
+    return state / 4294967296;
   };
 }
 
-describe('Bộ sinh đáp án nhiễu Trắc nghiệm từ vựng', () => {
-  it('luôn sinh đủ 4 đáp án khác nhau và không trùng nghĩa với đáp án đúng (Anh -> Việt)', () => {
-    const nounPool = allVocab.filter((v) => v.lessonIds.includes('noun'));
-    const rng = createSeededRng(123);
-    const quiz = generateVocabQuiz(nounPool, allVocab, 'en-vi', 15, rng);
+const officePool = vocabCards.filter((card) => {
+  const raw = cardsById[card.id];
+  return Boolean(raw);
+});
+
+describe('Bộ sinh câu hỏi trắc nghiệm từ vựng', () => {
+  it('luôn sinh đủ 4 đáp án khác nhau và chỉ có 1 đáp án đúng', () => {
+    const pool = vocabCards.slice(0, 60);
+    const quiz = generateMultipleChoiceQuiz(pool, vocabCards, 'en-vi', 15, createSeededRng(123));
 
     expect(quiz).toHaveLength(15);
-    for (const q of quiz) {
-      expect(q.options).toHaveLength(4);
-      const correctCount = q.options.filter((o) => o.isCorrect).length;
-      expect(correctCount).toBe(1);
-      expect(q.options[q.correctIndex].isCorrect).toBe(true);
-
-      const uniqueTexts = new Set(q.options.map((o) => o.text.trim().toLowerCase()));
-      expect(uniqueTexts.size).toBe(4);
+    for (const question of quiz) {
+      expect(question.options).toHaveLength(4);
+      expect(question.options.filter((option) => option.isCorrect)).toHaveLength(1);
+      expect(question.options[question.correctIndex].isCorrect).toBe(true);
+      expect(new Set(question.options.map((option) => option.text.trim().toLowerCase())).size).toBe(4);
     }
   });
 
-  it('ưu tiên chọn đáp án nhiễu cùng loại từ (pos) và cùng bài', () => {
-    const target = allVocab.find((v) => v.id === 'agreement-n');
-    expect(target).toBeDefined();
-    const nounPool = allVocab.filter((v) => v.lessonIds.includes('noun'));
-
-    const distractors = pickDistractors(
-      target!,
-      nounPool,
-      allVocab,
-      'en-vi',
-      3,
-      createSeededRng(7)
+  it('ưu tiên đáp án nhiễu cùng bộ thẻ khi bộ thẻ đủ lớn', () => {
+    const target = cardsById['advice-n'];
+    const pool = vocabCards.filter((card) =>
+      ['advice-n', 'approval-n', 'decision-n', 'priority-n', 'procedure-n', 'policy-n'].includes(card.id)
     );
 
+    const distractors = pickDistractors(target, pool, vocabCards, 'en-vi', 3, createSeededRng(7));
     expect(distractors).toHaveLength(3);
-    for (const d of distractors) {
-      expect(d.pos).toBe('n');
-      expect(d.lessonIds).toContain('noun');
-      expect(d.meaningVi.toLowerCase()).not.toBe(target!.meaningVi.toLowerCase());
+    for (const distractor of distractors) {
+      expect(pool.map((card) => card.id)).toContain(distractor.id);
+      expect(distractor.meaning.toLowerCase()).not.toBe(target.meaning.toLowerCase());
+      expect(distractor.term.toLowerCase()).not.toBe(target.term.toLowerCase());
     }
   });
 
-  it('với thẻ đại từ (pronounForm), đáp án nhiễu cùng vai trò (kể cả hàng It, You, He)', () => {
-    const pronounPool = allVocab.filter((v) => v.type === 'pronounForm');
-    // Kiểm tra hàng It (its - Tính từ sở hữu), He (his - Đại từ sở hữu), You (yourself - Phản thân)
-    const testIds = [
-      'pronounform-its-tinh-tu-so-huu',
-      'pronounform-his-ai-tu-so-huu',
-      'pronounform-yourself-ai-tu-phan-than-so-it',
-    ];
-
-    for (const id of testIds) {
-      const target = allVocab.find((v) => v.id === id);
-      expect(target).toBeDefined();
-      const targetRole = getPronounRoleInfo(target!).matchGroup;
-      const distractors = pickDistractors(
-        target!,
-        pronounPool,
-        allVocab,
-        'en-vi',
-        3,
-        createSeededRng(99)
-      );
-
-      expect(distractors).toHaveLength(3);
-      for (const d of distractors) {
-        expect(d.type).toBe('pronounForm');
-        expect(getPronounRoleInfo(d).matchGroup).toBe(targetRole);
-      }
-    }
-  });
-
-  it('hỗ trợ chiều Việt -> Anh và phân biệt 2 vai trò trùng mặt chữ của "his"', () => {
-    const hisPossPron = allVocab.find((v) => v.id === 'pronounform-his-ai-tu-so-huu');
-    expect(hisPossPron).toBeDefined();
-
-    const pronounPool = allVocab.filter((v) => v.type === 'pronounForm');
-    const q = buildVocabQuizQuestion(
-      hisPossPron!,
-      pronounPool,
-      allVocab,
+  it('hỗ trợ chiều Việt → Anh và vẫn đủ 4 đáp án khi bộ thẻ chỉ có 1 thẻ', () => {
+    const single = cardsById['advice-n'];
+    const question = buildMultipleChoiceQuestion(
+      single,
+      [single],
+      vocabCards,
       'vi-en',
-      createSeededRng(11)
-    );
-
-    expect(q.prompt).toBe(hisPossPron!.meaningVi);
-    expect(q.options).toHaveLength(4);
-    expect(q.options[q.correctIndex].text).toContain('his');
-    expect(q.options[q.correctIndex].text).toContain('Đại từ sở hữu');
-    const uniqueTexts = new Set(q.options.map((o) => o.text.trim().toLowerCase()));
-    expect(uniqueTexts.size).toBe(4);
-  });
-
-  it('vẫn đủ 4 đáp án hợp lệ khi bộ thẻ đang lọc chỉ có 1 thẻ duy nhất', () => {
-    const singleTarget = allVocab.find((v) => v.id === 'advice-n')!;
-    const q = buildVocabQuizQuestion(
-      singleTarget,
-      [singleTarget],
-      allVocab,
-      'en-vi',
       createSeededRng(5)
     );
 
-    expect(q.options).toHaveLength(4);
-    expect(new Set(q.options.map((o) => o.text)).size).toBe(4);
+    expect(question.prompt).toBe(single.meaning);
+    expect(question.options).toHaveLength(4);
+    expect(new Set(question.options.map((option) => option.text)).size).toBe(4);
+    expect(question.options[question.correctIndex].text).toBe(single.term);
+  });
+
+  it('chấp nhận alias và không phân biệt hoa thường khi trả lời tự luận', () => {
+    const baggage = cardsById['baggage-n'];
+    expect(baggage.aliases).toContain('luggage');
+    expect(isTypingAnswerCorrect('baggage', baggage)).toBe(true);
+    expect(isTypingAnswerCorrect('  Luggage ', baggage)).toBe(true);
+    expect(isTypingAnswerCorrect('bag', baggage)).toBe(false);
+  });
+
+  it('bài kiểm tra tổng hợp có đủ 3 dạng câu hỏi và không hỏi tự luận với cụm từ', () => {
+    const questions = buildTestSession(officePool, vocabCards, 20, createSeededRng(99));
+    expect(questions).toHaveLength(20);
+
+    const types = new Set(questions.map((question) => question.type));
+    expect(types.has('multiple-choice')).toBe(true);
+    expect(types.has('true-false')).toBe(true);
+    expect(types.has('typing')).toBe(true);
+
+    for (const question of questions) {
+      if (question.type === 'typing') expect(question.target.isPhrase).toBe(false);
+      if (question.type === 'true-false' && !question.isTrue) {
+        expect(question.shownMeaning).not.toBe(question.target.meaning);
+      }
+    }
   });
 });

@@ -1,139 +1,67 @@
-export type LessonId = 'noun' | 'pronoun' | 'adjective' | 'adverb';
-export type QuizScopeId = LessonId | 'mixed';
-export type OptionKey = 'A' | 'B' | 'C' | 'D';
 export type ThemePreference = 'light' | 'dark' | 'system';
 
-export interface TableBlock {
-  type: 'table';
-  headers: string[];
-  rows: string[][];
-}
+export type LeitnerBox = 1 | 2 | 3 | 4 | 5;
 
-export interface ParagraphBlock {
-  type: 'paragraph';
-  text: string;
-}
-
-export interface BulletItem {
-  text: string;
-  translationVi?: string | null;
-  children?: BulletItem[];
-}
-
-export interface ListBlock {
-  type: 'list';
-  ordered: boolean;
-  items: BulletItem[];
-}
-
-export interface CalloutBlock {
-  type: 'callout';
-  label: string;
-  text: string;
-  items?: BulletItem[];
-}
-
-export type TheoryBlock = TableBlock | ParagraphBlock | ListBlock | CalloutBlock;
-
-export interface LessonSubsection {
-  id: string;
-  title: string;
-  blocks: TheoryBlock[];
-}
-
-export interface LessonSection {
-  id: string;
-  title: string;
-  blocks: TheoryBlock[];
-  subsections: LessonSubsection[];
-  /** Câu hỏi gắn với mục này để hiển thị trong "Kiểm tra nhanh" và "Thử ngay" */
-  quickCheckQuestionIds: string[];
-}
-
-export interface Lesson {
-  id: LessonId;
-  order: number;
-  title: string;
-  englishTitle: string;
-  summaryBlocks: TheoryBlock[];
-  sections: LessonSection[];
-  /** Bảng tham khảo thêm (ví dụ: Từ hạn định & lượng từ ở bài Danh từ, Bảng đại từ 5 cột ở bài Đại từ) */
-  extraReferenceTables?: {
-    title: string;
-    description?: string;
-    headers: string[];
-    rows: string[][];
-  }[];
-  /** Gợi ý tự đánh giá cuối bài từ file gốc */
-  selfAssessmentNote?: string;
-  passingScore?: number;
-  totalExercises: number;
-}
-
-export interface Question {
-  id: string;
-  lessonId: LessonId;
-  sectionId?: string;
-  part?: 'A' | 'B';
-  numberInSource: number;
-  stem: string;
-  options: Record<OptionKey, string>;
-  answer: OptionKey;
-  explanationVi: string;
-  translationVi: string | null;
-  answerStatus: 'ai-generated';
-}
-
-export type VocabType = 'word' | 'phrase' | 'pronounForm';
-
-export interface RelatedWord {
-  term: string;
-  pos: string;
-  meaningVi?: string;
-}
-
-export interface VocabItem {
+/** Một thẻ từ vựng đã được làm sạch để hiển thị (không mang nhãn ngữ pháp). */
+export interface VocabCard {
   id: string;
   term: string;
+  /** Từ loại viết tắt từ dữ liệu gốc: n, v, adj, adv, prep, phrase, v/n... */
   pos: string;
-  meaningVi: string;
-  group: string;
-  type: VocabType;
+  /** Phiên âm IPA kiểu Cambridge: /ˈhaʊ.zɪŋ/ */
+  ipa?: string;
+  meaning: string;
   aliases: string[];
   collocation?: string;
-  note?: string;
-  uncountable?: boolean;
-  isPerson?: boolean;
-  pluralForm?: string;
-  related: RelatedWord[];
-  lessonIds: LessonId[];
-  sourceFile: string;
-  /* Dự phòng mở rộng (không đổi schema) */
-  exampleSentence?: string;
-  srsLevel?: number;
-  nextReviewAt?: string;
+  isPhrase: boolean;
 }
 
-export interface GlossaryEntry {
-  key: string;
-  terms: string[];
-  label: string;
-  shortVi: string;
-  example?: string;
-}
+export type DeckIconName =
+  | 'briefcase'
+  | 'users'
+  | 'chart'
+  | 'wallet'
+  | 'plane'
+  | 'factory'
+  | 'messages'
+  | 'clock'
+  | 'sparkles'
+  | 'layers'
+  | 'calendar'
+  | 'star';
 
-export interface QuizAttempt {
+export type DeckAccent =
+  | 'blue'
+  | 'violet'
+  | 'emerald'
+  | 'amber'
+  | 'rose'
+  | 'cyan'
+  | 'orange'
+  | 'teal'
+  | 'indigo';
+
+export interface TopicDeckDefinition {
   id: string;
-  scopeId: QuizScopeId;
-  mode: 'practice' | 'test' | 'retry-mistakes';
-  score: number;
-  total: number;
-  durationSeconds: number;
-  wrongQuestionIds: string[];
-  completedAt: string;
+  title: string;
+  description: string;
+  icon: DeckIconName;
+  accent: DeckAccent;
+  cardIds: string[];
 }
 
-export type LeitnerBox = 1 | 2 | 3 | 4 | 5;
+export type DeckKind = 'topic' | 'smart';
+
+export interface ResolvedDeck {
+  id: string;
+  title: string;
+  description: string;
+  icon: DeckIconName;
+  accent: DeckAccent;
+  kind: DeckKind;
+  cardIds: string[];
+  cards: VocabCard[];
+}
 
 export interface VocabSrsState {
   box: LeitnerBox;
@@ -144,21 +72,16 @@ export interface VocabSrsState {
 }
 
 export interface UserProgress {
-  lastLessonId: LessonId | null;
-  /** Lưu các câu đã từng trả lời đúng theo từng bài */
-  correctQuestionIdsByLesson: Record<QuizScopeId, string[]>;
-  /** Sổ câu sai gom từ tất cả bài */
-  mistakeQuestionIds: string[];
-  /** Từ vựng đã đánh dấu thuộc (nguồn duy nhất dùng chung Tab Từ vựng, Flashcard, Leitner >= hộp 4) */
   knownVocabIds: string[];
-  /** Lịch sử các lần làm bài ngữ pháp */
-  quizHistory: QuizAttempt[];
-  /** Giai đoạn 4: Lựa chọn giao diện (mặc định 'system') */
-  themePreference: ThemePreference;
-  /** Giai đoạn 4: Thẻ từ vựng đã gắn sao */
   starredVocabIds: string[];
-  /** Giai đoạn 4: Trạng thái hộp Leitner 1-5 cho từng thẻ từ vựng */
   vocabSrs: Record<string, VocabSrsState>;
-  /** Giai đoạn 4: Thời gian hoàn thành nhanh nhất (ms) cho chế độ Ghép cặp theo khóa bộ thẻ */
+  themePreference: ThemePreference;
+  lastDeckId: string | null;
+  activityByDay: Record<string, number>;
   matchBestTimesMs: Record<string, number>;
+  sessionsCompleted: number;
+  /** Thời điểm cập nhật gần nhất, dùng để gộp tiến độ giữa các thiết bị. */
+  updatedAt?: string;
 }
+
+export type StudyMode = 'flashcards' | 'learn' | 'test' | 'match';

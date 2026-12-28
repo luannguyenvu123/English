@@ -1,159 +1,162 @@
-import type {
-  LessonId,
-  QuizAttempt,
-  QuizScopeId,
-  ThemePreference,
-  UserProgress,
-  VocabSrsState,
-} from '../types';
+import type { ThemePreference, UserProgress, VocabSrsState } from '../types';
+import { toDateKey } from '../utils/date';
+import { calculateDueAt } from '../utils/leitner';
 
-export const PROGRESS_STORAGE_KEY = 'toeic_part5_beginner_progress_v1';
+export const PROGRESS_STORAGE_KEY = 'voca_progress_v1';
+const LEGACY_STORAGE_KEY = 'toeic_part5_beginner_progress_v1';
+export const PROGRESS_UPDATED_EVENT = 'voca-progress-updated';
 
-const DEFAULT_PROGRESS: UserProgress = {
-  lastLessonId: null,
-  correctQuestionIdsByLesson: {
-    noun: [],
-    pronoun: [],
-    adjective: [],
-    adverb: [],
-    mixed: [],
-  },
-  mistakeQuestionIds: [],
-  knownVocabIds: [],
-  quizHistory: [],
-  themePreference: 'system',
-  starredVocabIds: [],
-  vocabSrs: {},
-  matchBestTimesMs: {},
-};
+function createDefaultProgress(): UserProgress {
+  return {
+    knownVocabIds: [],
+    starredVocabIds: [],
+    vocabSrs: {},
+    themePreference: 'system',
+    lastDeckId: null,
+    activityByDay: {},
+    matchBestTimesMs: {},
+    sessionsCompleted: 0,
+  };
+}
 
-/**
- * Interface chuẩn cho Storage Service.
- * Giai đoạn đầu lưu bằng localStorage; về sau chỉ cần thay phần cài đặt này bằng API backend.
- */
-export interface IStorageService {
-  getProgress(): UserProgress;
-  setLastLesson(lessonId: LessonId): UserProgress;
-  recordQuestionResult(scopeId: QuizScopeId, questionId: string, isCorrect: boolean): UserProgress;
-  recordQuizAttempt(attempt: QuizAttempt): UserProgress;
-  removeMistake(questionId: string): UserProgress;
-  toggleKnownVocab(vocabId: string): UserProgress;
-  setKnownVocab(vocabId: string, known: boolean): UserProgress;
-  toggleStarredVocab(vocabId: string): UserProgress;
-  getThemePreference(): ThemePreference;
-  setThemePreference(theme: ThemePreference): UserProgress;
-  saveVocabSrsResult(vocabId: string, nextSrs: VocabSrsState, isKnownBySrs: boolean): UserProgress;
-  recordMatchBestTime(deckKey: string, durationMs: number): { progress: UserProgress; isNewRecord: boolean };
-  resetAll(): void;
+function normalizeStringArray(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return Array.from(new Set(value.filter((item): item is string => typeof item === 'string')));
+}
+
+function normalizeSrsMap(value: unknown): Record<string, VocabSrsState> {
+  if (!value || typeof value !== 'object') return {};
+  return value as Record<string, VocabSrsState>;
+}
+
+function normalizeNumberMap(value: unknown): Record<string, number> {
+  if (!value || typeof value !== 'object') return {};
+  const result: Record<string, number> = {};
+  for (const [key, count] of Object.entries(value as Record<string, unknown>)) {
+    if (typeof count === 'number' && Number.isFinite(count) && count > 0) {
+      result[key] = count;
+    }
+  }
+  return result;
+}
+
+function normalizeTheme(value: unknown): ThemePreference {
+  return value === 'light' || value === 'dark' || value === 'system' ? value : 'system';
+}
+
+export function normalizeProgress(raw: Partial<UserProgress>): UserProgress {
+  return {
+    knownVocabIds: normalizeStringArray(raw.knownVocabIds),
+    starredVocabIds: normalizeStringArray(raw.starredVocabIds),
+    vocabSrs: normalizeSrsMap(raw.vocabSrs),
+    themePreference: normalizeTheme(raw.themePreference),
+    lastDeckId: typeof raw.lastDeckId === 'string' ? raw.lastDeckId : null,
+    activityByDay: normalizeNumberMap(raw.activityByDay),
+    matchBestTimesMs: normalizeNumberMap(raw.matchBestTimesMs),
+    sessionsCompleted:
+      typeof raw.sessionsCompleted === 'number' && raw.sessionsCompleted >= 0
+        ? Math.floor(raw.sessionsCompleted)
+        : 0,
+    updatedAt: typeof raw.updatedAt === 'string' ? raw.updatedAt : undefined,
+  };
+}
+
+function readStorage(key: string): Partial<UserProgress> | null {
+  try {
+    const raw = window.localStorage.getItem(key);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<UserProgress>;
+    return parsed && typeof parsed === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
 }
 
 function safeRead(): UserProgress {
-  try {
-    const raw = window.localStorage.getItem(PROGRESS_STORAGE_KEY);
-    if (!raw) return structuredClone(DEFAULT_PROGRESS);
-    const parsed = JSON.parse(raw) as Partial<UserProgress>;
-    return {
-      lastLessonId: parsed.lastLessonId ?? null,
-      correctQuestionIdsByLesson: {
-        noun: parsed.correctQuestionIdsByLesson?.noun ?? [],
-        pronoun: parsed.correctQuestionIdsByLesson?.pronoun ?? [],
-        adjective: parsed.correctQuestionIdsByLesson?.adjective ?? [],
-        adverb: parsed.correctQuestionIdsByLesson?.adverb ?? [],
-        mixed: parsed.correctQuestionIdsByLesson?.mixed ?? [],
-      },
-      mistakeQuestionIds: parsed.mistakeQuestionIds ?? [],
-      knownVocabIds: parsed.knownVocabIds ?? [],
-      quizHistory: parsed.quizHistory ?? [],
-      themePreference:
-        parsed.themePreference === 'light' ||
-        parsed.themePreference === 'dark' ||
-        parsed.themePreference === 'system'
-          ? parsed.themePreference
-          : 'system',
-      starredVocabIds: parsed.starredVocabIds ?? [],
-      vocabSrs: parsed.vocabSrs ?? {},
-      matchBestTimesMs: parsed.matchBestTimesMs ?? {},
-    };
-  } catch {
-    return structuredClone(DEFAULT_PROGRESS);
+  if (typeof window === 'undefined') return createDefaultProgress();
+
+  const current = readStorage(PROGRESS_STORAGE_KEY);
+  if (current) return normalizeProgress(current);
+
+  // Di trú tiến độ từ phiên bản web cũ (nếu có) để người học không mất dữ liệu.
+  const legacy = readStorage(LEGACY_STORAGE_KEY);
+  if (legacy) {
+    return normalizeProgress({
+      knownVocabIds: legacy.knownVocabIds,
+      starredVocabIds: legacy.starredVocabIds,
+      vocabSrs: legacy.vocabSrs,
+      themePreference: legacy.themePreference,
+      matchBestTimesMs: legacy.matchBestTimesMs,
+    });
   }
+
+  return createDefaultProgress();
 }
 
 function safeWrite(progress: UserProgress): UserProgress {
+  const stamped: UserProgress = { ...progress, updatedAt: new Date().toISOString() };
   try {
-    window.localStorage.setItem(PROGRESS_STORAGE_KEY, JSON.stringify(progress));
+    window.localStorage.setItem(PROGRESS_STORAGE_KEY, JSON.stringify(stamped));
   } catch {
-    // Bỏ qua nếu trình duyệt chặn localStorage hoặc đầy bộ nhớ
+    // Bỏ qua nếu trình duyệt chặn localStorage hoặc bộ nhớ đã đầy.
   }
-  return progress;
+  return stamped;
 }
 
-export const storageService: IStorageService = {
-  getProgress() {
+function bumpActivity(progress: UserProgress, amount = 1): void {
+  const key = toDateKey(new Date());
+  progress.activityByDay[key] = (progress.activityByDay[key] ?? 0) + amount;
+}
+
+export const storageService = {
+  getProgress(): UserProgress {
     return safeRead();
   },
 
-  setLastLesson(lessonId) {
-    const current = safeRead();
-    current.lastLessonId = lessonId;
-    return safeWrite(current);
+  /** Ghi đè tiến độ sau khi gộp với dữ liệu đám mây (không xóa lịch sử thiết bị). */
+  replaceProgress(progress: UserProgress): UserProgress {
+    return safeWrite(normalizeProgress(progress));
   },
 
-  recordQuestionResult(scopeId, questionId, isCorrect) {
-    const current = safeRead();
-    const list = current.correctQuestionIdsByLesson[scopeId] ?? [];
-
-    if (isCorrect) {
-      if (!list.includes(questionId)) {
-        list.push(questionId);
-      }
-      // Làm đúng thì xóa khỏi Sổ câu sai
-      current.mistakeQuestionIds = current.mistakeQuestionIds.filter((id) => id !== questionId);
-    } else {
-      if (!current.mistakeQuestionIds.includes(questionId)) {
-        current.mistakeQuestionIds.push(questionId);
-      }
-    }
-
-    current.correctQuestionIdsByLesson[scopeId] = list;
-    return safeWrite(current);
-  },
-
-  recordQuizAttempt(attempt) {
-    const current = safeRead();
-    current.quizHistory = [attempt, ...current.quizHistory].slice(0, 30);
-    return safeWrite(current);
-  },
-
-  removeMistake(questionId) {
-    const current = safeRead();
-    current.mistakeQuestionIds = current.mistakeQuestionIds.filter((id) => id !== questionId);
-    return safeWrite(current);
-  },
-
-  toggleKnownVocab(vocabId) {
-    const current = safeRead();
-    const isKnown = current.knownVocabIds.includes(vocabId);
-    if (isKnown) {
-      current.knownVocabIds = current.knownVocabIds.filter((id) => id !== vocabId);
-    } else {
-      current.knownVocabIds = [...current.knownVocabIds, vocabId];
-    }
-    return safeWrite(current);
-  },
-
-  setKnownVocab(vocabId, known) {
+  setKnownVocab(vocabId: string, known: boolean): UserProgress {
     const current = safeRead();
     const exists = current.knownVocabIds.includes(vocabId);
-    if (known && !exists) {
-      current.knownVocabIds = [...current.knownVocabIds, vocabId];
-    } else if (!known && exists) {
-      current.knownVocabIds = current.knownVocabIds.filter((id) => id !== vocabId);
+    const now = new Date();
+
+    if (known) {
+      if (!exists) current.knownVocabIds = [...current.knownVocabIds, vocabId];
+      const prev = current.vocabSrs[vocabId];
+      if (!prev || prev.box < 4) {
+        current.vocabSrs[vocabId] = {
+          box: 4,
+          dueAt: calculateDueAt(4, now),
+          correctCount: (prev?.correctCount ?? 0) + 1,
+          wrongCount: prev?.wrongCount ?? 0,
+          lastReviewedAt: now.toISOString(),
+        };
+      }
+    } else {
+      if (exists) current.knownVocabIds = current.knownVocabIds.filter((id) => id !== vocabId);
+      const prev = current.vocabSrs[vocabId];
+      current.vocabSrs[vocabId] = {
+        box: 1,
+        dueAt: now.toISOString(),
+        correctCount: prev?.correctCount ?? 0,
+        wrongCount: prev?.wrongCount ?? 0,
+        lastReviewedAt: prev?.lastReviewedAt,
+      };
     }
+
     return safeWrite(current);
   },
 
-  toggleStarredVocab(vocabId) {
+  toggleKnownVocab(vocabId: string): UserProgress {
+    const current = safeRead();
+    const nextKnown = !current.knownVocabIds.includes(vocabId);
+    return storageService.setKnownVocab(vocabId, nextKnown);
+  },
+
+  toggleStarredVocab(vocabId: string): UserProgress {
     const current = safeRead();
     if (current.starredVocabIds.includes(vocabId)) {
       current.starredVocabIds = current.starredVocabIds.filter((id) => id !== vocabId);
@@ -163,19 +166,31 @@ export const storageService: IStorageService = {
     return safeWrite(current);
   },
 
-  getThemePreference() {
+  getThemePreference(): ThemePreference {
     return safeRead().themePreference;
   },
 
-  setThemePreference(theme) {
+  setThemePreference(theme: ThemePreference): UserProgress {
     const current = safeRead();
     current.themePreference = theme;
     return safeWrite(current);
   },
 
-  saveVocabSrsResult(vocabId, nextSrs, isKnownBySrs) {
+  setLastDeck(deckId: string): UserProgress {
+    const current = safeRead();
+    current.lastDeckId = deckId;
+    return safeWrite(current);
+  },
+
+  saveVocabSrsResult(
+    vocabId: string,
+    nextSrs: VocabSrsState,
+    isKnownBySrs: boolean,
+    options: { recordActivity?: boolean } = {}
+  ): UserProgress {
     const current = safeRead();
     current.vocabSrs[vocabId] = nextSrs;
+
     if (isKnownBySrs) {
       if (!current.knownVocabIds.includes(vocabId)) {
         current.knownVocabIds = [...current.knownVocabIds, vocabId];
@@ -183,10 +198,15 @@ export const storageService: IStorageService = {
     } else {
       current.knownVocabIds = current.knownVocabIds.filter((id) => id !== vocabId);
     }
+
+    if (options.recordActivity !== false) {
+      bumpActivity(current);
+    }
+
     return safeWrite(current);
   },
 
-  recordMatchBestTime(deckKey, durationMs) {
+  recordMatchBestTime(deckKey: string, durationMs: number): { progress: UserProgress; isNewRecord: boolean } {
     const current = safeRead();
     const prevBest = current.matchBestTimesMs[deckKey];
     const isNewRecord = prevBest === undefined || durationMs < prevBest;
@@ -197,11 +217,24 @@ export const storageService: IStorageService = {
     return { progress: current, isNewRecord };
   },
 
-  resetAll() {
+  recordSessionCompleted(): UserProgress {
+    const current = safeRead();
+    current.sessionsCompleted += 1;
+    return safeWrite(current);
+  },
+
+  resetAll(): void {
     try {
       window.localStorage.removeItem(PROGRESS_STORAGE_KEY);
+      window.localStorage.removeItem(LEGACY_STORAGE_KEY);
     } catch {
-      // Bỏ qua lỗi
+      // Bỏ qua lỗi truy cập localStorage.
     }
   },
 };
+
+export function notifyProgressUpdated(): void {
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new Event(PROGRESS_UPDATED_EVENT));
+  }
+}

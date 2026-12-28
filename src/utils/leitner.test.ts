@@ -8,20 +8,16 @@ import {
   KNOWN_BOX_THRESHOLD,
   LEITNER_INTERVAL_DAYS,
 } from './leitner';
-import type { VocabItem, VocabSrsState } from '../types';
+import type { VocabCard, VocabSrsState } from '../types';
 
-function makeVocab(id: string, term: string): VocabItem {
+function makeCard(id: string, term: string): VocabCard {
   return {
     id,
     term,
     pos: 'n',
-    meaningVi: `nghĩa ${term}`,
-    group: 'DANH TỪ',
-    type: 'word',
+    meaning: `nghĩa ${term}`,
     aliases: [],
-    related: [],
-    lessonIds: ['noun'],
-    sourceFile: 'vocab-noun.txt',
+    isPhrase: false,
   };
 }
 
@@ -42,23 +38,22 @@ describe('Bộ lập lịch Leitner 5 hộp', () => {
   });
 
   it('trả lời đúng liên tiếp tăng hộp đến tối đa 5, và đạt hộp >= 4 được coi là đã thuộc', () => {
-    let srs = advanceLeitner(undefined, true, baseNow); // -> hộp 2
+    let srs = advanceLeitner(undefined, true, baseNow);
     expect(srs.box).toBe(2);
     expect(isKnownBySrsBox(srs)).toBe(false);
 
-    srs = advanceLeitner(srs, true, baseNow); // -> hộp 3
+    srs = advanceLeitner(srs, true, baseNow);
     expect(srs.box).toBe(3);
     expect(isKnownBySrsBox(srs)).toBe(false);
 
-    srs = advanceLeitner(srs, true, baseNow); // -> hộp 4
+    srs = advanceLeitner(srs, true, baseNow);
     expect(srs.box).toBe(KNOWN_BOX_THRESHOLD);
     expect(isKnownBySrsBox(srs)).toBe(true);
 
-    srs = advanceLeitner(srs, true, baseNow); // -> hộp 5
+    srs = advanceLeitner(srs, true, baseNow);
     expect(srs.box).toBe(5);
     expect(isKnownBySrsBox(srs)).toBe(true);
 
-    // Đã ở hộp 5 vẫn giữ nguyên ở hộp 5
     srs = advanceLeitner(srs, true, baseNow);
     expect(srs.box).toBe(5);
     expect(srs.correctCount).toBe(5);
@@ -82,10 +77,10 @@ describe('Bộ lập lịch Leitner 5 hộp', () => {
 
   it('buildLearnQueue ưu tiên thẻ đến hạn (cũ nhất trước), rồi đến thẻ mới, bỏ qua thẻ chưa đến hạn', () => {
     const items = [
-      makeVocab('new-1', 'alpha'),
-      makeVocab('future-1', 'beta'),
-      makeVocab('due-newer', 'gamma'),
-      makeVocab('due-older', 'delta'),
+      makeCard('new-1', 'alpha'),
+      makeCard('future-1', 'beta'),
+      makeCard('due-newer', 'gamma'),
+      makeCard('due-older', 'delta'),
     ];
 
     const vocabSrs: Record<string, VocabSrsState> = {
@@ -114,6 +109,6 @@ describe('Bộ lập lịch Leitner 5 hộp', () => {
     expect(countDueCards(items, vocabSrs, baseNow)).toBe(2);
 
     const queue = buildLearnQueue(items, vocabSrs, baseNow);
-    expect(queue.map((i) => i.id)).toEqual(['due-older', 'due-newer', 'new-1']);
+    expect(queue.map((item) => item.id)).toEqual(['due-older', 'due-newer', 'new-1']);
   });
 });

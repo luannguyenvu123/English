@@ -1,23 +1,16 @@
-import { LESSON_THEMES, getVocabPosBadgeClass } from '../constants/partOfSpeech';
-import type { LessonId } from '../types';
+import { getPosLabel, getPosVariant } from '../utils/partOfSpeech';
 
-export function LessonBadge({ lessonId }: { lessonId: LessonId }) {
-  const theme = LESSON_THEMES[lessonId];
-  return (
-    <span
-      className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-bold ${theme.badge}`}
-    >
-      <span>{theme.nameVi}</span>
-    </span>
-  );
+interface PosBadgeProps {
+  pos: string;
+  className?: string;
 }
 
-export function VocabPosBadge({ pos }: { pos: string }) {
+/** Nhãn từ loại nhỏ gọn, ví dụ: Danh từ, Động từ, Tính từ, Trạng từ, Cụm từ. */
+export function PosBadge({ pos, className = '' }: PosBadgeProps) {
+  const variant = getPosVariant(pos);
   return (
-    <span
-      className={`font-mono-num inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-bold uppercase tracking-wide ${getVocabPosBadgeClass(pos)}`}
-    >
-      {pos}
+    <span className={`pos-badge pos-${variant} ${className}`} title={`Từ loại: ${getPosLabel(pos)}`}>
+      {getPosLabel(pos)}
     </span>
   );
 }

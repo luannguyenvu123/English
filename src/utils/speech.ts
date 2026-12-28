@@ -91,7 +91,7 @@ export function speakEnglish(
 
     const utterance = new SpeechSynthesisUtterance(cleaned);
     utterance.lang = 'en-US';
-    utterance.rate = 0.92; // Hơi chậm một chút cho người mất gốc dễ nghe
+    utterance.rate = 0.92; // Hơi chậm một chút để nghe rõ từng âm
 
     const usVoice = getPreferredEnglishVoice();
     if (usVoice) {

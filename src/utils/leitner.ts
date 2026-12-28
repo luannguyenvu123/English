@@ -3,7 +3,7 @@
  * Mọi hằng số khoảng cách ngày ôn đặt tập trung ở đây để dễ điều chỉnh.
  */
 
-import type { LeitnerBox, VocabItem, VocabSrsState } from '../types';
+import type { LeitnerBox, VocabCard, VocabSrsState } from '../types';
 
 /** Khoảng cách ngày ôn lại cho từng hộp (Hộp 1..5) */
 export const LEITNER_INTERVAL_DAYS: Record<LeitnerBox, number> = {
@@ -61,7 +61,7 @@ export function isKnownBySrsBox(srs: VocabSrsState | undefined): boolean {
  * Đếm số thẻ đến hạn ôn hôm nay trong danh sách thẻ.
  */
 export function countDueCards(
-  items: VocabItem[],
+  items: VocabCard[],
   vocabSrs: Record<string, VocabSrsState>,
   now: Date = new Date()
 ): number {
@@ -80,13 +80,13 @@ export function countDueCards(
  * 2) Thẻ mới (chưa từng học qua SRS).
  */
 export function buildLearnQueue(
-  items: VocabItem[],
+  items: VocabCard[],
   vocabSrs: Record<string, VocabSrsState>,
   now: Date = new Date(),
   limit?: number
-): VocabItem[] {
-  const dueItems: VocabItem[] = [];
-  const newItems: VocabItem[] = [];
+): VocabCard[] {
+  const dueItems: VocabCard[] = [];
+  const newItems: VocabCard[] = [];
 
   for (const item of items) {
     const srs = vocabSrs[item.id];

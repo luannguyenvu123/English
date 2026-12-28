@@ -1,301 +1,391 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, Brain, Check, Eye, X } from 'lucide-react';
-import { vocabList } from '../data';
-import { storageService } from '../services/storage';
+import { Link, useParams } from 'react-router-dom';
 import {
-  advanceLeitner,
-  buildLearnQueue,
-  isCardDue,
-  isKnownBySrsBox,
-  LEITNER_INTERVAL_DAYS,
-} from '../utils/leitner';
+  ArrowRight,
+  Brain,
+  Check,
+  CheckCircle2,
+  RotateCcw,
+  Sparkles,
+  X,
+  XCircle,
+} from 'lucide-react';
+import { resolveDeck, vocabCards } from '../data';
+import { notifyProgressUpdated, storageService } from '../services/storage';
+import { advanceLeitner, buildLearnQueue, isKnownBySrsBox } from '../utils/leitner';
 import {
-  buildStudySearchString,
-  DECK_LABELS,
-  filterVocabDeck,
-  getCleanVocabNote,
-  getPronounRoleInfo,
-  parseDeckFiltersFromSearch,
-} from '../utils/studyDeck';
-import { Badge, Button, Card, EmptyState } from '../components/ui';
-import { LessonBadge, VocabPosBadge } from '../components/PosBadge';
+  buildMultipleChoiceQuestion,
+  shuffleWithRng,
+  type MultipleChoiceQuestion,
+} from '../utils/vocabQuizGenerator';
+import type { VocabCard } from '../types';
+import { EmptyState } from '../components/EmptyState';
+import { IpaText } from '../components/IpaText';
+import { PosBadge } from '../components/PosBadge';
 import { SpeakButton } from '../components/SpeakButton';
+import { StudyFallback } from '../components/StudyFallback';
 import { StudySummary } from '../components/StudySummary';
-import type { VocabItem, VocabSrsState } from '../types';
+import { StudyTopBar } from '../components/StudyTopBar';
 
-const SESSION_LIMIT = 20;
+const SESSION_SIZE = 15;
+const OPTION_KEYS = ['A', 'B', 'C', 'D'];
+
+interface QueueItem {
+  uid: string;
+  card: VocabCard;
+  attempt: number;
+}
+
+function makeQueue(cards: VocabCard[]): QueueItem[] {
+  return cards.map((card, index) => ({ uid: `${card.id}-0-${index}`, card, attempt: 0 }));
+}
 
 export function StudyLearnPage() {
-  const [searchParams] = useSearchParams();
-  const filters = useMemo(() => parseDeckFiltersFromSearch(searchParams), [searchParams]);
-  const backToStudyUrl = `/study?${buildStudySearchString(filters)}`;
+  const { deckId } = useParams();
+  const deck = useMemo(() => resolveDeck(deckId, storageService.getProgress()), [deckId]);
 
-  const [sessionSeed, setSessionSeed] = useState(0);
-  const [overridePool, setOverridePool] = useState<VocabItem[] | null>(null);
-  const [progressSnapshot, setProgressSnapshot] = useState(() => storageService.getProgress());
+  const initialPool = useMemo(() => {
+    if (!deck) return [];
+    const progress = storageService.getProgress();
+    return buildLearnQueue(deck.cards, progress.vocabSrs, new Date(), SESSION_SIZE);
+  }, [deck]);
 
-  const sessionCards = useMemo(() => {
-    if (overridePool) return overridePool;
-    const prog = storageService.getProgress();
-    const filtered = filterVocabDeck(vocabList, prog, filters);
-    return buildLearnQueue(filtered, prog.vocabSrs, new Date(), SESSION_LIMIT);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [filters.deck, filters.pos, filters.group, filters.type, sessionSeed, overridePool]);
-
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [showAnswer, setShowAnswer] = useState(false);
-  const [correctCount, setCorrectCount] = useState(0);
-  const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
+  const [targets, setTargets] = useState<VocabCard[]>(() => initialPool);
+  const [queue, setQueue] = useState<QueueItem[]>(() => makeQueue(initialPool));
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const [firstResults, setFirstResults] = useState<Record<string, boolean>>({});
+  const [answeredCount, setAnsweredCount] = useState(0);
+  const [retryAnswered, setRetryAnswered] = useState(0);
   const [finished, setFinished] = useState(false);
 
-  const currentCard = sessionCards[currentIndex];
-
-  const handleGrade = useCallback(
-    (isCorrect: boolean) => {
-      if (!currentCard || finished) return;
-      const latestProgress = storageService.getProgress();
-      const prevSrs: VocabSrsState | undefined = latestProgress.vocabSrs[currentCard.id];
-      const nextSrs = advanceLeitner(prevSrs, isCorrect);
-      const updated = storageService.saveVocabSrsResult(
-        currentCard.id,
-        nextSrs,
-        isKnownBySrsBox(nextSrs)
-      );
-      setProgressSnapshot(updated);
-      window.dispatchEvent(new Event('app-progress-updated'));
-
-      if (isCorrect) {
-        setCorrectCount((c) => c + 1);
-      } else {
-        setWrongItems((prev) =>
-          prev.some((w) => w.id === currentCard.id) ? prev : [...prev, currentCard]
-        );
-      }
-
-      if (currentIndex + 1 >= sessionCards.length) {
-        setFinished(true);
-      } else {
-        setCurrentIndex((i) => i + 1);
-        setShowAnswer(false);
-      }
-    },
-    [currentCard, currentIndex, finished, sessionCards.length]
-  );
+  const resetSession = useCallback((pool: VocabCard[], shouldShuffle: boolean) => {
+    const nextTargets = (shouldShuffle ? shuffleWithRng(pool) : pool).slice(0, SESSION_SIZE);
+    setTargets(nextTargets);
+    setQueue(makeQueue(nextTargets));
+    setSelectedIndex(null);
+    setFirstResults({});
+    setAnsweredCount(0);
+    setRetryAnswered(0);
+    setFinished(false);
+  }, []);
 
   useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (finished || !currentCard) return;
-      if (e.code === 'Space' && !showAnswer) {
-        e.preventDefault();
-        setShowAnswer(true);
-      } else if (showAnswer && e.key === '1') {
-        e.preventDefault();
-        handleGrade(false);
-      } else if (showAnswer && e.key === '2') {
-        e.preventDefault();
-        handleGrade(true);
+    if (!deck) return;
+    resetSession(initialPool, false);
+    storageService.setLastDeck(deck.id);
+  }, [deck, initialPool, resetSession]);
+
+  const currentItem = queue[0];
+
+  const question = useMemo<MultipleChoiceQuestion | null>(() => {
+    if (!deck || !currentItem) return null;
+    const direction = Math.random() < 0.55 ? 'en-vi' : 'vi-en';
+    return buildMultipleChoiceQuestion(currentItem.card, deck.cards, vocabCards, direction, Math.random);
+  }, [currentItem, deck]);
+
+  const handleSelect = useCallback(
+    (optionIndex: number) => {
+      if (!question || !currentItem || selectedIndex !== null) return;
+
+      const isCorrect = optionIndex === question.correctIndex;
+      setSelectedIndex(optionIndex);
+      setAnsweredCount((count) => count + 1);
+
+      if (currentItem.attempt === 0) {
+        const latest = storageService.getProgress();
+        const nextSrs = advanceLeitner(latest.vocabSrs[currentItem.card.id], isCorrect);
+        storageService.saveVocabSrsResult(currentItem.card.id, nextSrs, isKnownBySrsBox(nextSrs));
+        notifyProgressUpdated();
+        setFirstResults((prev) => ({ ...prev, [currentItem.card.id]: isCorrect }));
+
+        if (!isCorrect) {
+          setQueue((prev) => {
+            const rest = prev.slice(1);
+            const retryItem: QueueItem = {
+              uid: `${currentItem.card.id}-retry-${Date.now()}`,
+              card: currentItem.card,
+              attempt: 1,
+            };
+            const insertAt = Math.min(rest.length, 2);
+            return [prev[0], ...rest.slice(0, insertAt), retryItem, ...rest.slice(insertAt)];
+          });
+        }
+      } else {
+        setRetryAnswered((count) => count + 1);
+      }
+    },
+    [currentItem, question, selectedIndex]
+  );
+
+  const handleNext = useCallback(() => {
+    if (selectedIndex === null) return;
+    if (queue.length <= 1) {
+      storageService.recordSessionCompleted();
+      notifyProgressUpdated();
+      setFinished(true);
+      return;
+    }
+    setQueue((prev) => prev.slice(1));
+    setSelectedIndex(null);
+  }, [queue.length, selectedIndex]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (finished || !question) return;
+      const target = event.target instanceof HTMLElement ? event.target : null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (selectedIndex === null) {
+        const number = Number(event.key);
+        if (Number.isInteger(number) && number >= 1 && number <= question.options.length) {
+          event.preventDefault();
+          handleSelect(number - 1);
+        }
+        return;
+      }
+
+      if (event.key === 'Enter' || event.code === 'Space') {
+        if (target?.closest('button, a')) return;
+        event.preventDefault();
+        handleNext();
       }
     };
+
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [finished, currentCard, showAnswer, handleGrade]);
+  }, [finished, handleNext, handleSelect, question, selectedIndex]);
 
-  const startNewSession = (retryWrongOnly: boolean) => {
-    if (retryWrongOnly && wrongItems.length > 0) {
-      setOverridePool([...wrongItems]);
-    } else {
-      setOverridePool(null);
-      setSessionSeed((s) => s + 1);
-    }
-    setCurrentIndex(0);
-    setShowAnswer(false);
-    setCorrectCount(0);
-    setWrongItems([]);
-    setFinished(false);
-  };
-
-  if (sessionCards.length === 0) {
+  if (!deck) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-10">
-        <EmptyState
-          icon={<Brain className="h-6 w-6 text-[#047857] dark:text-[#34D399]" strokeWidth={1.85} aria-hidden="true" />}
-          title="Không còn thẻ đến hạn hay thẻ mới trong bộ này!"
-          description="Bạn có thể quay lại chọn bộ thẻ khác hoặc ôn thêm bằng Flashcard / Trắc nghiệm."
-          action={
-            <Link
-              to={backToStudyUrl}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#047857] px-5 py-2.5 text-sm font-bold text-white"
-            >
-              <ArrowLeft className="h-4 w-4" strokeWidth={1.85} aria-hidden="true" />
-              <span>Quay lại chọn bộ thẻ</span>
-            </Link>
-          }
-        />
-      </main>
+      <StudyFallback
+        title="Không tìm thấy bộ thẻ"
+        description="Bộ thẻ này không tồn tại. Hãy quay lại thư viện để chọn bộ thẻ khác."
+        primaryLabel="Về thư viện"
+        primaryTo="/library"
+      />
+    );
+  }
+
+  if (deck.cards.length === 0) {
+    return (
+      <StudyFallback
+        deckId={deck.id}
+        title="Bộ thẻ này đang trống"
+        description="Chưa có từ nào để học. Hãy chọn bộ thẻ khác hoặc quay lại sau khi có từ đến hạn."
+        secondaryLabel="Xem thư viện"
+        secondaryTo="/library"
+      />
     );
   }
 
   if (finished) {
+    const wrongCards = targets.filter((card) => firstResults[card.id] !== true);
+    const correctCount = targets.length - wrongCards.length;
+
     return (
-      <main className="mx-auto max-w-4xl px-4 py-6 sm:px-6">
-        <StudySummary
-          modeTitle="Chế độ Học (Leitner 5 hộp)"
-          deckLabel={DECK_LABELS[filters.deck]}
-          correctCount={correctCount}
-          totalCount={sessionCards.length}
-          wrongItems={wrongItems}
-          extraMetricLabel="Quy tắc hộp thuộc"
-          extraMetricValue="Hộp 4–5 = Đã thuộc"
-          backToStudyUrl={backToStudyUrl}
-          onRetryAll={() => startNewSession(false)}
-          onRetryWrong={wrongItems.length > 0 ? () => startNewSession(true) : undefined}
+      <div className="study-shell">
+        <StudyTopBar
+          deck={deck}
+          modeLabel="Học"
+          progressPct={100}
+          progressLabel={`${targets.length}/${targets.length} từ`}
         />
-      </main>
+        <main className="study-main">
+          <StudySummary
+            modeTitle="Học"
+            deckId={deck.id}
+            deckTitle={deck.title}
+            correctCount={correctCount}
+            totalCount={targets.length}
+            wrongCards={wrongCards}
+            extraLabel="Câu luyện lại"
+            extraValue={`${retryAnswered} câu`}
+            retryWrongLabel={`Học lại ${wrongCards.length} từ chưa nhớ`}
+            onRetryAll={() => resetSession(deck.cards, true)}
+            onRetryWrong={wrongCards.length > 0 ? () => resetSession(wrongCards, true) : undefined}
+          />
+        </main>
+      </div>
     );
   }
 
-  const cardSrs = progressSnapshot.vocabSrs[currentCard.id];
-  const currentBox = cardSrs?.box ?? 1;
-  const dueStatus = !cardSrs ? 'Thẻ mới' : isCardDue(cardSrs) ? 'Đến hạn ôn' : `Hộp ${currentBox}`;
-  const pronounRole = getPronounRoleInfo(currentCard);
-  const cleanNote = getCleanVocabNote(currentCard);
-  const pct = Math.round(((currentIndex + 1) / sessionCards.length) * 100);
-
-  return (
-    <main className="mx-auto max-w-3xl px-4 py-6 sm:px-6 space-y-5">
-      <Card className="p-4 sm:p-5 space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <Link
-              to={backToStudyUrl}
-              className="inline-flex min-h-[44px] sm:min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 sm:px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)]"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" strokeWidth={1.85} aria-hidden="true" />
-              <span>Bộ thẻ</span>
-            </Link>
-            <h1 className="font-editorial text-lg sm:text-xl font-bold text-[var(--text-primary)]">
-              Học Leitner: {DECK_LABELS[filters.deck]}
-            </h1>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <Badge variant="neutral">{dueStatus}</Badge>
-            <Badge variant="success" className="font-mono-num">
-              Hộp {currentBox}/5
-            </Badge>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-5 gap-1.5">
-          {([1, 2, 3, 4, 5] as const).map((b) => (
-            <div
-              key={b}
-              className={`rounded-md py-1.5 text-center text-[11px] font-bold border ${
-                b === currentBox
-                  ? 'border-[#047857] bg-[#047857] text-white dark:bg-[#059669]'
-                  : 'border-[var(--border-default)] bg-[var(--bg-surface-muted)] text-[var(--text-muted)]'
-              }`}
-            >
-              Hộp {b} ({LEITNER_INTERVAL_DAYS[b]}ng)
-            </div>
-          ))}
-        </div>
-
-        <div className="space-y-1">
-          <div className="flex justify-between text-xs font-semibold text-[var(--text-muted)]">
-            <span className="font-mono-num">
-              Thẻ {currentIndex + 1} / {sessionCards.length}
-            </span>
-            <span className="font-mono-num">Đúng trong phiên: {correctCount}</span>
-          </div>
-          <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--bg-surface-muted)]">
-            <div
-              className="h-full rounded-full bg-[#047857] dark:bg-[#10B981] transition-all"
-              style={{ width: `${pct}%` }}
+  if (queue.length === 0 || !question || !currentItem) {
+    return (
+      <div className="study-shell">
+        <StudyTopBar deck={deck} modeLabel="Học" progressPct={0} progressLabel={`0/${SESSION_SIZE} từ`} />
+        <main className="study-main flex items-center justify-center">
+          <div className="w-full max-w-[580px]">
+            <EmptyState
+              icon={<CheckCircle2 className="h-6 w-6" strokeWidth={2} aria-hidden="true" />}
+              title="Bộ thẻ này đã được ôn xong hôm nay"
+              description="Không còn từ nào đến hạn hoặc từ mới trong bộ này. Bạn vẫn có thể luyện lại toàn bộ để củng cố trí nhớ."
+              action={
+                <div className="flex flex-wrap justify-center gap-2">
+                  <button type="button" className="btn btn-primary" onClick={() => resetSession(deck.cards, true)}>
+                    <RotateCcw className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
+                    Luyện toàn bộ bộ thẻ
+                  </button>
+                  <Link to={`/sets/${deck.id}`} className="btn btn-outline">
+                    Về bộ thẻ
+                  </Link>
+                </div>
+              }
             />
           </div>
-        </div>
-      </Card>
+        </main>
+      </div>
+    );
+  }
 
-      <Card variant="elevated" className="p-6 sm:p-8 space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border-default)]">
-          <div className="flex flex-wrap items-center gap-2">
-            <VocabPosBadge pos={currentCard.pos} />
-            {pronounRole.displayLabel && (
-              <span className="rounded-md border border-[#DDD6FE] bg-[#F5F3FF] text-[#5B21B6] dark:border-[#6D28D9] dark:bg-[#2E1065] dark:text-[#DDD6FE] px-2.5 py-0.5 text-xs font-bold">
-                {pronounRole.displayLabel}
-              </span>
+  const isAnswered = selectedIndex !== null;
+  const isCorrect = isAnswered && selectedIndex === question.correctIndex;
+  const firstDone = Object.keys(firstResults).length;
+  const progressPct = targets.length > 0 ? (firstDone / targets.length) * 100 : 0;
+  const progressLabel = `${firstDone}/${targets.length} từ`;
+  const questionNumber = answeredCount + (isAnswered ? 0 : 1);
+  const correctText = question.options[question.correctIndex]?.text ?? '';
+  const isRetry = currentItem.attempt > 0;
+
+  const feedbackExtra: string[] = [];
+  if (question.target.aliases.length > 0) {
+    feedbackExtra.push(`Còn gọi: ${question.target.aliases.join(', ')}`);
+  }
+  if (question.target.collocation) {
+    feedbackExtra.push(`Thường đi với: ${question.target.collocation}`);
+  }
+
+  return (
+    <div className="study-shell">
+      <StudyTopBar
+        deck={deck}
+        modeLabel="Học"
+        progressPct={progressPct}
+        progressLabel={progressLabel}
+      />
+
+      <main className="study-main">
+        <div className="quiz-stage">
+          <div className="quiz-card fade-up" key={currentItem.uid}>
+            <div className="quiz-meta">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="badge badge-brand">
+                  <Brain className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                  {question.direction === 'en-vi' ? 'Anh → Việt' : 'Việt → Anh'}
+                </span>
+                <PosBadge pos={question.target.pos} />
+                {isRetry && (
+                  <span className="badge badge-warning">
+                    <Sparkles className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                    Luyện lại
+                  </span>
+                )}
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[12.5px] font-semibold text-[var(--text-3)] tabular">
+                  Câu {questionNumber}
+                </span>
+                {(question.direction === 'en-vi' || isAnswered) && (
+                  <SpeakButton text={question.target.term} />
+                )}
+              </div>
+            </div>
+
+            <span className="quiz-prompt-label">
+              {question.direction === 'en-vi'
+                ? 'Chọn nghĩa tiếng Việt đúng'
+                : 'Chọn từ tiếng Anh đúng'}
+            </span>
+            <h1 className="quiz-prompt">{question.prompt}</h1>
+            {question.direction === 'en-vi' && (
+              <IpaText ipa={question.target.ipa} className="quiz-prompt-ipa" />
+            )}
+
+            <div className="choice-list">
+              {question.options.map((option, index) => {
+                const selected = selectedIndex === index;
+                let stateClass = '';
+                if (isAnswered) {
+                  if (option.isCorrect) stateClass = 'is-correct';
+                  else if (selected) stateClass = 'is-wrong';
+                  else stateClass = 'is-dim';
+                }
+                return (
+                  <button
+                    key={`${option.id}-${index}`}
+                    type="button"
+                    disabled={isAnswered}
+                    className={`choice-btn ${stateClass}`}
+                    onClick={(event) => {
+                      event.currentTarget.blur();
+                      handleSelect(index);
+                    }}
+                  >
+                    <span className="choice-key">{OPTION_KEYS[index]}</span>
+                    <span className="flex-1">{option.text}</span>
+                    {isAnswered && option.isCorrect && (
+                      <Check className="h-5 w-5 shrink-0" strokeWidth={2.4} aria-hidden="true" />
+                    )}
+                    {isAnswered && selected && !option.isCorrect && (
+                      <X className="h-5 w-5 shrink-0" strokeWidth={2.4} aria-hidden="true" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            {isAnswered && (
+              <div className="fade-up">
+                <div
+                  role="status"
+                  aria-live="polite"
+                  className={`feedback-banner ${isCorrect ? 'is-correct' : 'is-wrong'}`}
+                >
+                  {isCorrect ? (
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" strokeWidth={2.2} aria-hidden="true" />
+                  ) : (
+                    <XCircle className="mt-0.5 h-5 w-5 shrink-0" strokeWidth={2.2} aria-hidden="true" />
+                  )}
+                  <div className="min-w-0">
+                    <p className="font-bold">
+                      {isCorrect ? 'Chính xác!' : `Chưa đúng. Đáp án đúng: ${correctText}`}
+                    </p>
+                    <p className="mt-1 text-[13.5px] opacity-90">
+                      <strong>{question.target.term}</strong>{' '}
+                      <IpaText ipa={question.target.ipa} className="opacity-80" /> —{' '}
+                      {question.target.meaning}
+                    </p>
+                    {feedbackExtra.length > 0 && (
+                      <p className="mt-0.5 text-[12.5px] opacity-80">{feedbackExtra.join(' · ')}</p>
+                    )}
+                  </div>
+                </div>
+
+                <button type="button" className="btn btn-primary btn-lg btn-block mt-4" onClick={handleNext}>
+                  {queue.length <= 1 ? 'Xem kết quả' : 'Tiếp tục'}
+                  <ArrowRight className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
+                  <span className="kbd ml-1 hidden border-white/30 bg-white/15 text-white sm:inline-flex">
+                    Enter
+                  </span>
+                </button>
+              </div>
             )}
           </div>
-          <div className="flex flex-wrap gap-1">
-            {currentCard.lessonIds.map((lid) => (
-              <LessonBadge key={lid} lessonId={lid} />
-            ))}
-          </div>
-        </div>
 
-        <div className="py-4 text-center space-y-3">
-          <p className="font-editorial text-4xl sm:text-5xl font-bold text-[var(--text-primary)]">
-            {currentCard.term}
-          </p>
-          {currentCard.collocation && (
-            <p className="text-base font-medium text-[var(--text-secondary)]">
-              ({currentCard.collocation})
+          {!isAnswered && (
+            <p className="mt-4 text-center text-[12.5px] text-[var(--text-3)]">
+              Chọn đáp án hoặc nhấn phím <span className="kbd">1</span>–<span className="kbd">4</span>
             </p>
           )}
-          <div className="flex justify-center pt-1">
-            <SpeakButton text={currentCard.term} size="md" />
-          </div>
         </div>
-
-        {!showAnswer ? (
-          <Button
-            variant="secondary"
-            size="lg"
-            className="w-full"
-            onClick={() => setShowAnswer(true)}
-          >
-            <Eye className="h-5 w-5" strokeWidth={1.85} aria-hidden="true" />
-            <span>Xem nghĩa &amp; tự kiểm tra (Space)</span>
-          </Button>
-        ) : (
-          <div className="space-y-5 border-t border-[var(--border-default)] pt-5">
-            <div className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface-muted)] p-5 text-center space-y-2.5">
-              <p className="text-2xl font-bold text-[var(--text-primary)]">
-                {currentCard.meaningVi}
-              </p>
-              {(currentCard.uncountable || currentCard.isPerson || currentCard.pluralForm || cleanNote) && (
-                <div className="flex flex-wrap justify-center gap-1.5">
-                  {currentCard.uncountable && <Badge variant="warning">Không đếm được</Badge>}
-                  {currentCard.isPerson && <Badge variant="accent">Chỉ người</Badge>}
-                  {currentCard.pluralForm && (
-                    <Badge variant="neutral">Số nhiều: {currentCard.pluralForm}</Badge>
-                  )}
-                  {cleanNote && <Badge variant="neutral">{cleanNote}</Badge>}
-                </div>
-              )}
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <button
-                type="button"
-                onClick={() => handleGrade(false)}
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#DC2626] bg-[#FEF2F2] text-[#991B1B] dark:border-[#EF4444] dark:bg-[#450A0A] dark:text-[#FECACA] px-4 py-3 text-sm sm:text-base font-bold hover:opacity-90 cursor-pointer"
-              >
-                <X className="h-5 w-5" strokeWidth={2} aria-hidden="true" />
-                <span>Chưa nhớ — Về Hộp 1 (1)</span>
-              </button>
-              <Button variant="success" size="lg" onClick={() => handleGrade(true)}>
-                <Check className="h-5 w-5" strokeWidth={2} aria-hidden="true" />
-                <span>
-                  Đã nhớ — Lên Hộp {Math.min(5, !cardSrs ? 2 : currentBox + 1)} (2)
-                </span>
-              </Button>
-            </div>
-          </div>
-        )}
-      </Card>
-    </main>
+      </main>
+    </div>
   );
 }

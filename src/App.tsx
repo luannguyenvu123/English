@@ -1,40 +1,71 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import { Navbar } from './components/Navbar';
+import { useEffect } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { Footer, Navbar } from './components/Navbar';
 import { HomePage } from './pages/HomePage';
-import { LessonPage } from './pages/LessonPage';
-import { QuizPage } from './pages/QuizPage';
-import { MistakesPage } from './pages/MistakesPage';
-import { VocabPage } from './pages/VocabPage';
-import { StudyHubPage } from './pages/StudyHubPage';
+import { LibraryPage } from './pages/LibraryPage';
+import { DeckPage } from './pages/DeckPage';
+import { ProgressPage } from './pages/ProgressPage';
+import { SyncPage } from './pages/SyncPage';
+import { initCloudSync } from './services/cloudSync';
 import { StudyFlashcardsPage } from './pages/StudyFlashcardsPage';
 import { StudyLearnPage } from './pages/StudyLearnPage';
-import { StudyQuizPage } from './pages/StudyQuizPage';
+import { StudyTestPage } from './pages/StudyTestPage';
 import { StudyMatchPage } from './pages/StudyMatchPage';
 
-export function App() {
+const STUDY_ROUTE = /^\/sets\/[^/]+\/(flashcards|learn|test|match)\/?$/;
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
+function AppRoutes() {
+  const location = useLocation();
+  const isStudy = STUDY_ROUTE.test(location.pathname);
+
+  if (isStudy) {
+    return (
+      <Routes>
+        <Route path="/sets/:deckId/flashcards" element={<StudyFlashcardsPage />} />
+        <Route path="/sets/:deckId/learn" element={<StudyLearnPage />} />
+        <Route path="/sets/:deckId/test" element={<StudyTestPage />} />
+        <Route path="/sets/:deckId/match" element={<StudyMatchPage />} />
+      </Routes>
+    );
+  }
+
   return (
-    <BrowserRouter>
-      <div className="min-h-dvh flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
-        <Navbar />
-        <div className="flex-1 safe-horizontal">
+    <div className="app-shell">
+      <Navbar />
+      <main className="page-main">
+        <div className="app-container">
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/lesson/:id" element={<LessonPage />} />
-            <Route path="/quiz/:lessonId" element={<QuizPage />} />
-            <Route path="/mistakes" element={<MistakesPage />} />
-            <Route path="/vocab" element={<VocabPage />} />
-            <Route path="/study" element={<StudyHubPage />} />
-            <Route path="/study/flashcards" element={<StudyFlashcardsPage />} />
-            <Route path="/study/learn" element={<StudyLearnPage />} />
-            <Route path="/study/quiz" element={<StudyQuizPage />} />
-            <Route path="/study/match" element={<StudyMatchPage />} />
+            <Route path="/library" element={<LibraryPage />} />
+            <Route path="/sets/:deckId" element={<DeckPage />} />
+            <Route path="/progress" element={<ProgressPage />} />
+            <Route path="/sync" element={<SyncPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </div>
-        <footer className="border-t border-[var(--border-default)] bg-[var(--bg-surface)] py-5 px-4 safe-horizontal safe-bottom text-center text-xs text-[var(--text-muted)]">
-          Sổ tay TOEIC Part 5 cho người mất gốc • Tiến độ lưu cục bộ trên trình duyệt • Đáp án trắc nghiệm được gắn nhãn{' '}
-          <code className="font-mono-num">ai-generated</code> để đối chiếu.
-        </footer>
-      </div>
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+export function App() {
+  useEffect(() => {
+    initCloudSync();
+  }, []);
+
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+      <AppRoutes />
     </BrowserRouter>
   );
 }

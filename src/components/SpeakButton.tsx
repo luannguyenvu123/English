@@ -4,19 +4,29 @@ import { isSpeechSupported, speakEnglish } from '../utils/speech';
 
 interface SpeakButtonProps {
   text: string;
-  label?: string;
-  size?: 'sm' | 'md';
+  size?: 'sm' | 'md' | 'lg';
+  className?: string;
 }
 
-export function SpeakButton({ text, label = 'Nghe phát âm', size = 'sm' }: SpeakButtonProps) {
+const ICON_SIZE: Record<NonNullable<SpeakButtonProps['size']>, string> = {
+  sm: 'h-4 w-4',
+  md: 'h-[18px] w-[18px]',
+  lg: 'h-5 w-5',
+};
+
+const BUTTON_SIZE: Record<NonNullable<SpeakButtonProps['size']>, string> = {
+  sm: 'h-9 w-9',
+  md: 'h-10 w-10',
+  lg: 'h-12 w-12',
+};
+
+export function SpeakButton({ text, size = 'sm', className = '' }: SpeakButtonProps) {
   const [speaking, setSpeaking] = useState(false);
 
-  if (!isSpeechSupported()) {
-    return null;
-  }
+  if (!isSpeechSupported()) return null;
 
-  const handleSpeak = (e: React.MouseEvent) => {
-    e.stopPropagation();
+  const handleClick = (event: React.MouseEvent) => {
+    event.stopPropagation();
     setSpeaking(true);
     speakEnglish(text, {
       onEnd: () => setSpeaking(false),
@@ -24,30 +34,20 @@ export function SpeakButton({ text, label = 'Nghe phát âm', size = 'sm' }: Spe
     });
   };
 
-  const sizeClass =
-    size === 'sm'
-      ? 'min-h-[44px] min-w-[44px] sm:min-h-[34px] sm:min-w-0 px-3 sm:px-2.5 text-xs gap-1'
-      : 'min-h-[44px] px-3.5 text-sm gap-1.5';
-
   return (
     <button
       type="button"
-      onClick={handleSpeak}
-      title={label}
-      aria-label={`${label}: ${text}`}
+      onClick={handleClick}
+      title="Nghe phát âm"
+      aria-label={`Nghe phát âm: ${text}`}
       aria-busy={speaking}
-      className={`inline-flex items-center justify-center rounded-lg border font-semibold transition-colors cursor-pointer ${sizeClass} ${
-        speaking
-          ? 'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
-          : 'border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)]'
-      }`}
+      className={`icon-btn shrink-0 ${BUTTON_SIZE[size]} ${speaking ? 'is-speaking' : ''} ${className}`}
     >
       <Volume2
-        className={`h-4 w-4 shrink-0 ${speaking ? 'animate-pulse' : ''}`}
-        strokeWidth={1.85}
+        className={`${ICON_SIZE[size]} ${speaking ? 'animate-pulse' : ''}`}
+        strokeWidth={2}
         aria-hidden="true"
       />
-      <span>{speaking ? 'Đang đọc...' : 'Nghe'}</span>
     </button>
   );
 }
