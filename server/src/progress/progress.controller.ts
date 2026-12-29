@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Post, Put } from '@nestjs/common';
-import { ProgressService } from './progress.service';
-import type { UserProgressPayload } from './merge';
+import { ProgressService } from './progress.service.js';
+import type { UserProgressPayload } from './merge.js';
 
 @Controller('api/v1/progress')
 export class ProgressController {

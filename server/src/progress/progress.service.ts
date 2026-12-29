@@ -1,6 +1,6 @@
 import { Injectable, BadRequestException } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { mergeProgressPayload, type UserProgressPayload } from './merge';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { mergeProgressPayload, type UserProgressPayload } from './merge.js';
 
 const ROW_ID = 'default';
 
