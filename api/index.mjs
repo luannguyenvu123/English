@@ -1,11 +1,19 @@
 // Vercel Serverless Function: khởi tạo NestJS app một lần (warm) và uỷ quyền cho Express handler.
-import 'reflect-metadata';
-import { NestFactory } from '@nestjs/core';
-import { AppModule } from '../server/dist/app.module.js';
+let bootError = null;
+let NestFactory;
+let AppModule;
+try {
+  await import('reflect-metadata');
+  NestFactory = (await import('@nestjs/core')).NestFactory;
+  AppModule = (await import('../server/dist/app.module.js')).AppModule;
+} catch (error) {
+  bootError = error;
+}
 
 let appPromise;
 
 async function getApp() {
+  if (bootError) throw bootError;
   if (!appPromise) {
     appPromise = NestFactory.create(AppModule, { logger: ['error', 'warn'] })
       .then(async (app) => {
