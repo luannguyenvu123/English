@@ -2,14 +2,22 @@
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-require('reflect-metadata');
 
-const { NestFactory } = require('@nestjs/core');
-const { AppModule } = require('../server/dist/app.module.js');
+let bootError = null;
+let NestFactory;
+let AppModule;
+try {
+  require('reflect-metadata');
+  NestFactory = require('@nestjs/core').NestFactory;
+  AppModule = require('../server/dist/app.module.js').AppModule;
+} catch (error) {
+  bootError = error;
+}
 
 let appPromise;
 
 async function getApp() {
+  if (bootError) throw bootError;
   if (!appPromise) {
     appPromise = NestFactory.create(AppModule, { logger: ['error', 'warn'] })
       .then(async (app) => {
