@@ -39,7 +39,6 @@ export default async function handler(req, res) {
     res.end(
       JSON.stringify({
         error: String(error?.message || error),
-        stack: String(error?.stack || '').slice(0, 2000),
       }),
     );
   }
