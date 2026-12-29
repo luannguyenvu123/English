@@ -25,7 +25,18 @@ async function getApp() {
 }
 
 export default async function handler(req, res) {
-  const app = await getApp();
-  const expressApp = app.getHttpAdapter().getInstance();
-  return expressApp(req, res);
+  try {
+    const app = await getApp();
+    const expressApp = app.getHttpAdapter().getInstance();
+    return expressApp(req, res);
+  } catch (error) {
+    res.statusCode = 500;
+    res.setHeader('content-type', 'application/json');
+    res.end(
+      JSON.stringify({
+        error: String(error?.message || error),
+        stack: String(error?.stack || '').slice(0, 2000),
+      }),
+    );
+  }
 }
