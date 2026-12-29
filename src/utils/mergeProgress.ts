@@ -16,7 +16,7 @@ function laterIso(a?: string, b?: string): string | undefined {
 
 /**
  * Gộp tiến độ giữa thiết bị và đám mây mà không mất dữ liệu:
- * - Đã thuộc / gắn sao: hợp nhất (union).
+ * - Đã thuộc / gắn sao: bản cập nhật sau hơn thắng (để bỏ đánh dấu được đồng bộ).
  * - SRS: chọn trạng thái ôn gần nhất; nếu bằng nhau chọn hộp cao hơn.
  * - Hoạt động theo ngày: lấy giá trị lớn nhất trong ngày (tránh cộng đôi).
  * - Kỷ lục Ghép cặp: lấy thời gian nhỏ nhất.
@@ -44,8 +44,8 @@ export function mergeProgress(local: UserProgress, cloud: UserProgress): UserPro
   const newer = localIsNewer ? local : cloud;
 
   return {
-    knownVocabIds: Array.from(new Set([...local.knownVocabIds, ...cloud.knownVocabIds])),
-    starredVocabIds: Array.from(new Set([...local.starredVocabIds, ...cloud.starredVocabIds])),
+    knownVocabIds: [...newer.knownVocabIds],
+    starredVocabIds: [...newer.starredVocabIds],
     vocabSrs,
     activityByDay,
     matchBestTimesMs,

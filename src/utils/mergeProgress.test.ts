@@ -52,8 +52,8 @@ describe('mergeProgress', () => {
     };
 
     const merged = mergeProgress(base, cloud);
-    expect(merged.knownVocabIds.sort()).toEqual(['a', 'b']);
-    expect(merged.starredVocabIds).toEqual(['a']);
+    expect(merged.knownVocabIds).toEqual(['b']); // bản cập nhật sau hơn thắng
+    expect(merged.starredVocabIds).toEqual([]);
     expect(merged.vocabSrs.a.box).toBe(2); // trạng thái ôn mới hơn thắng
     expect(merged.vocabSrs.b.box).toBe(4);
     expect(merged.activityByDay).toEqual({ '2026-12-27': 2, '2026-12-28': 7 });
@@ -62,5 +62,24 @@ describe('mergeProgress', () => {
     expect(merged.themePreference).toBe('dark'); // bản cập nhật sau hơn thắng
     expect(merged.lastDeckId).toBe('travel');
     expect(merged.updatedAt).toBe('2026-12-28T09:00:00.000Z');
+  });
+
+  it('bỏ đánh dấu "đã thuộc" / "gắn sao" được đồng bộ theo bản mới hơn', () => {
+    const cloud: UserProgress = {
+      ...base,
+      knownVocabIds: ['access-n'],
+      starredVocabIds: ['access-n'],
+      updatedAt: '2026-12-28T08:00:00.000Z',
+    };
+    const localAfterUnmark: UserProgress = {
+      ...base,
+      knownVocabIds: [],
+      starredVocabIds: [],
+      updatedAt: '2026-12-28T09:00:00.000Z',
+    };
+
+    const merged = mergeProgress(localAfterUnmark, cloud);
+    expect(merged.knownVocabIds).toEqual([]);
+    expect(merged.starredVocabIds).toEqual([]);
   });
 });

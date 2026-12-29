@@ -143,7 +143,8 @@ export const storageService = {
         dueAt: now.toISOString(),
         correctCount: prev?.correctCount ?? 0,
         wrongCount: prev?.wrongCount ?? 0,
-        lastReviewedAt: prev?.lastReviewedAt,
+        // Đánh dấu thời điểm bỏ "đã thuộc" để bản reset hộp 1 thắng bản hộp 4 cũ khi đồng bộ.
+        lastReviewedAt: now.toISOString(),
       };
     }
 

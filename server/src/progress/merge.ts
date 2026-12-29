@@ -83,12 +83,10 @@ export function mergeProgressPayload(
   const newer = localTime >= cloudTime ? local : cloud;
 
   return {
-    knownVocabIds: Array.from(
-      new Set([...asStringArray(local.knownVocabIds), ...asStringArray(cloud.knownVocabIds)])
-    ),
-    starredVocabIds: Array.from(
-      new Set([...asStringArray(local.starredVocabIds), ...asStringArray(cloud.starredVocabIds)])
-    ),
+    // Bỏ đánh dấu "đã thuộc" / "gắn sao" phải được đồng bộ: bản cập nhật sau hơn thắng
+    // (union sẽ làm cho việc bỏ đánh dấu không bao giờ có tác dụng).
+    knownVocabIds: asStringArray(newer.knownVocabIds),
+    starredVocabIds: asStringArray(newer.starredVocabIds),
     vocabSrs,
     activityByDay,
     matchBestTimesMs,
